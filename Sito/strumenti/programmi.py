@@ -82,7 +82,7 @@ PROGRAMMI = [
   dict(slug="verifica-fessurazione", cartella="VerificaFessurazione", modulo="gui_app.py", versione="1.1-standard.1", logo="assets/logo96.png",
     gruppo="Verifiche di sezioni ed elementi in c.a.",
     titolo="Verifica della fessurazione", breve="Fessurazione", norma="EN 1992-1-1:2024 §9.2.3",
-    scheda="Controllo raffinato dell'apertura delle fessure in una sezione rettangolare in c.a.",
+    scheda="Controllo dell'apertura delle fessure in una sezione rettangolare in c.a.",
     intro="Controllo raffinato della fessurazione di una sezione rettangolare in calcestruzzo armato, su una faccia e con uno strato di armatura.",
     verifiche=[("Apertura delle fessure, controllo raffinato", "EN 1992-1-1:2024 §9.2.3"), ("Regole generali e armatura minima", "EN 1992-1-1:2024 §9.2.1, §9.2.2"),
       ("Proprietà del calcestruzzo", "EN 1992-1-1:2024 §5.1.3, §5.1.4")],
