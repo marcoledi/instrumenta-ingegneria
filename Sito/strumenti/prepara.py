@@ -157,9 +157,10 @@ def documentazione(p, esempi):
 <footer class="piede">
   <div class="contenitore">
     <p>Instrumenta Ingegneria · Programmi distribuiti con licenza <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU GPL-3.0</a>, senza garanzia.</p>
-    <p>I risultati vanno sempre verificati dal progettista. <a href="../../avvertenze.html">Avvertenze</a></p>
+    <p>I risultati vanno sempre verificati dal progettista. <a href="../../avvertenze.html">Avvertenze</a> · <a href="../../privacy.html">Privacy</a></p>
   </div>
 </footer>
+<script src="../../assets/js/privacy.js"></script>
 </body>
 </html>
 '''
@@ -200,6 +201,7 @@ def applicazione(p, v_prog, v_web, v_js):
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js"></script>
 <script src="../../assets/js/tk-dom.js?v={v_js}"></script>
 <script src="../../assets/js/app-tk.js?v={v_js}"></script>
+<script src="../../assets/js/privacy.js"></script>
 </body>
 </html>
 '''

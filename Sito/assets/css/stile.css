@@ -137,3 +137,12 @@ table.dati tr:nth-child(even) td { background: #f8fafc; }
   .citazione { flex-direction: column; align-items: stretch; gap: 22px; padding: 22px 20px; }
   .citazione-copertina { flex: none; width: 180px; margin: 0 auto !important; }
 }
+
+/* Sintesi della privacy alla prima visita */
+.finestra-privacy { position: fixed; left: 20px; bottom: 20px; z-index: 70; width: 420px; max-width: calc(100vw - 40px); max-height: calc(100vh - 40px); overflow: auto; background: var(--bianco); color: var(--testo); border: 1px solid var(--bordo); border-top: 4px solid var(--accento); border-radius: var(--raggio); box-shadow: 0 10px 30px rgba(16, 35, 58, .3); padding: 16px 20px; font-family: var(--font); font-size: .92rem; line-height: 1.45; }
+.finestra-privacy h2 { margin: 0 0 8px; font-size: 1.05rem; }
+.finestra-privacy ul { margin: 0 0 14px; padding-left: 18px; }
+.finestra-privacy li { margin: 3px 0; }
+.finestra-privacy .azioni { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin: 0; }
+@media (max-width: 520px) { .finestra-privacy { left: 10px; bottom: 10px; width: auto; max-width: none; right: 10px; padding: 14px 16px; } }
+@media print { .finestra-privacy { display: none; } }
