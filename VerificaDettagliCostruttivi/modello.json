@@ -1,0 +1,1434 @@
+{
+  "Travi": {
+    "fields": [
+      {
+        "key": "classe",
+        "label": "Comportamento strutturale",
+        "unit": "-",
+        "default": "CD B",
+        "note": "Selezionare CD A, CD B o Non dissipativo",
+        "group": "Input generali",
+        "options": [
+          "CD A",
+          "CD B",
+          "Non dissipativo"
+        ],
+        "source": "B5"
+      },
+      {
+        "key": "zona",
+        "label": "Sezione in zona dissipativa",
+        "unit": "-",
+        "default": "Sì",
+        "note": "Attiva i dettagli locali del §7.4.6",
+        "group": "Input generali",
+        "options": [
+          "Sì",
+          "No"
+        ],
+        "source": "B6"
+      },
+      {
+        "key": "fck",
+        "label": "fck — Resistenza caratteristica cls",
+        "unit": "MPa",
+        "default": 35,
+        "note": "Input materiale",
+        "group": "Input generali",
+        "options": null,
+        "source": "B7"
+      },
+      {
+        "key": "fyk",
+        "label": "fyk — Resistenza barre longitudinali",
+        "unit": "MPa",
+        "default": 450,
+        "note": "Input materiale",
+        "group": "Input generali",
+        "options": null,
+        "source": "B8"
+      },
+      {
+        "key": "gamma_s",
+        "label": "γs — Coefficiente parziale acciaio",
+        "unit": "-",
+        "default": 1.15,
+        "note": "Coefficiente parziale acciaio",
+        "group": "Input generali",
+        "options": null,
+        "source": "B9"
+      },
+      {
+        "key": "b",
+        "label": "b — Larghezza sezione",
+        "unit": "mm",
+        "default": 500,
+        "note": "Input geometria",
+        "group": "Input generali",
+        "options": null,
+        "source": "B12"
+      },
+      {
+        "key": "h",
+        "label": "h — Altezza della sezione",
+        "unit": "mm",
+        "default": 300,
+        "note": "Input geometria",
+        "group": "Input generali",
+        "options": null,
+        "source": "B13"
+      },
+      {
+        "key": "c",
+        "label": "Copriferro nominale",
+        "unit": "mm",
+        "default": 30,
+        "note": "Input copriferro",
+        "group": "Input generali",
+        "options": null,
+        "source": "B14"
+      },
+      {
+        "key": "bt",
+        "label": "bt — Larghezza media zona tesa",
+        "unit": "mm",
+        "default": 300,
+        "note": "Per trave a T con piattabanda compressa: sola anima",
+        "group": "Input generali",
+        "options": null,
+        "source": "B16"
+      },
+      {
+        "key": "phi_sup",
+        "label": "ϕ barre superiori",
+        "unit": "mm",
+        "default": 16,
+        "note": "Diametro effettivo armatura superiore",
+        "group": "Armature longitudinali",
+        "options": null,
+        "source": "B21"
+      },
+      {
+        "key": "n_sup",
+        "label": "n barre superiori",
+        "unit": "-",
+        "default": 4,
+        "note": "Numero barre superiori",
+        "group": "Armature longitudinali",
+        "options": null,
+        "source": "B22"
+      },
+      {
+        "key": "phi_inf",
+        "label": "ϕ barre inferiori",
+        "unit": "mm",
+        "default": 16,
+        "note": "Diametro effettivo armatura inferiore",
+        "group": "Armature longitudinali",
+        "options": null,
+        "source": "B23"
+      },
+      {
+        "key": "n_inf",
+        "label": "n barre inferiori",
+        "unit": "-",
+        "default": 4,
+        "note": "Numero barre inferiori",
+        "group": "Armature longitudinali",
+        "options": null,
+        "source": "B24"
+      },
+      {
+        "key": "phi_st",
+        "label": "ϕ staffa",
+        "unit": "mm",
+        "default": 8,
+        "note": "Staffa chiusa",
+        "group": "Armature trasversali",
+        "options": null,
+        "source": "B34"
+      },
+      {
+        "key": "s",
+        "label": "s — Passo armatura trasversale",
+        "unit": "mm",
+        "default": 100,
+        "note": "Passo effettivo",
+        "group": "Armature trasversali",
+        "options": null,
+        "source": "B35"
+      },
+      {
+        "key": "bracci",
+        "label": "n bracci efficaci",
+        "unit": "-",
+        "default": 2,
+        "note": "Sezione complessiva della staffa",
+        "group": "Armature trasversali",
+        "options": null,
+        "source": "B36"
+      },
+      {
+        "key": "prima",
+        "label": "Distanza prima staffa dal pilastro",
+        "unit": "mm",
+        "default": 50,
+        "note": "Solo zona dissipativa",
+        "group": "Armature trasversali",
+        "options": null,
+        "source": "B37"
+      },
+      {
+        "key": "gancio",
+        "label": "Ganci staffe",
+        "unit": "°",
+        "default": 135,
+        "note": "Ganci di contenimento",
+        "group": "Armature trasversali",
+        "options": null,
+        "source": "B38"
+      },
+      {
+        "key": "coda",
+        "label": "Coda gancio",
+        "unit": "ϕ",
+        "default": 10,
+        "note": "Prolungamento rettilineo",
+        "group": "Armature trasversali",
+        "options": null,
+        "source": "B39"
+      }
+    ],
+    "sheet": "Dettagli Travi"
+  },
+  "Pilastri": {
+    "fields": [
+      {
+        "key": "classe",
+        "label": "Comportamento strutturale",
+        "unit": "-",
+        "default": "CD A",
+        "note": "Selezionare CD A, CD B o Non dissipativo",
+        "group": "Input generali",
+        "options": [
+          "CD A",
+          "CD B",
+          "Non dissipativo"
+        ],
+        "source": "B5"
+      },
+      {
+        "key": "primario",
+        "label": "Pilastro primario",
+        "unit": "-",
+        "default": "Sì",
+        "note": "Rilevante per confinamento dissipativo",
+        "group": "Input generali",
+        "options": [
+          "Sì",
+          "No"
+        ],
+        "source": "B6"
+      },
+      {
+        "key": "zona",
+        "label": "Sezione in zona dissipativa",
+        "unit": "-",
+        "default": "Sì",
+        "note": "Attiva i dettagli locali",
+        "group": "Input generali",
+        "options": [
+          "Sì",
+          "No"
+        ],
+        "source": "B7"
+      },
+      {
+        "key": "fck",
+        "label": "fck — Resistenza caratteristica cls",
+        "unit": "MPa",
+        "default": 35,
+        "note": "Input materiale",
+        "group": "Input generali",
+        "options": null,
+        "source": "B8"
+      },
+      {
+        "key": "fyk",
+        "label": "fyk — Resistenza barre longitudinali",
+        "unit": "MPa",
+        "default": 450,
+        "note": "Input materiale",
+        "group": "Input generali",
+        "options": null,
+        "source": "B9"
+      },
+      {
+        "key": "fyk_st",
+        "label": "fyk,st — Resistenza staffe",
+        "unit": "MPa",
+        "default": 450,
+        "note": "Input materiale",
+        "group": "Input generali",
+        "options": null,
+        "source": "B10"
+      },
+      {
+        "key": "gamma_s",
+        "label": "γs — Coefficiente parziale acciaio",
+        "unit": "-",
+        "default": 1.15,
+        "note": "Coefficiente parziale",
+        "group": "Input generali",
+        "options": null,
+        "source": "B11"
+      },
+      {
+        "key": "ned",
+        "label": "NEd — Compressione di progetto [4.1.46]",
+        "unit": "kN",
+        "default": 500,
+        "note": "Compressione assiale di progetto",
+        "group": "Input generali",
+        "options": null,
+        "source": "B13"
+      },
+      {
+        "key": "ned_slv",
+        "label": "NEd,SLV — Compressione sismica per νd [7.4.29]",
+        "unit": "kN",
+        "default": 500,
+        "note": "Sforzo normale della combinazione sismica SLV usato in νd; nei progetti precedenti vale NEd.",
+        "group": "Input generali",
+        "options": null
+      },
+      {
+        "key": "b",
+        "label": "b — Larghezza sezione",
+        "unit": "mm",
+        "default": 400,
+        "note": "Lato sezione",
+        "group": "Input generali",
+        "options": null,
+        "source": "B14"
+      },
+      {
+        "key": "h",
+        "label": "h — Altezza della sezione",
+        "unit": "mm",
+        "default": 400,
+        "note": "Dimensione della sezione nel piano d’inflessione; NTC §7.4.6.1.2.",
+        "group": "Input generali",
+        "options": null,
+        "source": "B15"
+      },
+      {
+        "key": "altezza",
+        "label": "H — Altezza libera pilastro",
+        "unit": "mm",
+        "default": 3000,
+        "note": "Altezza libera del pilastro",
+        "group": "Input generali",
+        "options": null,
+        "source": "B16"
+      },
+      {
+        "key": "theta",
+        "label": "θ — indice effetti secondo ordine",
+        "unit": "-",
+        "default": 0,
+        "note": "Circolare C7.4.6.1.2: resta θ ≤ 0,3",
+        "group": "Input generali",
+        "options": null,
+        "source": "B17"
+      },
+      {
+        "key": "secondo_ordine",
+        "label": "Trattamento del secondo ordine",
+        "unit": "-",
+        "default": "Non necessario",
+        "note": "Per θ>0,10 applicare §7.3.1 e §7.4.6.1.2",
+        "group": "Input generali",
+        "options": [
+          "Non necessario",
+          "Amplificazione 1/(1-θ)",
+          "Analisi non lineare",
+          "Limite geometrico 1/20"
+        ],
+        "source": "B19"
+      },
+      {
+        "key": "n_sup",
+        "label": "n barre superiori",
+        "unit": "-",
+        "default": 4,
+        "note": "Numero barre sul lato superiore, inclusi gli spigoli",
+        "group": "Armature longitudinali",
+        "options": null,
+        "source": "B22"
+      },
+      {
+        "key": "phi_sup",
+        "label": "ϕ barre superiori",
+        "unit": "mm",
+        "default": 20,
+        "note": "Diametro armatura longitudinale superiore",
+        "group": "Armature longitudinali",
+        "options": null,
+        "source": "B23"
+      },
+      {
+        "key": "n_inf",
+        "label": "n barre inferiori",
+        "unit": "-",
+        "default": 4,
+        "note": "Numero barre sul lato inferiore, inclusi gli spigoli",
+        "group": "Armature longitudinali",
+        "options": null,
+        "source": "B24"
+      },
+      {
+        "key": "phi_inf",
+        "label": "ϕ barre inferiori",
+        "unit": "mm",
+        "default": 20,
+        "note": "Diametro armatura longitudinale inferiore",
+        "group": "Armature longitudinali",
+        "options": null,
+        "source": "B25"
+      },
+      {
+        "key": "n_lat",
+        "label": "n barre laterali per lato",
+        "unit": "-",
+        "default": 2,
+        "note": "Numero barre intermedie replicato su ciascun lato",
+        "group": "Armature longitudinali",
+        "options": null,
+        "source": "B26"
+      },
+      {
+        "key": "phi_lat",
+        "label": "ϕ barre laterali",
+        "unit": "mm",
+        "default": 20,
+        "note": "Diametro armatura longitudinale laterale",
+        "group": "Armature longitudinali",
+        "options": null,
+        "source": "B27"
+      },
+      {
+        "key": "interasse",
+        "label": "Interasse massimo dichiarato",
+        "unit": "mm",
+        "default": 180,
+        "note": "Massimo lungo il perimetro",
+        "group": "Armature longitudinali",
+        "options": null,
+        "source": "B34"
+      },
+      {
+        "key": "phi_st",
+        "label": "ϕ staffe",
+        "unit": "mm",
+        "default": 8,
+        "note": "Diametro effettivo",
+        "group": "Armature trasversali",
+        "options": null,
+        "source": "B41"
+      },
+      {
+        "key": "s",
+        "label": "s — Passo armatura trasversale",
+        "unit": "mm",
+        "default": 100,
+        "note": "Passo effettivo",
+        "group": "Armature trasversali",
+        "options": null,
+        "source": "B42"
+      },
+      {
+        "key": "vincolate",
+        "label": "Distanza barre vincolate dichiarata",
+        "unit": "mm",
+        "default": 150,
+        "note": "Tra barre consecutive trattenute",
+        "group": "Armature trasversali",
+        "options": null,
+        "source": "B43"
+      },
+      {
+        "key": "giunzioni",
+        "label": "Giunzioni in zona dissipativa",
+        "unit": "-",
+        "default": "No",
+        "note": "Saldature/meccaniche vietate salvo eccezioni qualificate",
+        "group": "Armature trasversali",
+        "options": [
+          "No",
+          "Sì"
+        ],
+        "source": "B45"
+      },
+      {
+        "key": "c",
+        "label": "c — Copriferro nominale",
+        "unit": "mm",
+        "default": 30,
+        "note": "Misurato al bordo esterno della staffa; necessario al calcolo del nucleo.",
+        "group": "Confinamento completo",
+        "options": null
+      },
+      {
+        "key": "gamma_c",
+        "label": "γc — Coefficiente calcestruzzo",
+        "unit": "—",
+        "default": 1.5,
+        "note": "NTC 2018 §4.1.2.1.1.",
+        "group": "Confinamento completo",
+        "options": null
+      },
+      {
+        "key": "alpha_cc",
+        "label": "αcc — Coefficiente lunga durata",
+        "unit": "—",
+        "default": 0.85,
+        "note": "NTC 2018 §4.1.2.1.1.",
+        "group": "Confinamento completo",
+        "options": null
+      },
+      {
+        "key": "es",
+        "label": "Es — Modulo elastico acciaio",
+        "unit": "MPa",
+        "default": 200000,
+        "note": "Usato in εsy,d = fyd/Es.",
+        "group": "Confinamento completo",
+        "options": null
+      },
+      {
+        "key": "mu_phi",
+        "label": "μφ — Duttilità richiesta allo SLC",
+        "unit": "—",
+        "default": 5,
+        "note": "Domanda allo SLC da analisi; valore iniziale dimostrativo da assegnare al progetto.",
+        "group": "Confinamento completo",
+        "options": null
+      },
+      {
+        "key": "posizione",
+        "label": "Posizione della sezione",
+        "unit": "—",
+        "default": "Spiccato",
+        "note": "Relazione [7.4.29] allo spiccato dei primari e alle estremità dei secondari.",
+        "group": "Confinamento completo",
+        "options": [
+          "Spiccato",
+          "Altra estremità"
+        ]
+      }
+    ],
+    "sheet": "Dettagli Pilastri"
+  },
+  "Nodi": {
+    "fields": [
+      {
+        "key": "classe",
+        "label": "Comportamento strutturale",
+        "unit": "-",
+        "default": "CD B",
+        "note": "Selezionare CD A, CD B o Non dissipativo",
+        "group": "Input generali",
+        "options": [
+          "CD A",
+          "CD B",
+          "Non dissipativo"
+        ],
+        "source": "B5"
+      },
+      {
+        "key": "tipo_nodo",
+        "label": "Tipo nodo",
+        "unit": "-",
+        "default": "Interno",
+        "note": "Interno o esterno",
+        "group": "Input generali",
+        "options": [
+          "Interno",
+          "Esterno"
+        ],
+        "source": "B6"
+      },
+      {
+        "key": "confinato",
+        "label": "Nodo interamente confinato",
+        "unit": "-",
+        "default": "Sì",
+        "note": "Definizione secondo §7.4.4.3",
+        "group": "Input generali",
+        "options": [
+          "Sì",
+          "No"
+        ],
+        "source": "B7"
+      },
+      {
+        "key": "resistenza",
+        "label": "Verifica resistente separata soddisfatta",
+        "unit": "-",
+        "default": "Sì",
+        "note": "Prerequisito separato dai dettagli",
+        "group": "Input generali",
+        "options": [
+          "Sì",
+          "No"
+        ],
+        "source": "B8"
+      },
+      {
+        "key": "b",
+        "label": "bc — Larghezza pilastro",
+        "unit": "mm",
+        "default": 400,
+        "note": "Ortogonalmente all’asse trave",
+        "group": "Input generali",
+        "options": null,
+        "source": "B9"
+      },
+      {
+        "key": "h",
+        "label": "hc — Altezza pilastro",
+        "unit": "mm",
+        "default": 400,
+        "note": "Sezione del pilastro",
+        "group": "Input generali",
+        "options": null,
+        "source": "B10"
+      },
+      {
+        "key": "b_trave",
+        "label": "b trave",
+        "unit": "mm",
+        "default": 300,
+        "note": "Larghezza trave",
+        "group": "Input generali",
+        "options": null,
+        "source": "B11"
+      },
+      {
+        "key": "h_trave",
+        "label": "h trave",
+        "unit": "mm",
+        "default": 500,
+        "note": "Altezza trave",
+        "group": "Input generali",
+        "options": null,
+        "source": "B12"
+      },
+      {
+        "key": "ecc",
+        "label": "Eccentricità assi trave-pilastro",
+        "unit": "mm",
+        "default": 50,
+        "note": "Da evitare; soglia bc/4",
+        "group": "Input generali",
+        "options": null,
+        "source": "B13"
+      },
+      {
+        "key": "arm_ecc",
+        "label": "Armatura dedicata all’eccentricità",
+        "unit": "-",
+        "default": "Sì",
+        "note": "Necessaria se e > bc/4",
+        "group": "Input generali",
+        "options": [
+          "Sì",
+          "No"
+        ],
+        "source": "B14"
+      },
+      {
+        "key": "phi_long",
+        "label": "ϕ barre longitudinali pilastro",
+        "unit": "mm",
+        "default": 20,
+        "note": "Barre che attraversano il nodo",
+        "group": "Input generali",
+        "options": null,
+        "source": "B15"
+      },
+      {
+        "key": "s_inf",
+        "label": "Passo staffe zona inferiore",
+        "unit": "mm",
+        "default": 100,
+        "note": "Adiacente al nodo",
+        "group": "Input generali",
+        "options": null,
+        "source": "B16"
+      },
+      {
+        "key": "s_sup",
+        "label": "Passo staffe zona superiore",
+        "unit": "mm",
+        "default": 100,
+        "note": "Adiacente al nodo",
+        "group": "Input generali",
+        "options": null,
+        "source": "B17"
+      },
+      {
+        "key": "s",
+        "label": "s — Passo armatura trasversale",
+        "unit": "mm",
+        "default": 150,
+        "note": "Confinamento orizzontale",
+        "group": "Input generali",
+        "options": null,
+        "source": "B18"
+      },
+      {
+        "key": "phi_st",
+        "label": "ϕ staffe nodo",
+        "unit": "mm",
+        "default": 8,
+        "note": "Diametro effettivo",
+        "group": "Input generali",
+        "options": null,
+        "source": "B19"
+      },
+      {
+        "key": "gancio",
+        "label": "Angolo ganci",
+        "unit": "°",
+        "default": 135,
+        "note": "Dettaglio staffe",
+        "group": "Input generali",
+        "options": null,
+        "source": "B20"
+      },
+      {
+        "key": "coda",
+        "label": "Coda gancio",
+        "unit": "ϕ",
+        "default": 10,
+        "note": "Prolungamento",
+        "group": "Input generali",
+        "options": null,
+        "source": "B21"
+      },
+      {
+        "key": "sovrapp",
+        "label": "Sovrapposizione nel nodo",
+        "unit": "-",
+        "default": "No",
+        "note": "Da evitare; vietata nelle zone dissipative",
+        "group": "Input generali",
+        "options": [
+          "No",
+          "Sì"
+        ],
+        "source": "B22"
+      },
+      {
+        "key": "l_prov",
+        "label": "Lunghezza sovrapposizione effettiva",
+        "unit": "mm",
+        "default": 1000,
+        "note": "Se applicabile",
+        "group": "Input generali",
+        "options": null,
+        "source": "B23"
+      },
+      {
+        "key": "l_req",
+        "label": "Lunghezza richiesta",
+        "unit": "mm",
+        "default": 900,
+        "note": "Da calcolo di ancoraggio",
+        "group": "Input generali",
+        "options": null,
+        "source": "B24"
+      },
+      {
+        "key": "interferro",
+        "label": "Interferro nella sovrapposizione",
+        "unit": "mm",
+        "default": 40,
+        "note": "Deve essere ≤4ϕ",
+        "group": "Input generali",
+        "options": null,
+        "source": "B25"
+      },
+      {
+        "key": "ancoraggio",
+        "label": "Ancoraggio a 1,25 fyk soddisfatto",
+        "unit": "-",
+        "default": "Sì",
+        "note": "Esito della verifica di ancoraggio a 1,25 fyk, inclusa la limitazione [7.4.27] quando applicabile",
+        "group": "Input generali",
+        "options": [
+          "Sì",
+          "No"
+        ],
+        "source": "B26"
+      },
+      {
+        "key": "contenimento",
+        "label": "Barre ancorate entro staffe pilastro",
+        "unit": "-",
+        "default": "Sì",
+        "note": "Contenimento richiesto",
+        "group": "Input generali",
+        "options": [
+          "Sì",
+          "No"
+        ],
+        "source": "B27"
+      },
+      {
+        "key": "schema_c",
+        "label": "Schema — Copriferro",
+        "default": 30,
+        "unit": "mm",
+        "options": null,
+        "group": "Rappresentazione armature",
+        "note": "Dato grafico. Non sostituisce una verifica resistente del nodo."
+      },
+      {
+        "key": "schema_n_trave",
+        "label": "Schema — Barre per faccia trave",
+        "default": 3,
+        "unit": "—",
+        "options": null,
+        "group": "Rappresentazione armature",
+        "note": "Dato grafico. Non sostituisce una verifica resistente del nodo."
+      },
+      {
+        "key": "schema_n_pilastro",
+        "label": "Schema — Barre per faccia pilastro",
+        "default": 3,
+        "unit": "—",
+        "options": null,
+        "group": "Rappresentazione armature",
+        "note": "Dato grafico. Non sostituisce una verifica resistente del nodo."
+      }
+    ],
+    "sheet": "Dettagli Nodi"
+  },
+  "Fondazioni superficiali": {
+    "fields": [
+      {
+        "key": "tipo_fond",
+        "label": "Tipologia",
+        "unit": "-",
+        "default": "Platea",
+        "note": "Plinto, Trave di fondazione o Platea",
+        "group": "Input generali",
+        "options": [
+          "Platea",
+          "Trave di fondazione",
+          "Plinto"
+        ],
+        "source": "B5"
+      },
+      {
+        "key": "metodo",
+        "label": "Metodo azioni in fondazione",
+        "unit": "-",
+        "default": "Analisi non dissipativa",
+        "note": "Una delle tre alternative del §7.2.5",
+        "group": "Input generali",
+        "options": [
+          "Analisi non dissipativa",
+          "Capacità",
+          "Amplificazione"
+        ],
+        "source": "B6"
+      },
+      {
+        "key": "ampl",
+        "label": "Fattore di amplificazione adottato",
+        "unit": "-",
+        "default": 1.1,
+        "note": "Richiesto 1,30 CD A; 1,10 CD B",
+        "group": "Input generali",
+        "options": null,
+        "source": "B7"
+      },
+      {
+        "key": "fck",
+        "label": "fck — Resistenza caratteristica cls",
+        "unit": "MPa",
+        "default": 35,
+        "note": "Input materiale",
+        "group": "Input generali",
+        "options": null,
+        "source": "B8"
+      },
+      {
+        "key": "fyk",
+        "label": "fyk — Resistenza barre longitudinali",
+        "unit": "MPa",
+        "default": 450,
+        "note": "Input materiale",
+        "group": "Input generali",
+        "options": null,
+        "source": "B9"
+      },
+      {
+        "key": "b",
+        "label": "b — Larghezza fascia o sezione",
+        "unit": "mm",
+        "default": 1000,
+        "note": "Per platea: fascia considerata",
+        "group": "Input generali",
+        "options": null,
+        "source": "B10"
+      },
+      {
+        "key": "lunghezza",
+        "label": "L / lunghezza",
+        "unit": "mm",
+        "default": 1000,
+        "note": "Dimensione in pianta",
+        "group": "Input generali",
+        "options": null,
+        "source": "B11"
+      },
+      {
+        "key": "h",
+        "label": "h — Spessore o altezza",
+        "unit": "mm",
+        "default": 500,
+        "note": "Spessore/altezza",
+        "group": "Input generali",
+        "options": null,
+        "source": "B12"
+      },
+      {
+        "key": "c",
+        "label": "Copriferro nominale",
+        "unit": "mm",
+        "default": 50,
+        "note": "Da esposizione e tolleranza — input dedicato",
+        "group": "Input generali",
+        "options": null,
+        "source": "B13"
+      },
+      {
+        "key": "phi_xs",
+        "label": "ϕ X superiore",
+        "unit": "mm",
+        "default": 16,
+        "note": "Diametro barre maglia X superiore",
+        "group": "Input generali",
+        "options": null,
+        "source": "B14"
+      },
+      {
+        "key": "n_xs",
+        "label": "n ferri X superiori",
+        "unit": "-",
+        "default": 7,
+        "note": "Numero di barre nella fascia considerata",
+        "group": "Input generali",
+        "options": null,
+        "source": "B15"
+      },
+      {
+        "key": "phi_xi",
+        "label": "ϕ X inferiore",
+        "unit": "mm",
+        "default": 16,
+        "note": "Diametro barre maglia X inferiore",
+        "group": "Input generali",
+        "options": null,
+        "source": "B16"
+      },
+      {
+        "key": "n_xi",
+        "label": "n ferri X inferiori",
+        "unit": "-",
+        "default": 7,
+        "note": "Numero di barre nella fascia considerata",
+        "group": "Input generali",
+        "options": null,
+        "source": "B17"
+      },
+      {
+        "key": "phi_ys",
+        "label": "ϕ Y superiore",
+        "unit": "mm",
+        "default": 16,
+        "note": "Diametro barre maglia Y superiore",
+        "group": "Input generali",
+        "options": null,
+        "source": "B18"
+      },
+      {
+        "key": "n_ys",
+        "label": "n ferri Y superiori",
+        "unit": "-",
+        "default": 7,
+        "note": "Numero di barre nella fascia considerata",
+        "group": "Input generali",
+        "options": null,
+        "source": "B19"
+      },
+      {
+        "key": "phi_yi",
+        "label": "ϕ Y inferiore",
+        "unit": "mm",
+        "default": 16,
+        "note": "Diametro barre maglia Y inferiore",
+        "group": "Input generali",
+        "options": null,
+        "source": "B20"
+      },
+      {
+        "key": "n_yi",
+        "label": "n ferri Y inferiori",
+        "unit": "-",
+        "default": 7,
+        "note": "Numero di barre nella fascia considerata",
+        "group": "Input generali",
+        "options": null,
+        "source": "B21"
+      },
+      {
+        "key": "reticolo",
+        "label": "Reticolo o piastra di collegamento",
+        "unit": "-",
+        "default": "Sì",
+        "note": "Consente di trascurare gli spostamenti relativi se adeguato",
+        "group": "Collegamenti e spostamenti",
+        "options": [
+          "Sì",
+          "No"
+        ],
+        "source": "B29"
+      },
+      {
+        "key": "spostamenti",
+        "label": "Spostamenti relativi valutati",
+        "unit": "-",
+        "default": "No",
+        "note": "Alternativa al collegamento",
+        "group": "Collegamenti e spostamenti",
+        "options": [
+          "Sì",
+          "No"
+        ],
+        "source": "B30"
+      },
+      {
+        "key": "distanza",
+        "label": "Distanza elemento di collegamento",
+        "unit": "mm",
+        "default": 800,
+        "note": "Deve essere ≤1,00 m",
+        "group": "Collegamenti e spostamenti",
+        "options": null,
+        "source": "B31"
+      },
+      {
+        "key": "suolo",
+        "label": "Profilo stratigrafico",
+        "unit": "-",
+        "default": "B",
+        "note": "A, B, C, D; E va assimilato a C o D secondo addensamento/consistenza",
+        "group": "Collegamenti e spostamenti",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E→C",
+          "E→D"
+        ],
+        "source": "B32"
+      },
+      {
+        "key": "nsd",
+        "label": "Nsd — Forza verticale media",
+        "unit": "kN",
+        "default": 1000,
+        "note": "Forze verticali medie sugli elementi collegati",
+        "group": "Collegamenti e spostamenti",
+        "options": null,
+        "source": "B33"
+      },
+      {
+        "key": "amax",
+        "label": "amax — Accelerazione al sito",
+        "unit": "m/s²",
+        "default": 2.5,
+        "note": "Accelerazione massima attesa al sito",
+        "group": "Collegamenti e spostamenti",
+        "options": null,
+        "source": "B34"
+      },
+      {
+        "key": "capacita",
+        "label": "Capacità assiale collegamento",
+        "unit": "kN",
+        "default": 100,
+        "note": "Capacità di progetto disponibile",
+        "group": "Collegamenti e spostamenti",
+        "options": null,
+        "source": "B35"
+      },
+      {
+        "key": "classe",
+        "label": "Classe della struttura in elevazione",
+        "unit": "—",
+        "default": "CD B",
+        "note": "Selezionare CD A o CD B — usata solo se Metodo azioni = Amplificazione",
+        "group": "Input generali",
+        "options": [
+          "CD A",
+          "CD B"
+        ],
+        "source": "G6"
+      },
+      {
+        "key": "phi_st",
+        "label": "Diametro staffe trave di fondazione",
+        "default": 8,
+        "unit": "mm",
+        "options": null,
+        "group": "Armature trasversali trave",
+        "note": "Dati per lo schema. La resistenza a taglio e i dettagli delle staffe richiedono una verifica separata."
+      },
+      {
+        "key": "s_st",
+        "label": "Passo staffe trave di fondazione",
+        "default": 200,
+        "unit": "mm",
+        "options": null,
+        "group": "Armature trasversali trave",
+        "note": "Dati per lo schema. La resistenza a taglio e i dettagli delle staffe richiedono una verifica separata."
+      },
+      {
+        "key": "bracci_st",
+        "label": "Bracci efficaci staffa trave",
+        "default": 2,
+        "unit": "—",
+        "options": null,
+        "group": "Armature trasversali trave",
+        "note": "Dati per lo schema. La resistenza a taglio e i dettagli delle staffe richiedono una verifica separata."
+      }
+    ],
+    "sheet": "Fondazioni Superficiali"
+  },
+  "Pali": {
+    "fields": [
+      {
+        "key": "classe",
+        "label": "Comportamento strutturale",
+        "unit": "-",
+        "default": "Non dissipativo",
+        "note": "Classe della struttura sovrastante",
+        "group": "Input generali",
+        "options": [
+          "CD A",
+          "CD B",
+          "Non dissipativo"
+        ],
+        "source": "B5"
+      },
+      {
+        "key": "diametro",
+        "label": "Diametro D",
+        "unit": "mm",
+        "default": 800,
+        "note": "Per palo circolare",
+        "group": "Input generali",
+        "options": null,
+        "source": "B6"
+      },
+      {
+        "key": "lunghezza",
+        "label": "Lunghezza palo",
+        "unit": "mm",
+        "default": 20000,
+        "note": "Lunghezza complessiva",
+        "group": "Input generali",
+        "options": null,
+        "source": "B7"
+      },
+      {
+        "key": "fck",
+        "label": "fck — Resistenza caratteristica cls",
+        "unit": "MPa",
+        "default": 35,
+        "note": "Input materiale",
+        "group": "Input generali",
+        "options": null,
+        "source": "B8"
+      },
+      {
+        "key": "fyk",
+        "label": "fyk — Resistenza barre longitudinali",
+        "unit": "MPa",
+        "default": 450,
+        "note": "Input materiale",
+        "group": "Input generali",
+        "options": null,
+        "source": "B9"
+      },
+      {
+        "key": "capacita_non_esclusa",
+        "label": "Possibile raggiungimento capacità",
+        "unit": "-",
+        "default": "No",
+        "note": "Se Sì, attiva i dettagli dissipativi locali",
+        "group": "Input generali",
+        "options": [
+          "No",
+          "Sì"
+        ],
+        "source": "B10"
+      },
+      {
+        "key": "c",
+        "label": "Copriferro nominale",
+        "unit": "mm",
+        "default": 50,
+        "note": "Da esposizione e tolleranza — input dedicato",
+        "group": "Input generali",
+        "options": null,
+        "source": "B11"
+      },
+      {
+        "key": "n_long",
+        "label": "n barre longitudinali",
+        "unit": "-",
+        "default": 20,
+        "note": "Distribuite lungo il perimetro",
+        "group": "Armature e zona dissipativa",
+        "options": null,
+        "source": "B17"
+      },
+      {
+        "key": "phi_long",
+        "label": "ϕ barre longitudinali",
+        "unit": "mm",
+        "default": 20,
+        "note": "Diametro effettivo",
+        "group": "Armature e zona dissipativa",
+        "options": null,
+        "source": "B18"
+      },
+      {
+        "key": "phi_st",
+        "label": "ϕ staffe/spirale",
+        "unit": "mm",
+        "default": 10,
+        "note": "Diametro trasversale",
+        "group": "Armature e zona dissipativa",
+        "options": null,
+        "source": "B20"
+      },
+      {
+        "key": "s",
+        "label": "s — Passo armatura trasversale",
+        "unit": "mm",
+        "default": 120,
+        "note": "Passo effettivo",
+        "group": "Armature e zona dissipativa",
+        "options": null,
+        "source": "B21"
+      },
+      {
+        "key": "l_zona",
+        "label": "Estensione zona dissipativa adottata",
+        "unit": "mm",
+        "default": 5000,
+        "note": "Da testa o a cavallo del contatto",
+        "group": "Armature e zona dissipativa",
+        "options": null,
+        "source": "B22"
+      },
+      {
+        "key": "ratio_taglio",
+        "label": "Capacità a taglio / domanda",
+        "unit": "-",
+        "default": 1.5,
+        "note": "Richiesto ≥1,3 se capacità non esclusa",
+        "group": "Armature e zona dissipativa",
+        "options": null,
+        "source": "B23"
+      },
+      {
+        "key": "ratio_normale",
+        "label": "Tensione normale media / fcd",
+        "unit": "-",
+        "default": 0.3,
+        "note": "Richiesto <0,45",
+        "group": "Armature e zona dissipativa",
+        "options": null,
+        "source": "B24"
+      },
+      {
+        "key": "ratio_momento",
+        "label": "Momento elastico / MRd",
+        "unit": "-",
+        "default": 1.3,
+        "note": "Richiesto <1,5",
+        "group": "Armature e zona dissipativa",
+        "options": null,
+        "source": "B25"
+      },
+      {
+        "key": "posizione",
+        "label": "Posizione zona dissipativa",
+        "unit": "—",
+        "default": "Profondità",
+        "note": "Testa (10D) o Profondità/contatto stratigrafico (5D) — rilevante solo se \"Raggiungimento capacità non escluso\" = Sì",
+        "group": "Armature e zona dissipativa",
+        "options": [
+          "Testa",
+          "Profondità"
+        ],
+        "source": "G10"
+      }
+    ],
+    "sheet": "Fondazioni Profonde"
+  },
+  "Pareti": {
+    "fields": [
+      {
+        "key": "b",
+        "label": "bw — Spessore parete",
+        "default": 250,
+        "unit": "mm",
+        "options": null,
+        "note": "",
+        "group": "Geometria e armature"
+      },
+      {
+        "key": "h",
+        "label": "lw — Lunghezza in pianta",
+        "default": 3000,
+        "unit": "mm",
+        "options": null,
+        "note": "",
+        "group": "Geometria e armature"
+      },
+      {
+        "key": "altezza",
+        "label": "Altezza libera interpiano",
+        "default": 3000,
+        "unit": "mm",
+        "options": null,
+        "note": "",
+        "group": "Geometria e armature"
+      },
+      {
+        "key": "c",
+        "label": "Copriferro nominale",
+        "default": 30,
+        "unit": "mm",
+        "options": null,
+        "note": "",
+        "group": "Geometria e armature"
+      },
+      {
+        "key": "phi_v",
+        "label": "Diametro verticale, due facce",
+        "default": 12,
+        "unit": "mm",
+        "options": null,
+        "note": "",
+        "group": "Geometria e armature"
+      },
+      {
+        "key": "s_v",
+        "label": "Passo barre verticali",
+        "default": 200,
+        "unit": "mm",
+        "options": null,
+        "note": "",
+        "group": "Geometria e armature"
+      },
+      {
+        "key": "phi_h",
+        "label": "Diametro orizzontale, due facce",
+        "default": 10,
+        "unit": "mm",
+        "options": null,
+        "note": "",
+        "group": "Geometria e armature"
+      },
+      {
+        "key": "s_h",
+        "label": "Passo barre orizzontali",
+        "default": 200,
+        "unit": "mm",
+        "options": null,
+        "note": "",
+        "group": "Geometria e armature"
+      },
+      {
+        "key": "legature",
+        "label": "Legature per metro quadrato",
+        "default": 9,
+        "unit": "1/m²",
+        "options": null,
+        "note": "",
+        "group": "Geometria e armature"
+      },
+      {
+        "key": "zona_dissipativa",
+        "label": "Zona dissipativa (non implementata)",
+        "default": "No",
+        "unit": "—",
+        "options": [
+          "Sì",
+          "No"
+        ],
+        "note": "Dato assegnato dal progettista; vedere il campo del modulo.",
+        "group": "Geometria e armature"
+      },
+      {
+        "key": "arm_inclinate",
+        "label": "Travi di collegamento con armature inclinate",
+        "default": "No",
+        "unit": "—",
+        "options": [
+          "Sì",
+          "No"
+        ],
+        "note": "Dato assegnato dal progettista; vedere il campo del modulo.",
+        "group": "Geometria e armature"
+      },
+      {
+        "key": "compressione_alta",
+        "label": "Parti con deformazione compressione > 0,2%",
+        "default": "No",
+        "unit": "—",
+        "options": [
+          "Sì",
+          "No"
+        ],
+        "note": "Dato assegnato dal progettista; vedere il campo del modulo.",
+        "group": "Geometria e armature"
+      },
+      {
+        "key": "appoggio_diretto",
+        "label": "Assenza di appoggio in falso",
+        "default": "Sì",
+        "unit": "—",
+        "options": [
+          "Sì",
+          "No"
+        ],
+        "note": "Dato assegnato dal progettista; vedere il campo del modulo.",
+        "group": "Geometria e armature"
+      }
+    ]
+  }
+}

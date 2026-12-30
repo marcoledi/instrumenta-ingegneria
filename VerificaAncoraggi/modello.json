@@ -1,0 +1,2554 @@
+{
+  "sheets": [
+    "Input",
+    "Verifiche Trazione",
+    "Verifiche Taglio",
+    "Input Armatura",
+    "Sostitutive Trazione",
+    "Sostitutive Taglio"
+  ],
+  "sections": {
+    "Input": [
+      {
+        "title": "CARICHI",
+        "rows": [
+          "s0_B4",
+          "s0_B5",
+          "s0_B6",
+          "s0_B7"
+        ]
+      },
+      {
+        "title": "MATERIALI",
+        "rows": [
+          "s0_B9",
+          "s0_B10",
+          "s0_B11",
+          "s0_B12",
+          "s0_B13",
+          "s0_B14",
+          "s0_B15",
+          "s0_B16",
+          "s0_B17"
+        ]
+      },
+      {
+        "title": "GEOMETRIA — MATERIALE DI SUPPORTO",
+        "rows": [
+          "s0_B19",
+          "s0_B20",
+          "s0_B21",
+          "s0_B22",
+          "s0_B23",
+          "s0_B24",
+          "s0_B25",
+          "s0_B26",
+          "s0_B27"
+        ]
+      },
+      {
+        "title": "GEOMETRIA — ANCORAGGIO",
+        "rows": [
+          "s0_B29",
+          "s0_B30",
+          "s0_B31",
+          "s0_B32",
+          "s0_B33",
+          "s0_B34",
+          "s0_B35",
+          "s0_B36"
+        ]
+      },
+      {
+        "title": "FATTORI PARZIALI ",
+        "rows": [
+          "s0_B38",
+          "s0_B39",
+          "s0_B40",
+          "s0_B41",
+          "s0_B42",
+          "s0_B43",
+          "s0_B44",
+          "s0_B45",
+          "s0_B46"
+        ]
+      }
+    ],
+    "Verifiche Trazione": [
+      {
+        "title": "VERIFICA 1 — ROTTURA ACCIAIO A TRAZIONE",
+        "rows": [
+          "s1_B4",
+          "s1_B5",
+          "s1_B6",
+          "s1_B7",
+          "s1_B8",
+          "s1_B9"
+        ]
+      },
+      {
+        "title": "VERIFICA 2 — CONO DI CALCESTRUZZO",
+        "rows": [
+          "s1_B11",
+          "s1_B12",
+          "s1_B13",
+          "s1_B14",
+          "s1_B15",
+          "s1_B16",
+          "s1_B17",
+          "s1_B18",
+          "s1_B19",
+          "s1_B20",
+          "s1_B21",
+          "s1_B22",
+          "s1_B23",
+          "s1_B24",
+          "s1_B25",
+          "s1_B26",
+          "s1_B27",
+          "s1_B28",
+          "s1_B29",
+          "s1_B30"
+        ]
+      },
+      {
+        "title": "VERIFICA 3 — ROTTURA COMBINATA SFILAMENTO E ROTTURA CLS",
+        "rows": [
+          "s1_B32",
+          "s1_B33",
+          "s1_B34",
+          "s1_B35",
+          "s1_B36",
+          "s1_B37",
+          "s1_B38",
+          "s1_B39",
+          "s1_B40",
+          "s1_B41",
+          "s1_B42",
+          "s1_B43",
+          "s1_B44",
+          "s1_B45",
+          "s1_B46",
+          "s1_B47",
+          "s1_B48",
+          "s1_B49",
+          "s1_B50",
+          "s1_B51"
+        ]
+      },
+      {
+        "title": "VERIFICA 4 — SPLITTING",
+        "rows": [
+          "s1_B53",
+          "s1_B54",
+          "s1_B55",
+          "s1_B56",
+          "s1_B57",
+          "s1_B58",
+          "s1_B59",
+          "s1_B60",
+          "s1_B61",
+          "s1_B62",
+          "s1_B63",
+          "s1_B64",
+          "s1_B65",
+          "s1_B66",
+          "s1_B67",
+          "s1_B68",
+          "s1_B69",
+          "s1_B70"
+        ]
+      },
+      {
+        "title": "VERIFICA 5 — ROTTURA PER BLOW-OUT DEL CALCESTRUZZO",
+        "rows": [
+          "s1_B72",
+          "s1_B73",
+          "s1_B74",
+          "s1_B75",
+          "s1_B76",
+          "s1_B77",
+          "s1_B78",
+          "s1_B79"
+        ]
+      }
+    ],
+    "Verifiche Taglio": [
+      {
+        "title": "VERIFICA 6 — ROTTURA ACCIAIO A TAGLIO",
+        "rows": [
+          "s2_B4",
+          "s2_B5",
+          "s2_B6",
+          "s2_B7",
+          "s2_B8",
+          "s2_B9",
+          "s2_B10",
+          "s2_B11",
+          "s2_B12",
+          "s2_B13",
+          "s2_B14",
+          "s2_B15",
+          "s2_B16",
+          "s2_B17",
+          "s2_B18",
+          "s2_B19"
+        ]
+      },
+      {
+        "title": "VERIFICA 7 — PRY-OUT",
+        "rows": [
+          "s2_B21",
+          "s2_B22",
+          "s2_B23",
+          "s2_B24",
+          "s2_B25",
+          "s2_B26",
+          "s2_B27",
+          "s2_B28",
+          "s2_B29"
+        ]
+      },
+      {
+        "title": "VERIFICA 8 — ROTTURA DEL BORDO DI CALCESTRUZZO",
+        "rows": [
+          "s2_B31",
+          "s2_B32",
+          "s2_B33",
+          "s2_B34",
+          "s2_B35",
+          "s2_B36",
+          "s2_B37",
+          "s2_B38",
+          "s2_B39",
+          "s2_B40",
+          "s2_B41",
+          "s2_B42",
+          "s2_B43",
+          "s2_B44",
+          "s2_B45",
+          "s2_B46",
+          "s2_B47",
+          "s2_B48",
+          "s2_B49",
+          "s2_B50",
+          "s2_B51"
+        ]
+      },
+      {
+        "title": "VERIFICA 10 — INTERAZIONE TRAZIONE/TAGLIO",
+        "rows": [
+          "s2_B53",
+          "s2_B54",
+          "s2_B55",
+          "s2_B56"
+        ]
+      },
+      {
+        "title": "VERIFICHE DI INTERAZIONE",
+        "rows": [
+          "s2_B58",
+          "s2_B59",
+          "s2_B60"
+        ]
+      },
+      {
+        "title": "RISULTATO COMPLESSIVO",
+        "rows": [
+          "s2_B62"
+        ]
+      }
+    ],
+    "Input Armatura": [
+      {
+        "title": "GEOMETRIA — ARMATURA SUPPLEMENTARE",
+        "rows": [
+          "s3_B4",
+          "s3_B5",
+          "s3_B6",
+          "s3_B7",
+          "s3_B8",
+          "s3_B9",
+          "s3_B10"
+        ]
+      }
+    ],
+    "Sostitutive Trazione": [
+      {
+        "title": "VERIFICA 2A — ARMATURA SUPPLEMENTARE IN SOSTITUZIONE DEL CONO",
+        "rows": [
+          "s4_B4",
+          "s4_B5",
+          "s4_B6",
+          "s4_B7",
+          "s4_B8",
+          "s4_B9",
+          "s4_B10",
+          "s4_B11",
+          "s4_B12",
+          "s4_B13",
+          "s4_B14",
+          "s4_B15",
+          "s4_B16",
+          "s4_B17"
+        ]
+      },
+      {
+        "title": "VERIFICA 4A — ARMATURA SUPPLEMENTARE PER SPLITTING",
+        "rows": [
+          "s4_B19",
+          "s4_B20",
+          "s4_B21",
+          "s4_B22",
+          "s4_B23",
+          "s4_B24",
+          "s4_B25",
+          "s4_B26",
+          "s4_B27",
+          "s4_B28",
+          "s4_B29",
+          "s4_B30"
+        ]
+      },
+      {
+        "title": "VERIFICA 2B — ANCORAGGIO BARRE NELLA SOLETTA: ROTTURA ACCIAIO",
+        "rows": [
+          "s4_B32",
+          "s4_B33",
+          "s4_B34",
+          "s4_B35",
+          "s4_B36",
+          "s4_B37",
+          "s4_B38",
+          "s4_B39",
+          "s4_B40",
+          "s4_B41"
+        ]
+      },
+      {
+        "title": "VERIFICA 2C — ANCORAGGIO BARRE NELLA SOLETTA: CONO DI CALCESTRUZZO",
+        "rows": [
+          "s4_B43",
+          "s4_B44",
+          "s4_B45",
+          "s4_B46",
+          "s4_B47",
+          "s4_B48",
+          "s4_B49",
+          "s4_B50",
+          "s4_B51",
+          "s4_B52",
+          "s4_B53",
+          "s4_B54",
+          "s4_B55",
+          "s4_B56",
+          "s4_B57",
+          "s4_B58",
+          "s4_B59"
+        ]
+      },
+      {
+        "title": "VERIFICA 2D — ANCORAGGIO BARRE NELLA SOLETTA: ROTTURA COMBINATA",
+        "rows": [
+          "s4_B61",
+          "s4_B62",
+          "s4_B63",
+          "s4_B64",
+          "s4_B65",
+          "s4_B66",
+          "s4_B67",
+          "s4_B68",
+          "s4_B69",
+          "s4_B70",
+          "s4_B71",
+          "s4_B72",
+          "s4_B73",
+          "s4_B74",
+          "s4_B75",
+          "s4_B76",
+          "s4_B77",
+          "s4_B78",
+          "s4_B79",
+          "s4_B80",
+          "s4_B81",
+          "s4_B82"
+        ]
+      }
+    ],
+    "Sostitutive Taglio": [
+      {
+        "title": "VERIFICA 9 — ARMATURA SUPPLEMENTARE A TAGLIO",
+        "rows": [
+          "s5_B4",
+          "s5_B5",
+          "s5_B6",
+          "s5_B7",
+          "s5_B8",
+          "s5_B9",
+          "s5_B10",
+          "s5_B11",
+          "s5_B12",
+          "s5_B13",
+          "s5_B14"
+        ]
+      },
+      {
+        "title": "VERIFICA 10 — INTERAZIONE TRAZIONE/TAGLIO",
+        "rows": [
+          "s5_B16",
+          "s5_B17",
+          "s5_B18",
+          "s5_B19"
+        ]
+      },
+      {
+        "title": "VERIFICHE DI INTERAZIONE",
+        "rows": [
+          "s5_B21",
+          "s5_B22",
+          "s5_B23"
+        ]
+      },
+      {
+        "title": "RISULTATO COMPLESSIVO",
+        "rows": [
+          "s5_B25"
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "s0_B4": {
+      "label": "NEd,max — singolo ancorante",
+      "unit": "kN",
+      "note": "Trazione di progetto massima sul singolo ancorante.",
+      "sheet": "Input",
+      "row": 4
+    },
+    "s0_B5": {
+      "label": "NEd,g — gruppo",
+      "unit": "kN",
+      "note": "Trazione totale di progetto sul gruppo.",
+      "sheet": "Input",
+      "row": 5
+    },
+    "s0_B6": {
+      "label": "VEd,max — singolo ancorante",
+      "unit": "kN",
+      "note": "Taglio di progetto massimo sul singolo ancorante.",
+      "sheet": "Input",
+      "row": 6
+    },
+    "s0_B7": {
+      "label": "VEd,g — gruppo",
+      "unit": "kN",
+      "note": "Taglio totale di progetto sul gruppo.",
+      "sheet": "Input",
+      "row": 7
+    },
+    "s0_B9": {
+      "label": "fck",
+      "unit": "MPa",
+      "note": "Resistenza cilindrica caratteristica del calcestruzzo.",
+      "sheet": "Input",
+      "row": 9
+    },
+    "s0_B10": {
+      "label": "fuk,anc",
+      "unit": "MPa",
+      "note": "Resistenza ultima della barra ancorata.",
+      "sheet": "Input",
+      "row": 10
+    },
+    "s0_B11": {
+      "label": "fyk,anc",
+      "unit": "MPa",
+      "note": "Snervamento della barra ancorata.",
+      "sheet": "Input",
+      "row": 11
+    },
+    "s0_B12": {
+      "label": "fyk,re",
+      "unit": "MPa",
+      "note": "Snervamento armatura supplementare, ≤600 MPa.",
+      "sheet": "Input",
+      "row": 12
+    },
+    "s0_B13": {
+      "label": "Situazione di progetto",
+      "unit": "-",
+      "note": "Selezione per i fattori parziali.",
+      "sheet": "Input",
+      "row": 13
+    },
+    "s0_B14": {
+      "label": "Armatura suppl. a trazione — modalità",
+      "unit": "-",
+      "note": "AUTO: richiesta se la verifica del cono di calcestruzzo non è soddisfatta; SI/NO: forzatura manuale.",
+      "sheet": "Input",
+      "row": 14
+    },
+    "s0_B15": {
+      "label": "Armatura suppl. a trazione — necessaria",
+      "unit": "-",
+      "note": "Esito automatico basato sull’utilizzo della verifica 2 — cono di calcestruzzo.",
+      "sheet": "Input",
+      "row": 15
+    },
+    "s0_B16": {
+      "label": "Armatura suppl. a taglio — modalità",
+      "unit": "-",
+      "note": "AUTO: richiesta se la verifica della rottura del bordo non è soddisfatta; SI/NO: forzatura manuale.",
+      "sheet": "Input",
+      "row": 16
+    },
+    "s0_B17": {
+      "label": "Armatura suppl. a taglio — necessaria",
+      "unit": "-",
+      "note": "Esito automatico basato sull’utilizzo della verifica 7 — rottura del bordo.",
+      "sheet": "Input",
+      "row": 17
+    },
+    "s0_B19": {
+      "label": "n1 — connettori fila 1",
+      "unit": "-",
+      "note": "Numero di connettori nella prima fila (da sinistra a destra).",
+      "sheet": "Input",
+      "row": 19
+    },
+    "s0_B20": {
+      "label": "n2 — connettori fila 2",
+      "unit": "-",
+      "note": "Numero di connettori nella seconda fila; 0 = fila assente. La fila 2 è allineata a sinistra.",
+      "sheet": "Input",
+      "row": 20
+    },
+    "s0_B21": {
+      "label": "sx — passo nella fila",
+      "unit": "mm",
+      "note": "Interasse tra connettori della stessa fila; deve essere >0 se una fila contiene più di un connettore.",
+      "sheet": "Input",
+      "row": 21
+    },
+    "s0_B22": {
+      "label": "sy — distanza tra le file",
+      "unit": "mm",
+      "note": "Interasse tra fila 1 e fila 2; deve essere >0 quando n2 > 0.",
+      "sheet": "Input",
+      "row": 22
+    },
+    "s0_B23": {
+      "label": "cL",
+      "unit": "mm",
+      "note": "Bordo sinistro.",
+      "sheet": "Input",
+      "row": 23
+    },
+    "s0_B24": {
+      "label": "cR",
+      "unit": "mm",
+      "note": "Bordo destro.",
+      "sheet": "Input",
+      "row": 24
+    },
+    "s0_B25": {
+      "label": "cT",
+      "unit": "mm",
+      "note": "Bordo superiore.",
+      "sheet": "Input",
+      "row": 25
+    },
+    "s0_B26": {
+      "label": "cB",
+      "unit": "mm",
+      "note": "Bordo inferiore.",
+      "sheet": "Input",
+      "row": 26
+    },
+    "s0_B27": {
+      "label": "h",
+      "unit": "mm",
+      "note": "Spessore elemento.",
+      "sheet": "Input",
+      "row": 27
+    },
+    "s0_B29": {
+      "label": "Barra M",
+      "unit": "-",
+      "note": "Selezione del diametro nominale dalla tabella delle filettature metriche ISO.",
+      "sheet": "Input",
+      "row": 29
+    },
+    "s0_B30": {
+      "label": "Anom",
+      "unit": "mm²",
+      "note": "Area nominale della barra selezionata.",
+      "sheet": "Input",
+      "row": 30
+    },
+    "s0_B31": {
+      "label": "Ares",
+      "unit": "mm²",
+      "note": "Area resistente della filettatura della barra selezionata.",
+      "sheet": "Input",
+      "row": 31
+    },
+    "s0_B32": {
+      "label": "heff",
+      "unit": "mm",
+      "note": "Profondità efficace.",
+      "sheet": "Input",
+      "row": 32
+    },
+    "s0_B33": {
+      "label": "eN,x",
+      "unit": "mm",
+      "note": "Eccentricità trazione lungo x.",
+      "sheet": "Input",
+      "row": 33
+    },
+    "s0_B34": {
+      "label": "eN,y",
+      "unit": "mm",
+      "note": "Eccentricità trazione lungo y.",
+      "sheet": "Input",
+      "row": 34
+    },
+    "s0_B35": {
+      "label": "eV",
+      "unit": "mm",
+      "note": "Eccentricità risultante di taglio.",
+      "sheet": "Input",
+      "row": 35
+    },
+    "s0_B36": {
+      "label": "αV",
+      "unit": "°",
+      "note": "Angolo rispetto alla normale al bordo.",
+      "sheet": "Input",
+      "row": 36
+    },
+    "s0_B38": {
+      "label": "γc",
+      "unit": "-",
+      "note": "Tabella 4.1.",
+      "sheet": "Input",
+      "row": 38
+    },
+    "s0_B39": {
+      "label": "γinst",
+      "unit": "-",
+      "note": "Sensibilità all’installazione; usato in γMc,N.",
+      "sheet": "Input",
+      "row": 39
+    },
+    "s0_B40": {
+      "label": "γMs,N",
+      "unit": "-",
+      "note": "Tabella 4.1.",
+      "sheet": "Input",
+      "row": 40
+    },
+    "s0_B41": {
+      "label": "γMs,V",
+      "unit": "-",
+      "note": "Tabella 4.1.",
+      "sheet": "Input",
+      "row": 41
+    },
+    "s0_B42": {
+      "label": "γMc,N",
+      "unit": "-",
+      "note": "γc·γinst.",
+      "sheet": "Input",
+      "row": 42
+    },
+    "s0_B43": {
+      "label": "γMc,V",
+      "unit": "-",
+      "note": "γc.",
+      "sheet": "Input",
+      "row": 43
+    },
+    "s0_B44": {
+      "label": "γMp",
+      "unit": "-",
+      "note": "γMc,N.",
+      "sheet": "Input",
+      "row": 44
+    },
+    "s0_B45": {
+      "label": "γMsp",
+      "unit": "-",
+      "note": "γMc,N.",
+      "sheet": "Input",
+      "row": 45
+    },
+    "s0_B46": {
+      "label": "γMs,re",
+      "unit": "-",
+      "note": "Tabella 4.1.",
+      "sheet": "Input",
+      "row": 46
+    },
+    "s1_B4": {
+      "label": "NEd,max",
+      "unit": "kN",
+      "note": "Dato agente.",
+      "sheet": "Verifiche Trazione",
+      "row": 4
+    },
+    "s1_B5": {
+      "label": "N0Rk,s",
+      "unit": "kN",
+      "note": "Ares·fuk",
+      "sheet": "Verifiche Trazione",
+      "row": 5
+    },
+    "s1_B6": {
+      "label": "γMs,N",
+      "unit": "-",
+      "note": "Fattore parziale.",
+      "sheet": "Verifiche Trazione",
+      "row": 6
+    },
+    "s1_B7": {
+      "label": "NRd,s",
+      "unit": "kN",
+      "note": "N0Rk,s/γMs,N.",
+      "sheet": "Verifiche Trazione",
+      "row": 7
+    },
+    "s1_B8": {
+      "label": "utilizzo",
+      "unit": "-",
+      "note": "NEd,max/NRd,s.",
+      "sheet": "Verifiche Trazione",
+      "row": 8
+    },
+    "s1_B9": {
+      "label": "esito",
+      "unit": "-",
+      "note": "Verifica singolo ancorante.",
+      "sheet": "Verifiche Trazione",
+      "row": 9
+    },
+    "s1_B11": {
+      "label": "fck",
+      "unit": "MPa",
+      "note": "Dato materiale.",
+      "sheet": "Verifiche Trazione",
+      "row": 11
+    },
+    "s1_B12": {
+      "label": "hef",
+      "unit": "mm",
+      "note": "Profondità efficace.",
+      "sheet": "Verifiche Trazione",
+      "row": 12
+    },
+    "s1_B13": {
+      "label": "kucr,N",
+      "unit": "-",
+      "note": "Coefficiente per cono in calcestruzzo non fessurato.",
+      "sheet": "Verifiche Trazione",
+      "row": 13
+    },
+    "s1_B14": {
+      "label": "ccr,N",
+      "unit": "mm",
+      "note": "Distanza caratteristica; se 0 si assume 1,5hef.",
+      "sheet": "Verifiche Trazione",
+      "row": 14
+    },
+    "s1_B15": {
+      "label": "ccr,N adottato",
+      "unit": "mm",
+      "note": "ETA oppure 1,5hef.",
+      "sheet": "Verifiche Trazione",
+      "row": 15
+    },
+    "s1_B16": {
+      "label": "scr,N",
+      "unit": "mm",
+      "note": "2ccr,N.",
+      "sheet": "Verifiche Trazione",
+      "row": 16
+    },
+    "s1_B17": {
+      "label": "A0c,N",
+      "unit": "mm²",
+      "note": "scr,N².",
+      "sheet": "Verifiche Trazione",
+      "row": 17
+    },
+    "s1_B18": {
+      "label": "Ac,N",
+      "unit": "mm²",
+      "note": "Area proiettata effettiva della sola fila 1.",
+      "sheet": "Verifiche Trazione",
+      "row": 18
+    },
+    "s1_B19": {
+      "label": "ψs,N",
+      "unit": "-",
+      "note": "Effetto bordo riferito alla sola fila 1.",
+      "sheet": "Verifiche Trazione",
+      "row": 19
+    },
+    "s1_B20": {
+      "label": "ψec,N",
+      "unit": "-",
+      "note": "Eccentricità in due direzioni.",
+      "sheet": "Verifiche Trazione",
+      "row": 20
+    },
+    "s1_B21": {
+      "label": "ψre,N",
+      "unit": "-",
+      "note": "Formula (7.5); assunto 1,0.",
+      "sheet": "Verifiche Trazione",
+      "row": 21
+    },
+    "s1_B22": {
+      "label": "ψM,N",
+      "unit": "-",
+      "note": "Formula (7.7); assunto 1,0 in assenza dei dati CEd e z.",
+      "sheet": "Verifiche Trazione",
+      "row": 22
+    },
+    "s1_B23": {
+      "label": "N0Rk,c",
+      "unit": "kN",
+      "note": "kucr,N·√fck·hef^1,5.",
+      "sheet": "Verifiche Trazione",
+      "row": 23
+    },
+    "s1_B24": {
+      "label": "NRk,c",
+      "unit": "kN",
+      "note": "Formula (7.1).",
+      "sheet": "Verifiche Trazione",
+      "row": 24
+    },
+    "s1_B25": {
+      "label": "γMc,N",
+      "unit": "-",
+      "note": "Fattore parziale.",
+      "sheet": "Verifiche Trazione",
+      "row": 25
+    },
+    "s1_B26": {
+      "label": "NRd,c",
+      "unit": "kN",
+      "note": "NRk,c/γMc,N.",
+      "sheet": "Verifiche Trazione",
+      "row": 26
+    },
+    "s1_B27": {
+      "label": "NEd,g",
+      "unit": "kN",
+      "note": "Azione gruppo.",
+      "sheet": "Verifiche Trazione",
+      "row": 27
+    },
+    "s1_B28": {
+      "label": "utilizzo",
+      "unit": "-",
+      "note": "NEd,g/NRd,c.",
+      "sheet": "Verifiche Trazione",
+      "row": 28
+    },
+    "s1_B29": {
+      "label": "esito",
+      "unit": "-",
+      "note": "Verifica gruppo.",
+      "sheet": "Verifiche Trazione",
+      "row": 29
+    },
+    "s1_B30": {
+      "label": "Armatura supplementare a trazione necessaria",
+      "unit": "-",
+      "note": "PRESENTE quando φre e nre,N sono valorizzati; altrimenti indica se l’armatura supplementare è necessaria in base alla verifica del cono.",
+      "sheet": "Verifiche Trazione",
+      "row": 30
+    },
+    "s1_B32": {
+      "label": "τRk,ucr",
+      "unit": "MPa",
+      "note": "Assunto 15 MPa.",
+      "sheet": "Verifiche Trazione",
+      "row": 32
+    },
+    "s1_B33": {
+      "label": "d",
+      "unit": "mm",
+      "note": "Diametro nominale ricavato dalla barra M selezionata.",
+      "sheet": "Verifiche Trazione",
+      "row": 33
+    },
+    "s1_B34": {
+      "label": "hef",
+      "unit": "mm",
+      "note": "Profondità efficace.",
+      "sheet": "Verifiche Trazione",
+      "row": 34
+    },
+    "s1_B35": {
+      "label": "ψ0sus",
+      "unit": "-",
+      "note": "Fattore per carico sostenuto.",
+      "sheet": "Verifiche Trazione",
+      "row": 35
+    },
+    "s1_B36": {
+      "label": "αsus",
+      "unit": "-",
+      "note": "Quota delle azioni sostenute.",
+      "sheet": "Verifiche Trazione",
+      "row": 36
+    },
+    "s1_B37": {
+      "label": "ψsus",
+      "unit": "-",
+      "note": "Carico sostenuto.",
+      "sheet": "Verifiche Trazione",
+      "row": 37
+    },
+    "s1_B38": {
+      "label": "scr,Np",
+      "unit": "mm",
+      "note": "Formula (7.15).",
+      "sheet": "Verifiche Trazione",
+      "row": 38
+    },
+    "s1_B39": {
+      "label": "A0p,N",
+      "unit": "mm²",
+      "note": "scr,Np².",
+      "sheet": "Verifiche Trazione",
+      "row": 39
+    },
+    "s1_B40": {
+      "label": "Ap,N",
+      "unit": "mm²",
+      "note": "Area bond effettiva della sola fila 1 secondo EN 1992-4 §7.2.1.6; ccr,Np = scr,Np/2.",
+      "sheet": "Verifiche Trazione",
+      "row": 40
+    },
+    "s1_B41": {
+      "label": "ψg,Np",
+      "unit": "-",
+      "note": "Effetto gruppo.",
+      "sheet": "Verifiche Trazione",
+      "row": 41
+    },
+    "s1_B42": {
+      "label": "ψs,Np",
+      "unit": "-",
+      "note": "Effetto bordo.",
+      "sheet": "Verifiche Trazione",
+      "row": 42
+    },
+    "s1_B43": {
+      "label": "ψec,Np",
+      "unit": "-",
+      "note": "Eccentricità.",
+      "sheet": "Verifiche Trazione",
+      "row": 43
+    },
+    "s1_B44": {
+      "label": "ψre,N",
+      "unit": "-",
+      "note": "Come Formula (7.5); assunto 1,0.",
+      "sheet": "Verifiche Trazione",
+      "row": 44
+    },
+    "s1_B45": {
+      "label": "N0Rk,p",
+      "unit": "kN",
+      "note": "Formula (7.14).",
+      "sheet": "Verifiche Trazione",
+      "row": 45
+    },
+    "s1_B46": {
+      "label": "NRk,p",
+      "unit": "kN",
+      "note": "Formula (7.13).",
+      "sheet": "Verifiche Trazione",
+      "row": 46
+    },
+    "s1_B47": {
+      "label": "γMp",
+      "unit": "-",
+      "note": "Fattore parziale.",
+      "sheet": "Verifiche Trazione",
+      "row": 47
+    },
+    "s1_B48": {
+      "label": "NRd,p",
+      "unit": "kN",
+      "note": "NRk,p/γMp.",
+      "sheet": "Verifiche Trazione",
+      "row": 48
+    },
+    "s1_B49": {
+      "label": "NEd,g",
+      "unit": "kN",
+      "note": "Azione gruppo.",
+      "sheet": "Verifiche Trazione",
+      "row": 49
+    },
+    "s1_B50": {
+      "label": "utilizzo",
+      "unit": "-",
+      "note": "NEd,g/NRd,p.",
+      "sheet": "Verifiche Trazione",
+      "row": 50
+    },
+    "s1_B51": {
+      "label": "esito",
+      "unit": "-",
+      "note": "Verifica gruppo.",
+      "sheet": "Verifiche Trazione",
+      "row": 51
+    },
+    "s1_B53": {
+      "label": "Esenzione 1 — geometria §7.2.1.7(2)b.1",
+      "unit": "-",
+      "note": "Automatica: SI se distanze dai bordi e spessore soddisfano i limiti normativi.",
+      "sheet": "Verifiche Trazione",
+      "row": 53
+    },
+    "s1_B54": {
+      "label": "Esenzione 2 — armatura e fessurazione §7.2.1.7(2)b.2",
+      "unit": "-",
+      "note": "Impostare SI solo se le resistenze sono calcolate per calcestruzzo fessurato e l’armatura resiste alle forze di splitting limitando wk ≤ 0,3 mm.",
+      "sheet": "Verifiche Trazione",
+      "row": 54
+    },
+    "s1_B55": {
+      "label": "Verifica splitting necessaria",
+      "unit": "-",
+      "note": "NO se almeno una delle due esenzioni è soddisfatta; altrimenti SI.",
+      "sheet": "Verifiche Trazione",
+      "row": 55
+    },
+    "s1_B56": {
+      "label": "ccr,sp",
+      "unit": "mm",
+      "note": "1,5 heff. Dato ETA",
+      "sheet": "Verifiche Trazione",
+      "row": 56
+    },
+    "s1_B57": {
+      "label": "hmin,sp",
+      "unit": "mm",
+      "note": "2 heff. Dato ETA",
+      "sheet": "Verifiche Trazione",
+      "row": 57
+    },
+    "s1_B58": {
+      "label": "A0c,sp",
+      "unit": "mm²",
+      "note": "(2ccr,sp)².",
+      "sheet": "Verifiche Trazione",
+      "row": 58
+    },
+    "s1_B59": {
+      "label": "Ac,sp",
+      "unit": "mm²",
+      "note": "Area effettiva.",
+      "sheet": "Verifiche Trazione",
+      "row": 59
+    },
+    "s1_B60": {
+      "label": "ψs,sp",
+      "unit": "-",
+      "note": "Effetto bordo.",
+      "sheet": "Verifiche Trazione",
+      "row": 60
+    },
+    "s1_B61": {
+      "label": "ψec,sp",
+      "unit": "-",
+      "note": "Eccentricità.",
+      "sheet": "Verifiche Trazione",
+      "row": 61
+    },
+    "s1_B62": {
+      "label": "ψh,sp",
+      "unit": "-",
+      "note": "Formula (7.24): usa la minima distanza dal bordo c1; esponente 2/3 e limite ≤2.",
+      "sheet": "Verifiche Trazione",
+      "row": 62
+    },
+    "s1_B63": {
+      "label": "N0Rk,sp",
+      "unit": "kN",
+      "note": "Resistenza caratteristica di riferimento per splitting; 0 attiva il fallback conservativo.",
+      "sheet": "Verifiche Trazione",
+      "row": 63
+    },
+    "s1_B64": {
+      "label": "N0Rk,sp adottato",
+      "unit": "kN",
+      "note": "min (N0Rk,p ; N0Rk,c)",
+      "sheet": "Verifiche Trazione",
+      "row": 64
+    },
+    "s1_B65": {
+      "label": "NRk,sp",
+      "unit": "kN",
+      "note": "Formula (7.23).",
+      "sheet": "Verifiche Trazione",
+      "row": 65
+    },
+    "s1_B66": {
+      "label": "NRd,sp",
+      "unit": "kN",
+      "note": "NRk,sp/γMsp.",
+      "sheet": "Verifiche Trazione",
+      "row": 66
+    },
+    "s1_B67": {
+      "label": "NEd,g",
+      "unit": "kN",
+      "note": "Azione gruppo.",
+      "sheet": "Verifiche Trazione",
+      "row": 67
+    },
+    "s1_B68": {
+      "label": "utilizzo",
+      "unit": "-",
+      "note": "NEd,g/NRd,sp.",
+      "sheet": "Verifiche Trazione",
+      "row": 68
+    },
+    "s1_B69": {
+      "label": "esito",
+      "unit": "-",
+      "note": "Verifica gruppo o NON RICHIESTA.",
+      "sheet": "Verifiche Trazione",
+      "row": 69
+    },
+    "s1_B70": {
+      "label": "Armatura supplementare per splitting necessaria",
+      "unit": "-",
+      "note": "PRESENTE quando φre e nre,N sono valorizzati; altrimenti indica se l’armatura supplementare è necessaria in base alla verifica a splitting.",
+      "sheet": "Verifiche Trazione",
+      "row": 70
+    },
+    "s1_B72": {
+      "label": "Tipologia di ancorante",
+      "unit": "-",
+      "note": "La verifica blow-out del §7.2.1.8 riguarda ancoranti a testa e ancoranti meccanici undercut che agiscono come ancoranti a testa.",
+      "sheet": "Verifiche Trazione",
+      "row": 72
+    },
+    "s1_B73": {
+      "label": "Applicabilità tipologica",
+      "unit": "-",
+      "note": "Non applicabile agli ancoranti chimici ad aderenza.",
+      "sheet": "Verifiche Trazione",
+      "row": 73
+    },
+    "s1_B74": {
+      "label": "cmin",
+      "unit": "mm",
+      "note": "Minima distanza dal bordo, usata per il controllo preliminare di applicabilità geometrica.",
+      "sheet": "Verifiche Trazione",
+      "row": 74
+    },
+    "s1_B75": {
+      "label": "0,5·heff",
+      "unit": "mm",
+      "note": "Limite geometrico del §7.2.1.8(1).",
+      "sheet": "Verifiche Trazione",
+      "row": 75
+    },
+    "s1_B76": {
+      "label": "Condizione c ≤ 0,5·heff",
+      "unit": "-",
+      "note": "Il blow-out è da considerare, per ciascun bordo, solo se la distanza dal bordo è ≤ 0,5·heff.",
+      "sheet": "Verifiche Trazione",
+      "row": 76
+    },
+    "s1_B77": {
+      "label": "Verifica blow-out richiesta",
+      "unit": "-",
+      "note": "SI solo per tipologia applicabile e condizione geometrica soddisfatta.",
+      "sheet": "Verifiche Trazione",
+      "row": 77
+    },
+    "s1_B78": {
+      "label": "NEd,g",
+      "unit": "kN",
+      "note": "Azione di trazione del gruppo.",
+      "sheet": "Verifiche Trazione",
+      "row": 78
+    },
+    "s1_B79": {
+      "label": "esito",
+      "unit": "-",
+      "note": "Esito automatico di applicabilità della verifica blow-out.",
+      "sheet": "Verifiche Trazione",
+      "row": 79
+    },
+    "s2_B4": {
+      "label": "VEd,max",
+      "unit": "kN",
+      "note": "Dato agente.",
+      "sheet": "Verifiche Taglio",
+      "row": 4
+    },
+    "s2_B5": {
+      "label": "V0Rk,s",
+      "unit": "kN",
+      "note": "Formula (7.34) con Ares della filettatura selezionata; riduzione 0,8 verificata con heff/d.",
+      "sheet": "Verifiche Taglio",
+      "row": 5
+    },
+    "s2_B6": {
+      "label": "k7",
+      "unit": "-",
+      "note": "1,0 per singolo ancorante o acciaio duttile; 0,8 per gruppo con A5≤8%.",
+      "sheet": "Verifiche Taglio",
+      "row": 6
+    },
+    "s2_B7": {
+      "label": "Taglio con braccio di leva?",
+      "unit": "-",
+      "note": "SI attiva le Formule (7.37)–(7.38); NO usa il taglio senza leva.",
+      "sheet": "Verifiche Taglio",
+      "row": 7
+    },
+    "s2_B8": {
+      "label": "la — braccio di leva",
+      "unit": "mm",
+      "note": "Distanza efficace secondo §6.2.2.3(3).",
+      "sheet": "Verifiche Taglio",
+      "row": 8
+    },
+    "s2_B9": {
+      "label": "M0Rk,s",
+      "unit": "kN·mm",
+      "note": "Momento caratteristico del singolo ancorante.",
+      "sheet": "Verifiche Taglio",
+      "row": 9
+    },
+    "s2_B10": {
+      "label": "αM",
+      "unit": "-",
+      "note": "αM=1,0 libero di ruotare; αM=2,0 completamente vincolato.",
+      "sheet": "Verifiche Taglio",
+      "row": 10
+    },
+    "s2_B11": {
+      "label": "Correzione grout (7.36)?",
+      "unit": "-",
+      "note": "SI applica la correzione grout della Formula (7.36).",
+      "sheet": "Verifiche Taglio",
+      "row": 11
+    },
+    "s2_B12": {
+      "label": "tgrout",
+      "unit": "mm",
+      "note": "Spessore grout; deve essere ≤d/2 quando applicato.",
+      "sheet": "Verifiche Taglio",
+      "row": 12
+    },
+    "s2_B13": {
+      "label": "VRk,s",
+      "unit": "kN",
+      "note": "Formula (7.35), valida anche con grout di spessore ≤ d/2; oltre d/2 e fino a min(40 mm; 5d) Formula (7.36), alle condizioni di §6.2.2.3(2).",
+      "sheet": "Verifiche Taglio",
+      "row": 13
+    },
+    "s2_B14": {
+      "label": "VRk,s,M",
+      "unit": "kN",
+      "note": "Formule (7.37)–(7.38), solo con braccio di leva.",
+      "sheet": "Verifiche Taglio",
+      "row": 14
+    },
+    "s2_B15": {
+      "label": "VRk,s adottato",
+      "unit": "kN",
+      "note": "Selezione automatica con/senza braccio di leva.",
+      "sheet": "Verifiche Taglio",
+      "row": 15
+    },
+    "s2_B16": {
+      "label": "γMs,V",
+      "unit": "-",
+      "note": "Fattore parziale.",
+      "sheet": "Verifiche Taglio",
+      "row": 16
+    },
+    "s2_B17": {
+      "label": "VRd,s",
+      "unit": "kN",
+      "note": "VRk,s/γMs,V.",
+      "sheet": "Verifiche Taglio",
+      "row": 17
+    },
+    "s2_B18": {
+      "label": "utilizzo",
+      "unit": "-",
+      "note": "VEd,max/VRd,s.",
+      "sheet": "Verifiche Taglio",
+      "row": 18
+    },
+    "s2_B19": {
+      "label": "esito",
+      "unit": "-",
+      "note": "Verifica singolo ancorante.",
+      "sheet": "Verifiche Taglio",
+      "row": 19
+    },
+    "s2_B21": {
+      "label": "k8",
+      "unit": "-",
+      "note": "Coefficiente per pry-out.",
+      "sheet": "Verifiche Taglio",
+      "row": 21
+    },
+    "s2_B22": {
+      "label": "NRk,c",
+      "unit": "kN",
+      "note": "Dal cono, per gruppo caricato a taglio.",
+      "sheet": "Verifiche Taglio",
+      "row": 22
+    },
+    "s2_B23": {
+      "label": "NRk,p",
+      "unit": "kN",
+      "note": "Dal bond, per gruppo caricato a taglio.",
+      "sheet": "Verifiche Taglio",
+      "row": 23
+    },
+    "s2_B24": {
+      "label": "VRk,cp",
+      "unit": "kN",
+      "note": "k8·min(NRk,c;NRk,p).",
+      "sheet": "Verifiche Taglio",
+      "row": 24
+    },
+    "s2_B25": {
+      "label": "γMc,V",
+      "unit": "-",
+      "note": "Fattore parziale.",
+      "sheet": "Verifiche Taglio",
+      "row": 25
+    },
+    "s2_B26": {
+      "label": "VRd,cp",
+      "unit": "kN",
+      "note": "VRk,cp/γMc,V.",
+      "sheet": "Verifiche Taglio",
+      "row": 26
+    },
+    "s2_B27": {
+      "label": "VEd,g",
+      "unit": "kN",
+      "note": "Azione gruppo.",
+      "sheet": "Verifiche Taglio",
+      "row": 27
+    },
+    "s2_B28": {
+      "label": "utilizzo",
+      "unit": "-",
+      "note": "VEd,g/VRd,cp.",
+      "sheet": "Verifiche Taglio",
+      "row": 28
+    },
+    "s2_B29": {
+      "label": "esito",
+      "unit": "-",
+      "note": "Verifica gruppo.",
+      "sheet": "Verifiche Taglio",
+      "row": 29
+    },
+    "s2_B31": {
+      "label": "c1",
+      "unit": "mm",
+      "note": "Bordo superiore cT, adottato sempre.",
+      "sheet": "Verifiche Taglio",
+      "row": 31
+    },
+    "s2_B32": {
+      "label": "c2",
+      "unit": "mm",
+      "note": "Bordo parallelo minimo.",
+      "sheet": "Verifiche Taglio",
+      "row": 32
+    },
+    "s2_B33": {
+      "label": "sV",
+      "unit": "mm",
+      "note": "Estensione parallela al bordo della fila più vicina al bordo cT (fila 2 se presente), con passo limitato a 3c1: §6.2.2.2, §7.2.2.5(7) e Fig. 7.14.",
+      "sheet": "Verifiche Taglio",
+      "row": 33
+    },
+    "s2_B34": {
+      "label": "dnom",
+      "unit": "mm",
+      "note": "Diametro nominale ricavato dalla barra M selezionata.",
+      "sheet": "Verifiche Taglio",
+      "row": 34
+    },
+    "s2_B35": {
+      "label": "lf",
+      "unit": "mm",
+      "note": "Lunghezza efficace, Formula (7.43): lf = min(hef; 12dnom), oltre M24 min(hef; max(8dnom; 300 mm)).",
+      "sheet": "Verifiche Taglio",
+      "row": 35
+    },
+    "s2_B36": {
+      "label": "h",
+      "unit": "mm",
+      "note": "Spessore elemento.",
+      "sheet": "Verifiche Taglio",
+      "row": 36
+    },
+    "s2_B37": {
+      "label": "α",
+      "unit": "-",
+      "note": "Formula (7.42), potenza 0,5.",
+      "sheet": "Verifiche Taglio",
+      "row": 37
+    },
+    "s2_B38": {
+      "label": "β",
+      "unit": "-",
+      "note": "Formula (7.43), potenza 0,2.",
+      "sheet": "Verifiche Taglio",
+      "row": 38
+    },
+    "s2_B39": {
+      "label": "A0c,V",
+      "unit": "mm²",
+      "note": "4,5c1².",
+      "sheet": "Verifiche Taglio",
+      "row": 39
+    },
+    "s2_B40": {
+      "label": "Ac,V",
+      "unit": "mm²",
+      "note": "Area effettiva della fila più vicina al bordo, limitata dai bordi laterali (1,5c1), dallo spessore (1,5c1) e con passo ≤ 3c1: §7.2.2.5(7), Fig. 7.14.",
+      "sheet": "Verifiche Taglio",
+      "row": 40
+    },
+    "s2_B41": {
+      "label": "ψs,V",
+      "unit": "-",
+      "note": "Effetto secondo bordo.",
+      "sheet": "Verifiche Taglio",
+      "row": 41
+    },
+    "s2_B42": {
+      "label": "ψh,V",
+      "unit": "-",
+      "note": "Spessore, potenza 0,5.",
+      "sheet": "Verifiche Taglio",
+      "row": 42
+    },
+    "s2_B43": {
+      "label": "ψec,V",
+      "unit": "-",
+      "note": "Eccentricità.",
+      "sheet": "Verifiche Taglio",
+      "row": 43
+    },
+    "s2_B44": {
+      "label": "ψα,V",
+      "unit": "-",
+      "note": "Inclinazione.",
+      "sheet": "Verifiche Taglio",
+      "row": 44
+    },
+    "s2_B45": {
+      "label": "ψre,V",
+      "unit": "-",
+      "note": "Armatura al bordo.",
+      "sheet": "Verifiche Taglio",
+      "row": 45
+    },
+    "s2_B46": {
+      "label": "V0Rk,c",
+      "unit": "kN",
+      "note": "Formula (7.41): k9·dnom^α·lf^β·√fck·c1^1,5.",
+      "sheet": "Verifiche Taglio",
+      "row": 46
+    },
+    "s2_B47": {
+      "label": "VRk,c",
+      "unit": "kN",
+      "note": "Formula (7.40).",
+      "sheet": "Verifiche Taglio",
+      "row": 47
+    },
+    "s2_B48": {
+      "label": "VRd,c",
+      "unit": "kN",
+      "note": "VRk,c/γMc,V.",
+      "sheet": "Verifiche Taglio",
+      "row": 48
+    },
+    "s2_B49": {
+      "label": "VEd,g",
+      "unit": "kN",
+      "note": "Azione gruppo.",
+      "sheet": "Verifiche Taglio",
+      "row": 49
+    },
+    "s2_B50": {
+      "label": "utilizzo",
+      "unit": "-",
+      "note": "VEd,g/VRd,c.",
+      "sheet": "Verifiche Taglio",
+      "row": 50
+    },
+    "s2_B51": {
+      "label": "esito",
+      "unit": "-",
+      "note": "Verifica gruppo.",
+      "sheet": "Verifiche Taglio",
+      "row": 51
+    },
+    "s2_B53": {
+      "label": "ηN,s — acciaio a trazione",
+      "unit": "-",
+      "note": "Rapporto NEd,max/NRd,s del singolo ancorante.",
+      "sheet": "Verifiche Taglio",
+      "row": 53
+    },
+    "s2_B54": {
+      "label": "ηV,s — acciaio a taglio",
+      "unit": "-",
+      "note": "Rapporto VEd,max/VRd,s del singolo ancorante.",
+      "sheet": "Verifiche Taglio",
+      "row": 54
+    },
+    "s2_B55": {
+      "label": "ηN,c — tasso operativo calcestruzzo/aderenza",
+      "unit": "-",
+      "note": "Massimo operativo a trazione: sfilamento combinato sempre incluso; cono e splitting sostituiti dai rispettivi tassi dell’armatura solo se verificata.",
+      "sheet": "Verifiche Taglio",
+      "row": 55
+    },
+    "s2_B56": {
+      "label": "ηV,c — tasso operativo calcestruzzo/aderenza",
+      "unit": "-",
+      "note": "Massimo operativo a taglio: pry-out sempre incluso; se l’armatura a taglio è presente e verificata, il suo utilizzo sostituisce quello della rottura del bordo.",
+      "sheet": "Verifiche Taglio",
+      "row": 56
+    },
+    "s2_B58": {
+      "label": "ηNV,s — interazione acciaio",
+      "unit": "-",
+      "note": "Formula (7.54); non richiesta se il taglio agisce con braccio di leva.",
+      "sheet": "Verifiche Taglio",
+      "row": 58
+    },
+    "s2_B59": {
+      "label": "ηNV,c — interazione calcestruzzo/aderenza adottata",
+      "unit": "-",
+      "note": "Interazione basata sui tassi operativi, con sostituzione automatica dei meccanismi affidati ad armatura supplementare verificata.",
+      "sheet": "Verifiche Taglio",
+      "row": 59
+    },
+    "s2_B60": {
+      "label": "ηNV,lin — controllo lineare alternativo",
+      "unit": "-",
+      "note": "Formula (7.56), riportata come controllo conservativo alternativo.",
+      "sheet": "Verifiche Taglio",
+      "row": 60
+    },
+    "s2_B62": {
+      "label": "esito finale",
+      "unit": "-",
+      "note": "Esito complessivo ULS dell’interazione trazione/taglio.",
+      "sheet": "Verifiche Taglio",
+      "row": 62
+    },
+    "s3_B4": {
+      "label": "φre,N",
+      "unit": "mm",
+      "note": "Diametro armatura supplementare efficace a trazione e per splitting.",
+      "sheet": "Input Armatura",
+      "row": 4
+    },
+    "s3_B5": {
+      "label": "nre,N",
+      "unit": "-",
+      "note": "Barre supplementari efficaci a trazione.",
+      "sheet": "Input Armatura",
+      "row": 5
+    },
+    "s3_B6": {
+      "label": "φre,V",
+      "unit": "mm",
+      "note": "Diametro armatura supplementare efficace a taglio.",
+      "sheet": "Input Armatura",
+      "row": 6
+    },
+    "s3_B7": {
+      "label": "nre,V",
+      "unit": "-",
+      "note": "Barre supplementari efficaci a taglio.",
+      "sheet": "Input Armatura",
+      "row": 7
+    },
+    "s3_B8": {
+      "label": "l1,N",
+      "unit": "mm",
+      "note": "Lunghezza di ancoraggio efficaci a trazione",
+      "sheet": "Input Armatura",
+      "row": 8
+    },
+    "s3_B9": {
+      "label": "l1,V",
+      "unit": "mm",
+      "note": "Lunghezza di ancoraggio efficaci a taglio",
+      "sheet": "Input Armatura",
+      "row": 9
+    },
+    "s3_B10": {
+      "label": "τRk,re",
+      "unit": "MPa",
+      "note": "Aderenza caratteristica della resina per le barre supplementari (ETA del prodotto). Valore di progetto fbd = τRk,re/γMp nelle Formule (7.33) e (7.53).",
+      "sheet": "Input Armatura",
+      "row": 10
+    },
+    "s4_B4": {
+      "label": "φre,N",
+      "unit": "mm",
+      "note": "Diametro delle barre supplementari.",
+      "sheet": "Sostitutive Trazione",
+      "row": 4
+    },
+    "s4_B5": {
+      "label": "As,re,i",
+      "unit": "mm²",
+      "note": "Area della singola barra supplementare.",
+      "sheet": "Sostitutive Trazione",
+      "row": 5
+    },
+    "s4_B6": {
+      "label": "nre,N",
+      "unit": "-",
+      "note": "Numero di barre supplementari efficaci a trazione.",
+      "sheet": "Sostitutive Trazione",
+      "row": 6
+    },
+    "s4_B7": {
+      "label": "fyk,re",
+      "unit": "MPa",
+      "note": "Tensione caratteristica di snervamento dell’armatura.",
+      "sheet": "Sostitutive Trazione",
+      "row": 7
+    },
+    "s4_B8": {
+      "label": "NRk,re",
+      "unit": "kN",
+      "note": "Resistenza caratteristica dell’acciaio dell’armatura, Formula (7.31).",
+      "sheet": "Sostitutive Trazione",
+      "row": 8
+    },
+    "s4_B9": {
+      "label": "γMs,re",
+      "unit": "-",
+      "note": "Fattore parziale dell’armatura supplementare.",
+      "sheet": "Sostitutive Trazione",
+      "row": 9
+    },
+    "s4_B10": {
+      "label": "NRd,re",
+      "unit": "kN",
+      "note": "Resistenza di calcolo dell’acciaio dell’armatura.",
+      "sheet": "Sostitutive Trazione",
+      "row": 10
+    },
+    "s4_B11": {
+      "label": "l1,N",
+      "unit": "mm",
+      "note": "Lunghezza di ancoraggio efficace nel cono.",
+      "sheet": "Sostitutive Trazione",
+      "row": 11
+    },
+    "s4_B12": {
+      "label": "fbd,re",
+      "unit": "MPa",
+      "note": "Aderenza di progetto delle barre supplementari: τRk,re/γMp.",
+      "sheet": "Sostitutive Trazione",
+      "row": 12
+    },
+    "s4_B13": {
+      "label": "NRd,a",
+      "unit": "kN",
+      "note": "Resistenza di calcolo per ancoraggio delle barre, Formule (7.32)–(7.33).",
+      "sheet": "Sostitutive Trazione",
+      "row": 13
+    },
+    "s4_B14": {
+      "label": "NEd,g trasferito all’armatura",
+      "unit": "kN",
+      "note": "Intera azione di trazione del gruppo trasferita all’armatura supplementare.",
+      "sheet": "Sostitutive Trazione",
+      "row": 14
+    },
+    "s4_B15": {
+      "label": "utilizzo armatura",
+      "unit": "-",
+      "note": "Massimo tra utilizzo dell’acciaio e utilizzo dell’ancoraggio.",
+      "sheet": "Sostitutive Trazione",
+      "row": 15
+    },
+    "s4_B16": {
+      "label": "esito armatura supplementare",
+      "unit": "-",
+      "note": "Verifica dell’armatura e del relativo ancoraggio.",
+      "sheet": "Sostitutive Trazione",
+      "row": 16
+    },
+    "s4_B17": {
+      "label": "esito operativo del cono",
+      "unit": "-",
+      "note": "Il cono è sostituito solo se era non soddisfatto e l’armatura supplementare è verificata.",
+      "sheet": "Sostitutive Trazione",
+      "row": 17
+    },
+    "s4_B19": {
+      "label": "ksp — quota della trazione",
+      "unit": "-",
+      "note": "Per ancoranti chimici, Fsp,d = 0,5·NEd,g.",
+      "sheet": "Sostitutive Trazione",
+      "row": 19
+    },
+    "s4_B20": {
+      "label": "NEd,g",
+      "unit": "kN",
+      "note": "Azione di trazione del gruppo.",
+      "sheet": "Sostitutive Trazione",
+      "row": 20
+    },
+    "s4_B21": {
+      "label": "Fsp,d",
+      "unit": "kN",
+      "note": "Forza di splitting di progetto affidata all’armatura in ciascuna direzione.",
+      "sheet": "Sostitutive Trazione",
+      "row": 21
+    },
+    "s4_B22": {
+      "label": "φre,N",
+      "unit": "mm",
+      "note": "Diametro delle barre supplementari.",
+      "sheet": "Sostitutive Trazione",
+      "row": 22
+    },
+    "s4_B23": {
+      "label": "As,re,i",
+      "unit": "mm²",
+      "note": "Area della singola barra supplementare.",
+      "sheet": "Sostitutive Trazione",
+      "row": 23
+    },
+    "s4_B24": {
+      "label": "nre per direzione",
+      "unit": "-",
+      "note": "Ripartizione simmetrica: metà delle barre nre,N in ciascuna delle due direzioni orizzontali.",
+      "sheet": "Sostitutive Trazione",
+      "row": 24
+    },
+    "s4_B25": {
+      "label": "As,re disponibile per direzione",
+      "unit": "mm²",
+      "note": "Area totale disponibile in ciascuna direzione.",
+      "sheet": "Sostitutive Trazione",
+      "row": 25
+    },
+    "s4_B26": {
+      "label": "fyd,re",
+      "unit": "MPa",
+      "note": "fyk,re/γMs,re.",
+      "sheet": "Sostitutive Trazione",
+      "row": 26
+    },
+    "s4_B27": {
+      "label": "As,re richiesta per direzione",
+      "unit": "mm²",
+      "note": "Fsp,d/fyd,re.",
+      "sheet": "Sostitutive Trazione",
+      "row": 27
+    },
+    "s4_B28": {
+      "label": "utilizzo armatura splitting",
+      "unit": "-",
+      "note": "As richiesta/As disponibile.",
+      "sheet": "Sostitutive Trazione",
+      "row": 28
+    },
+    "s4_B29": {
+      "label": "esito armatura splitting",
+      "unit": "-",
+      "note": "Verifica dell’armatura destinata a limitare la fessurazione da splitting.",
+      "sheet": "Sostitutive Trazione",
+      "row": 29
+    },
+    "s4_B30": {
+      "label": "esito operativo splitting",
+      "unit": "-",
+      "note": "Lo splitting è sostituito dall’armatura solo quando la verifica originaria non è soddisfatta e l’armatura è verificata.",
+      "sheet": "Sostitutive Trazione",
+      "row": 30
+    },
+    "s4_B32": {
+      "label": "φre,N",
+      "unit": "mm",
+      "note": "Diametro della barra supplementare ancorata nella soletta.",
+      "sheet": "Sostitutive Trazione",
+      "row": 32
+    },
+    "s4_B33": {
+      "label": "As,re,i",
+      "unit": "mm²",
+      "note": "Area della singola barra.",
+      "sheet": "Sostitutive Trazione",
+      "row": 33
+    },
+    "s4_B34": {
+      "label": "nre,N",
+      "unit": "-",
+      "note": "Numero di barre del gruppo.",
+      "sheet": "Sostitutive Trazione",
+      "row": 34
+    },
+    "s4_B35": {
+      "label": "fuk,re",
+      "unit": "MPa",
+      "note": "Resistenza ultima della barra supplementare.",
+      "sheet": "Sostitutive Trazione",
+      "row": 35
+    },
+    "s4_B36": {
+      "label": "NEd,re,i",
+      "unit": "kN",
+      "note": "Azione media per singola barra.",
+      "sheet": "Sostitutive Trazione",
+      "row": 36
+    },
+    "s4_B37": {
+      "label": "N0Rk,s,re",
+      "unit": "kN",
+      "note": "Resistenza caratteristica dell’acciaio della singola barra.",
+      "sheet": "Sostitutive Trazione",
+      "row": 37
+    },
+    "s4_B38": {
+      "label": "γMs,re",
+      "unit": "-",
+      "note": "Fattore parziale dell’acciaio.",
+      "sheet": "Sostitutive Trazione",
+      "row": 38
+    },
+    "s4_B39": {
+      "label": "NRd,s,re",
+      "unit": "kN",
+      "note": "Resistenza di calcolo della singola barra.",
+      "sheet": "Sostitutive Trazione",
+      "row": 39
+    },
+    "s4_B40": {
+      "label": "utilizzo",
+      "unit": "-",
+      "note": "NEd,re,i / NRd,s,re.",
+      "sheet": "Sostitutive Trazione",
+      "row": 40
+    },
+    "s4_B41": {
+      "label": "esito",
+      "unit": "-",
+      "note": "Verifica della singola barra supplementare.",
+      "sheet": "Sostitutive Trazione",
+      "row": 41
+    },
+    "s4_B43": {
+      "label": "fck",
+      "unit": "MPa",
+      "note": "Resistenza del calcestruzzo della soletta.",
+      "sheet": "Sostitutive Trazione",
+      "row": 43
+    },
+    "s4_B44": {
+      "label": "hef,re",
+      "unit": "mm",
+      "note": "Profondità efficace di ancoraggio delle barre.",
+      "sheet": "Sostitutive Trazione",
+      "row": 44
+    },
+    "s4_B45": {
+      "label": "kucr,N,re",
+      "unit": "-",
+      "note": "Coefficiente per calcestruzzo non fessurato.",
+      "sheet": "Sostitutive Trazione",
+      "row": 45
+    },
+    "s4_B46": {
+      "label": "scr,N,re",
+      "unit": "mm",
+      "note": "Interasse caratteristico, pari a 3hef.",
+      "sheet": "Sostitutive Trazione",
+      "row": 46
+    },
+    "s4_B47": {
+      "label": "A0c,N,re",
+      "unit": "mm²",
+      "note": "Area proiettata di riferimento.",
+      "sheet": "Sostitutive Trazione",
+      "row": 47
+    },
+    "s4_B48": {
+      "label": "Ac,N,re",
+      "unit": "mm²",
+      "note": "Area proiettata effettiva del gruppo.",
+      "sheet": "Sostitutive Trazione",
+      "row": 48
+    },
+    "s4_B49": {
+      "label": "ψs,N,re",
+      "unit": "-",
+      "note": "Effetto bordo.",
+      "sheet": "Sostitutive Trazione",
+      "row": 49
+    },
+    "s4_B50": {
+      "label": "ψec,N,re",
+      "unit": "-",
+      "note": "Effetto eccentricità.",
+      "sheet": "Sostitutive Trazione",
+      "row": 50
+    },
+    "s4_B51": {
+      "label": "ψre,N,re",
+      "unit": "-",
+      "note": "Effetto armatura.",
+      "sheet": "Sostitutive Trazione",
+      "row": 51
+    },
+    "s4_B52": {
+      "label": "ψM,N,re",
+      "unit": "-",
+      "note": "Effetto shell spalling.",
+      "sheet": "Sostitutive Trazione",
+      "row": 52
+    },
+    "s4_B53": {
+      "label": "N0Rk,c,re",
+      "unit": "kN",
+      "note": "Resistenza caratteristica di riferimento del singolo ancoraggio.",
+      "sheet": "Sostitutive Trazione",
+      "row": 53
+    },
+    "s4_B54": {
+      "label": "NRk,c,re",
+      "unit": "kN",
+      "note": "Resistenza caratteristica del gruppo, Formula (7.1).",
+      "sheet": "Sostitutive Trazione",
+      "row": 54
+    },
+    "s4_B55": {
+      "label": "γMc,N",
+      "unit": "-",
+      "note": "Fattore parziale del calcestruzzo.",
+      "sheet": "Sostitutive Trazione",
+      "row": 55
+    },
+    "s4_B56": {
+      "label": "NRd,c,re",
+      "unit": "kN",
+      "note": "Resistenza di calcolo del gruppo.",
+      "sheet": "Sostitutive Trazione",
+      "row": 56
+    },
+    "s4_B57": {
+      "label": "NEd,g",
+      "unit": "kN",
+      "note": "Azione totale trasferita alle barre.",
+      "sheet": "Sostitutive Trazione",
+      "row": 57
+    },
+    "s4_B58": {
+      "label": "utilizzo",
+      "unit": "-",
+      "note": "NEd,g / NRd,c,re.",
+      "sheet": "Sostitutive Trazione",
+      "row": 58
+    },
+    "s4_B59": {
+      "label": "esito",
+      "unit": "-",
+      "note": "Verifica del cono del gruppo di barre.",
+      "sheet": "Sostitutive Trazione",
+      "row": 59
+    },
+    "s4_B61": {
+      "label": "τRk,ucr,re",
+      "unit": "MPa",
+      "note": "Aderenza caratteristica della resina.",
+      "sheet": "Sostitutive Trazione",
+      "row": 61
+    },
+    "s4_B62": {
+      "label": "d",
+      "unit": "mm",
+      "note": "Diametro della barra supplementare.",
+      "sheet": "Sostitutive Trazione",
+      "row": 62
+    },
+    "s4_B63": {
+      "label": "hef,re",
+      "unit": "mm",
+      "note": "Profondità efficace.",
+      "sheet": "Sostitutive Trazione",
+      "row": 63
+    },
+    "s4_B64": {
+      "label": "ψ0sus,re",
+      "unit": "-",
+      "note": "Fattore prodotto per carico sostenuto.",
+      "sheet": "Sostitutive Trazione",
+      "row": 64
+    },
+    "s4_B65": {
+      "label": "αsus,re",
+      "unit": "-",
+      "note": "Quota delle azioni sostenute.",
+      "sheet": "Sostitutive Trazione",
+      "row": 65
+    },
+    "s4_B66": {
+      "label": "ψsus,re",
+      "unit": "-",
+      "note": "Fattore per carico sostenuto.",
+      "sheet": "Sostitutive Trazione",
+      "row": 66
+    },
+    "s4_B67": {
+      "label": "scr,Np,re",
+      "unit": "mm",
+      "note": "Interasse caratteristico, Formula (7.15).",
+      "sheet": "Sostitutive Trazione",
+      "row": 67
+    },
+    "s4_B68": {
+      "label": "A0p,N,re",
+      "unit": "mm²",
+      "note": "Area di riferimento per aderenza.",
+      "sheet": "Sostitutive Trazione",
+      "row": 68
+    },
+    "s4_B69": {
+      "label": "Ap,N,re",
+      "unit": "mm²",
+      "note": "Area effettiva del gruppo.",
+      "sheet": "Sostitutive Trazione",
+      "row": 69
+    },
+    "s4_B70": {
+      "label": "ψ0g,Np,re",
+      "unit": "-",
+      "note": "Fattore di gruppo di base.",
+      "sheet": "Sostitutive Trazione",
+      "row": 70
+    },
+    "s4_B71": {
+      "label": "sre,medio",
+      "unit": "mm",
+      "note": "Interasse medio delle barre.",
+      "sheet": "Sostitutive Trazione",
+      "row": 71
+    },
+    "s4_B72": {
+      "label": "ψg,Np,re",
+      "unit": "-",
+      "note": "Effetto gruppo, Formula (7.17).",
+      "sheet": "Sostitutive Trazione",
+      "row": 72
+    },
+    "s4_B73": {
+      "label": "ψs,Np,re",
+      "unit": "-",
+      "note": "Effetto bordo.",
+      "sheet": "Sostitutive Trazione",
+      "row": 73
+    },
+    "s4_B74": {
+      "label": "ψec,Np,re",
+      "unit": "-",
+      "note": "Effetto eccentricità.",
+      "sheet": "Sostitutive Trazione",
+      "row": 74
+    },
+    "s4_B75": {
+      "label": "ψre,N,re",
+      "unit": "-",
+      "note": "Effetto armatura.",
+      "sheet": "Sostitutive Trazione",
+      "row": 75
+    },
+    "s4_B76": {
+      "label": "N0Rk,p,re",
+      "unit": "kN",
+      "note": "Resistenza caratteristica di riferimento, Formula (7.14).",
+      "sheet": "Sostitutive Trazione",
+      "row": 76
+    },
+    "s4_B77": {
+      "label": "NRk,p,re",
+      "unit": "kN",
+      "note": "Resistenza caratteristica del gruppo, Formula (7.13).",
+      "sheet": "Sostitutive Trazione",
+      "row": 77
+    },
+    "s4_B78": {
+      "label": "γMp",
+      "unit": "-",
+      "note": "Fattore parziale.",
+      "sheet": "Sostitutive Trazione",
+      "row": 78
+    },
+    "s4_B79": {
+      "label": "NRd,p,re",
+      "unit": "kN",
+      "note": "Resistenza di calcolo del gruppo.",
+      "sheet": "Sostitutive Trazione",
+      "row": 79
+    },
+    "s4_B80": {
+      "label": "NEd,g",
+      "unit": "kN",
+      "note": "Azione totale trasferita alle barre.",
+      "sheet": "Sostitutive Trazione",
+      "row": 80
+    },
+    "s4_B81": {
+      "label": "utilizzo",
+      "unit": "-",
+      "note": "NEd,g / NRd,p,re.",
+      "sheet": "Sostitutive Trazione",
+      "row": 81
+    },
+    "s4_B82": {
+      "label": "esito",
+      "unit": "-",
+      "note": "Verifica combinata sfilamento-calcestruzzo.",
+      "sheet": "Sostitutive Trazione",
+      "row": 82
+    },
+    "s5_B4": {
+      "label": "attiva / presente",
+      "unit": "-",
+      "note": "SI quando φre,V e nre,V sono valorizzati oppure quando l’armatura a taglio è richiesta.",
+      "sheet": "Sostitutive Taglio",
+      "row": 4
+    },
+    "s5_B5": {
+      "label": "τRk,ucr resina",
+      "unit": "MPa",
+      "note": "Aderenza positiva della resina, da assegnare secondo il sistema impiegato. Con cordolo esistente adotta il minimo delle aderenze.",
+      "sheet": "Sostitutive Taglio",
+      "row": 5
+    },
+    "s5_B6": {
+      "label": "fyk,re",
+      "unit": "MPa",
+      "note": "Materiale armatura.",
+      "sheet": "Sostitutive Taglio",
+      "row": 6
+    },
+    "s5_B7": {
+      "label": "k10",
+      "unit": "-",
+      "note": "Formula (7.51): 1,0 per armatura superficiale; 0,5 per staffe/loop.",
+      "sheet": "Sostitutive Taglio",
+      "row": 7
+    },
+    "s5_B8": {
+      "label": "As,re,V disponibile",
+      "unit": "mm²",
+      "note": "nre,V·πφ²/4.",
+      "sheet": "Sostitutive Taglio",
+      "row": 8
+    },
+    "s5_B9": {
+      "label": "As,re,V richiesta",
+      "unit": "mm²",
+      "note": "VEd,g/fyd.",
+      "sheet": "Sostitutive Taglio",
+      "row": 9
+    },
+    "s5_B10": {
+      "label": "NRd,re,V",
+      "unit": "kN",
+      "note": "Formula (7.51).",
+      "sheet": "Sostitutive Taglio",
+      "row": 10
+    },
+    "s5_B11": {
+      "label": "NRd,a,V",
+      "unit": "kN",
+      "note": "Formule (7.52)–(7.53), con fbd = τRk,re/γMp e α1=α2=1 assunti.",
+      "sheet": "Sostitutive Taglio",
+      "row": 11
+    },
+    "s5_B12": {
+      "label": "VEd,g",
+      "unit": "kN",
+      "note": "Azione.",
+      "sheet": "Sostitutive Taglio",
+      "row": 12
+    },
+    "s5_B13": {
+      "label": "utilizzo",
+      "unit": "-",
+      "note": "Massimo acciaio/ancoraggio.",
+      "sheet": "Sostitutive Taglio",
+      "row": 13
+    },
+    "s5_B14": {
+      "label": "esito",
+      "unit": "-",
+      "note": "Verifica o NON ATTIVA.",
+      "sheet": "Sostitutive Taglio",
+      "row": 14
+    },
+    "s5_B16": {
+      "label": "ηN,s — acciaio a trazione",
+      "unit": "-",
+      "note": "Rapporto NEd,max/NRd,s del singolo ancorante.",
+      "sheet": "Sostitutive Taglio",
+      "row": 16
+    },
+    "s5_B17": {
+      "label": "ηV,s — acciaio a taglio",
+      "unit": "-",
+      "note": "Rapporto VEd,max/VRd,s del singolo ancorante.",
+      "sheet": "Sostitutive Taglio",
+      "row": 17
+    },
+    "s5_B18": {
+      "label": "ηN,c — tasso operativo calcestruzzo/aderenza",
+      "unit": "-",
+      "note": "Massimo operativo a trazione: sfilamento combinato sempre incluso; cono e splitting sostituiti dai rispettivi tassi dell’armatura solo se verificata.",
+      "sheet": "Sostitutive Taglio",
+      "row": 18
+    },
+    "s5_B19": {
+      "label": "ηV,c — tasso operativo calcestruzzo/aderenza",
+      "unit": "-",
+      "note": "Massimo operativo a taglio: pry-out sempre incluso; se l’armatura a taglio è presente e verificata, il suo utilizzo sostituisce quello della rottura del bordo.",
+      "sheet": "Sostitutive Taglio",
+      "row": 19
+    },
+    "s5_B21": {
+      "label": "ηNV,s — interazione acciaio",
+      "unit": "-",
+      "note": "Formula (7.54); non richiesta se il taglio agisce con braccio di leva.",
+      "sheet": "Sostitutive Taglio",
+      "row": 21
+    },
+    "s5_B22": {
+      "label": "ηNV,c — interazione calcestruzzo/aderenza adottata",
+      "unit": "-",
+      "note": "Interazione basata sui tassi operativi, con sostituzione automatica dei meccanismi affidati ad armatura supplementare verificata.",
+      "sheet": "Sostitutive Taglio",
+      "row": 22
+    },
+    "s5_B23": {
+      "label": "ηNV,lin — controllo lineare alternativo",
+      "unit": "-",
+      "note": "Formula (7.56), alternativa alla (7.55) (\"oppure\", Tab. 7.3).",
+      "sheet": "Sostitutive Taglio",
+      "row": 23
+    },
+    "s5_B25": {
+      "label": "esito finale",
+      "unit": "-",
+      "note": "Esito complessivo ULS dell’interazione trazione/taglio.",
+      "sheet": "Sostitutive Taglio",
+      "row": 25
+    }
+  },
+  "constants": {
+    "s0_AS2": "M8",
+    "s0_AS3": "M10",
+    "s0_AS4": "M12",
+    "s0_AS5": "M14",
+    "s0_AS6": "M16",
+    "s0_AS7": "M18",
+    "s0_AS8": "M20",
+    "s0_AS9": "M22",
+    "s0_AS10": "M24",
+    "s0_AS11": "M27",
+    "s0_AS12": "M30",
+    "s0_AS13": "M36",
+    "s0_AT2": 1.25,
+    "s0_AT3": 1.5,
+    "s0_AT4": 1.75,
+    "s0_AT5": 2,
+    "s0_AT6": 2,
+    "s0_AT7": 2.5,
+    "s0_AT8": 2.5,
+    "s0_AT9": 2.5,
+    "s0_AT10": 3,
+    "s0_AT11": 3,
+    "s0_AT12": 3.5,
+    "s0_AT13": 4,
+    "s0_AU2": 50,
+    "s0_AU3": 79,
+    "s0_AU4": 113,
+    "s0_AU5": 154,
+    "s0_AU6": 201,
+    "s0_AU7": 254,
+    "s0_AU8": 314,
+    "s0_AU9": 380,
+    "s0_AU10": 452,
+    "s0_AU11": 572,
+    "s0_AU12": 706,
+    "s0_AU13": 1018,
+    "s0_AV2": 36.6,
+    "s0_AV3": 58,
+    "s0_AV4": 84.3,
+    "s0_AV5": 115,
+    "s0_AV6": 157,
+    "s0_AV7": 192,
+    "s0_AV8": 245,
+    "s0_AV9": 303,
+    "s0_AV10": 353,
+    "s0_AV11": 459,
+    "s0_AV12": 561,
+    "s0_AV13": 817,
+    "s0_B4": 114.5,
+    "s0_B5": 229,
+    "s0_B6": 20.7,
+    "s0_B7": 65,
+    "s0_B9": 30,
+    "s0_B10": 800,
+    "s0_B11": 640,
+    "s0_B12": 450,
+    "s0_B13": "ACCIDENTALE",
+    "s0_B14": "AUTO",
+    "s0_B16": "AUTO",
+    "s0_B19": 2,
+    "s0_B20": 1,
+    "s0_B21": 220,
+    "s0_B22": 220,
+    "s0_B23": 750,
+    "s0_B24": 750,
+    "s0_B25": 350,
+    "s0_B26": 160,
+    "s0_B27": 400,
+    "s0_B29": "M24",
+    "s0_B32": 260,
+    "s0_B33": 0,
+    "s0_B34": 0,
+    "s0_B35": 0,
+    "s0_B36": 0,
+    "s0_B39": 1,
+    "s1_B13": 11,
+    "s1_B14": 0,
+    "s1_B21": 1,
+    "s1_B22": 1,
+    "s1_B32": 15,
+    "s1_B35": 0.6,
+    "s1_B36": 0,
+    "s1_B41": 1,
+    "s1_B54": "NO",
+    "s1_B63": 0,
+    "s1_B72": "CHIMICO AD ADERENZA",
+    "s1_B73": "NO",
+    "s2_B6": 1,
+    "s2_B7": "NO",
+    "s2_B8": 0,
+    "s2_B9": 0,
+    "s2_B10": 1,
+    "s2_B11": "NO",
+    "s2_B12": 0,
+    "s2_B21": 2,
+    "s2_B45": 1,
+    "s3_B4": 14,
+    "s3_B5": 6,
+    "s3_B6": 12,
+    "s3_B7": 4,
+    "s3_B8": 140,
+    "s3_B9": 100,
+    "s3_B10": 15,
+    "s4_B19": 0.5,
+    "s4_B35": 540,
+    "s4_B45": 11,
+    "s4_B49": 1,
+    "s4_B50": 1,
+    "s4_B51": 1,
+    "s4_B52": 1,
+    "s4_B64": 0.6,
+    "s4_B65": 0,
+    "s4_B70": 1.159,
+    "s4_B71": 200,
+    "s4_B73": 1,
+    "s4_B74": 1,
+    "s4_B75": 1,
+    "s5_B7": 1
+  },
+  "public": {
+    "s0_B4": "NEd_max",
+    "s0_B5": "NEd_g",
+    "s0_B6": "VEd_max",
+    "s0_B7": "VEd_g",
+    "s0_B9": "fck",
+    "s0_B10": "fuk",
+    "s0_B11": "fyk",
+    "s0_B12": "fyk_re",
+    "s0_B13": "situazione",
+    "s0_B14": "armatura_N",
+    "s0_B16": "armatura_V",
+    "s0_B19": "n1",
+    "s0_B20": "n2",
+    "s0_B21": "sx",
+    "s0_B22": "sy",
+    "s0_B23": "cL",
+    "s0_B24": "cR",
+    "s0_B25": "cT",
+    "s0_B26": "cB",
+    "s0_B27": "h",
+    "s0_B29": "barra",
+    "s0_B32": "hef",
+    "s0_B33": "eNx",
+    "s0_B34": "eNy",
+    "s0_B35": "eV",
+    "s0_B36": "alphaV",
+    "s0_B39": "gamma_inst",
+    "s1_B13": "s1_kucr_N",
+    "s1_B14": "s1_ccr_N",
+    "s1_B21": "s1_re_N",
+    "s1_B22": "s1_M_N",
+    "s1_B32": "s1_Rk_ucr",
+    "s1_B35": "s1_0sus",
+    "s1_B36": "s1_sus",
+    "s1_B41": "s1_g_Np",
+    "s1_B54": "s1_Esenzione_2___armatura_e_fessurazione__7_2_1_7_2_b_2",
+    "s1_B63": "s1_N0Rk_sp",
+    "s2_B6": "s2_k7",
+    "s2_B7": "s2_Taglio_con_braccio_di_leva",
+    "s2_B8": "s2_la___braccio_di_leva",
+    "s2_B9": "s2_M0Rk_s",
+    "s2_B10": "s2_M",
+    "s2_B11": "s2_Correzione_grout__7_36",
+    "s2_B12": "s2_tgrout",
+    "s2_B21": "s2_k8",
+    "s2_B45": "s2_re_V",
+    "s3_B4": "s3_re_N",
+    "s3_B5": "s3_nre_N",
+    "s3_B6": "s3_re_V",
+    "s3_B7": "s3_nre_V",
+    "s3_B8": "s3_l1_N",
+    "s3_B9": "s3_l1_V",
+    "s3_B10": "s3_fbd_re",
+    "s4_B19": "s4_ksp___quota_della_trazione",
+    "s4_B35": "s4_fuk_re",
+    "s4_B45": "s4_kucr_N_re",
+    "s4_B49": "s4_s_N_re",
+    "s4_B50": "s4_ec_N_re",
+    "s4_B51": "s4_re_N_re",
+    "s4_B52": "s4_M_N_re",
+    "s4_B64": "s4_0sus_re",
+    "s4_B65": "s4_sus_re",
+    "s4_B70": "s4_0g_Np_re",
+    "s4_B71": "s4_sre_medio",
+    "s4_B73": "s4_s_Np_re",
+    "s4_B74": "s4_ec_Np_re",
+    "s4_B75": "s4_re_N_re",
+    "s5_B7": "s5_k10"
+  },
+  "defaults": {
+    "NEd_max": 114.5,
+    "NEd_g": 229,
+    "VEd_max": 20.7,
+    "VEd_g": 65,
+    "fck": 30,
+    "fuk": 800,
+    "fyk": 640,
+    "fyk_re": 450,
+    "situazione": "ACCIDENTALE",
+    "armatura_N": "AUTO",
+    "armatura_V": "AUTO",
+    "n1": 2,
+    "n2": 1,
+    "sx": 220,
+    "sy": 220,
+    "cL": 750,
+    "cR": 750,
+    "cT": 350,
+    "cB": 160,
+    "h": 400,
+    "barra": "M24",
+    "hef": 260,
+    "eNx": 0,
+    "eNy": 0,
+    "eV": 0,
+    "alphaV": 0,
+    "gamma_inst": 1,
+    "s1_kucr_N": 11,
+    "s1_ccr_N": 0,
+    "s1_re_N": 1,
+    "s1_M_N": 1,
+    "s1_Rk_ucr": 15,
+    "s1_0sus": 0.6,
+    "s1_sus": 0,
+    "s1_g_Np": 1,
+    "s1_Esenzione_2___armatura_e_fessurazione__7_2_1_7_2_b_2": "NO",
+    "s1_N0Rk_sp": 0,
+    "s2_k7": 1,
+    "s2_Taglio_con_braccio_di_leva": "NO",
+    "s2_la___braccio_di_leva": 0,
+    "s2_M0Rk_s": 0,
+    "s2_M": 1,
+    "s2_Correzione_grout__7_36": "NO",
+    "s2_tgrout": 0,
+    "s2_k8": 2,
+    "s2_re_V": 1,
+    "s3_re_N": 14,
+    "s3_nre_N": 6,
+    "s3_re_V": 12,
+    "s3_nre_V": 4,
+    "s3_l1_N": 140,
+    "s3_l1_V": 100,
+    "s3_fbd_re": 15,
+    "s4_ksp___quota_della_trazione": 0.5,
+    "s4_fuk_re": 540,
+    "s4_kucr_N_re": 11,
+    "s4_s_N_re": 1,
+    "s4_ec_N_re": 1,
+    "s4_re_N_re": 1,
+    "s4_M_N_re": 1,
+    "s4_0sus_re": 0.6,
+    "s4_sus_re": 0,
+    "s4_0g_Np_re": 1.159,
+    "s4_sre_medio": 200,
+    "s4_s_Np_re": 1,
+    "s4_ec_Np_re": 1,
+    "s5_k10": 1,
+    "ccr_sp": 0,
+    "hmin_sp": 0,
+    "k11": 0.6666666666666666
+  },
+  "prefix": {
+    "Input": "s0",
+    "Verifiche Trazione": "s1",
+    "Verifiche Taglio": "s2",
+    "Input Armatura": "s3",
+    "Sostitutive Trazione": "s4",
+    "Sostitutive Taglio": "s5"
+  }
+}

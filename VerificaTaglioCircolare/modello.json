@@ -1,0 +1,1920 @@
+{
+  "defaults": {
+    "tipo": "Staffe circolari",
+    "VEd": 100,
+    "NEd": 100,
+    "Ls": 3000,
+    "mu": 1,
+    "eps_corda": 0.002,
+    "fck": 30,
+    "gamma_c": 1.5,
+    "fyk": 450,
+    "fywk": 450,
+    "classe_w": "B",
+    "gamma_s": 1.15,
+    "gamma_v": 1.4,
+    "Dlower": 0,
+    "classe_el": "Primario",
+    "D": 500,
+    "c": 40,
+    "phi_l": 14,
+    "n_l": 20,
+    "phi_w": 10,
+    "s": 200,
+    "x": 100,
+    "metodo_z": "Automatico 0,9d",
+    "zman": 0,
+    "alpha_c": 1,
+    "cot": 2.5,
+    "nu": 0.5,
+    "ambito": "Edificio",
+    "LC": "LC3",
+    "stato": "Elastiche",
+    "MR1": 0,
+    "MR2": 0,
+    "L": 3000,
+    "fcm": 38,
+    "fylm": 450,
+    "fywm": 450,
+    "Es": 200000,
+    "eps_x": 0.002,
+    "sx": 300,
+    "ag": 16,
+    "ktc": 1,
+    "costruzione": "Nuovo",
+    "ec8_elemento": "Colonna",
+    "VR_ec2_2004": 0,
+    "MEd": 100,
+    "eps_c2": 0.002,
+    "eps_cu": 0.0035,
+    "eps_su": 0.01,
+    "fx_mcft": 0.0,
+    "Asx_mcft": 0.0,
+    "eps_mcft_max": 0.01
+  },
+  "choices": {
+    "tipo": [
+      "Assente",
+      "Staffe circolari",
+      "Spirale"
+    ],
+    "classe_el": [
+      "Primario",
+      "Secondario"
+    ],
+    "metodo_z": [
+      "Automatico 0,9d",
+      "Manuale",
+      "Equilibrio N-M"
+    ],
+    "classe_w": [
+      "A",
+      "B",
+      "C"
+    ],
+    "ambito": [
+      "Edificio",
+      "Ponte"
+    ],
+    "LC": [
+      "LC1",
+      "LC2",
+      "LC3"
+    ],
+    "stato": [
+      "Elastiche",
+      "Plasticizzate"
+    ],
+    "costruzione": [
+      "Nuovo",
+      "Esistente"
+    ],
+    "ec8_elemento": [
+      "Colonna",
+      "Trave"
+    ]
+  },
+  "public": {
+    "s0_B4": "tipo",
+    "s0_B5": "VEd",
+    "s0_B6": "NEd",
+    "s0_B7": "Ls",
+    "s0_B8": "mu",
+    "s0_B9": "eps_corda",
+    "s0_B11": "fck",
+    "s0_B12": "gamma_c",
+    "s0_B14": "fyk",
+    "s0_B15": "fywk",
+    "s0_B16": "classe_w",
+    "s0_B17": "gamma_s",
+    "s0_B20": "gamma_v",
+    "s0_B22": "Dlower",
+    "s0_B24": "classe_el",
+    "s0_B26": "D",
+    "s0_B27": "c",
+    "s0_B28": "phi_l",
+    "s0_B29": "n_l",
+    "s0_B30": "phi_w",
+    "s0_B31": "s",
+    "s0_B32": "x",
+    "s0_B36": "metodo_z",
+    "s0_B37": "zman",
+    "s0_B56": "alpha_c",
+    "s0_B57": "cot",
+    "s0_B60": "nu",
+    "s0_B64": "ambito",
+    "s0_B65": "LC",
+    "s0_B67": "stato",
+    "s0_B68": "MR1",
+    "s0_B69": "MR2",
+    "s0_B70": "L",
+    "s0_B71": "fcm",
+    "s0_B72": "fylm",
+    "s0_B73": "fywm",
+    "s0_B74": "Es",
+    "s0_B75": "eps_x",
+    "s0_B76": "sx",
+    "s0_B77": "ag",
+    "s0_B78": "ktc"
+  },
+  "meta": {
+    "s0_B4": {
+      "label": "tipo w — Tipo di armatura trasversale",
+      "unit": "-",
+      "note": "Selezione: Assente; Staffe circolari; Spirale",
+      "row": 4,
+      "sheet": "Dati Input"
+    },
+    "s0_B5": {
+      "label": "VEd — Taglio di progetto",
+      "unit": "kN",
+      "note": "Input; valore assoluto della domanda di taglio",
+      "row": 5,
+      "sheet": "Dati Input"
+    },
+    "s0_B6": {
+      "label": "NEd — Sforzo normale (+ compressione)",
+      "unit": "kN",
+      "note": "Input; segno positivo a compressione",
+      "row": 6,
+      "sheet": "Dati Input"
+    },
+    "s0_B7": {
+      "label": "Ls — Luce di taglio",
+      "unit": "mm",
+      "note": "Input; distanza tra sezione critica e punto di momento nullo",
+      "row": 7,
+      "sheet": "Dati Input"
+    },
+    "s0_B8": {
+      "label": "μΔ — Domanda di duttilità di spostamento",
+      "unit": "-",
+      "note": "Input; usata nei modelli degradanti per esistente/sismico",
+      "row": 8,
+      "sheet": "Dati Input"
+    },
+    "s0_B9": {
+      "label": "εcorda — Deformazione media delle due corde",
+      "unit": "-",
+      "note": "Input EC8; limite 0,02 secondo EN 1998-1-1:2024 §7.2.3",
+      "row": 9,
+      "sheet": "Dati Input"
+    },
+    "s0_B11": {
+      "label": "fck — Resistenza caratteristica cls",
+      "unit": "MPa",
+      "note": "Input",
+      "row": 11,
+      "sheet": "Dati Input"
+    },
+    "s0_B12": {
+      "label": "γC — Coefficiente parziale calcestruzzo",
+      "unit": "-",
+      "note": "Input; verificare NDP/Appendice Nazionale",
+      "row": 12,
+      "sheet": "Dati Input"
+    },
+    "s0_B13": {
+      "label": "fcd — Resistenza di progetto cls",
+      "unit": "MPa",
+      "note": "Calcolata con ηcc=min[1;(40/fck)^(1/3)]",
+      "row": 13,
+      "sheet": "Dati Input"
+    },
+    "s0_B14": {
+      "label": "fyk — Snervamento armatura longitudinale",
+      "unit": "MPa",
+      "note": "Input",
+      "row": 14,
+      "sheet": "Dati Input"
+    },
+    "s0_B15": {
+      "label": "fywk — Snervamento armatura trasversale",
+      "unit": "MPa",
+      "note": "Input",
+      "row": 15,
+      "sheet": "Dati Input"
+    },
+    "s0_B16": {
+      "label": "classe w — Classe di duttilità armatura trasversale",
+      "unit": "-",
+      "note": "EC2 8.2.3(4) e 12.2(4): classi A, B o C",
+      "row": 16,
+      "sheet": "Dati Input"
+    },
+    "s0_B17": {
+      "label": "γS — Coefficiente parziale acciaio",
+      "unit": "-",
+      "note": "Input",
+      "row": 17,
+      "sheet": "Dati Input"
+    },
+    "s0_B18": {
+      "label": "fyd — Resistenza di progetto longitudinale",
+      "unit": "MPa",
+      "note": "Calcolata",
+      "row": 18,
+      "sheet": "Dati Input"
+    },
+    "s0_B19": {
+      "label": "fywd — Resistenza di progetto trasversale",
+      "unit": "MPa",
+      "note": "Calcolata",
+      "row": 19,
+      "sheet": "Dati Input"
+    },
+    "s0_B20": {
+      "label": "γV — Coefficiente per il taglio",
+      "unit": "-",
+      "note": "Input EC2 2023; valore NDP da confermare",
+      "row": 20,
+      "sheet": "Dati Input"
+    },
+    "s0_B22": {
+      "label": "Dlower — Dimensione aggregato inferiore",
+      "unit": "mm",
+      "note": "Input; porre 0 se non disponibile",
+      "row": 22,
+      "sheet": "Dati Input"
+    },
+    "s0_B23": {
+      "label": "ddg — Parametro di scabrezza",
+      "unit": "mm",
+      "note": "EC2 §8.2.1(4): min(40;16+Dlower) per fck≤60; min(40;16+Dlower·(60/fck)²) per fck>60.",
+      "row": 23,
+      "sheet": "Dati Input"
+    },
+    "s0_B24": {
+      "label": "classe el — Classe dell’elemento sismico",
+      "unit": "-",
+      "note": "Primario: γel=1,15; Secondario: γel=1,00 — NTC18/Circolare",
+      "row": 24,
+      "sheet": "Dati Input"
+    },
+    "s0_B26": {
+      "label": "D — Diametro sezione",
+      "unit": "mm",
+      "note": "Input",
+      "row": 26,
+      "sheet": "Dati Input"
+    },
+    "s0_B27": {
+      "label": "c — Copriferro netto",
+      "unit": "mm",
+      "note": "Input fino alla superficie esterna dell'armatura trasversale",
+      "row": 27,
+      "sheet": "Dati Input"
+    },
+    "s0_B28": {
+      "label": "ϕl — Diametro barre longitudinali",
+      "unit": "mm",
+      "note": "Input",
+      "row": 28,
+      "sheet": "Dati Input"
+    },
+    "s0_B29": {
+      "label": "nl — Numero barre longitudinali",
+      "unit": "-",
+      "note": "Input",
+      "row": 29,
+      "sheet": "Dati Input"
+    },
+    "s0_B30": {
+      "label": "ϕw — Diametro staffa / spirale",
+      "unit": "mm",
+      "note": "Input",
+      "row": 30,
+      "sheet": "Dati Input"
+    },
+    "s0_B31": {
+      "label": "s — Passo longitudinale armatura trasversale",
+      "unit": "mm",
+      "note": "Input; per Assente non partecipa alla resistenza",
+      "row": 31,
+      "sheet": "Dati Input"
+    },
+    "s0_B32": {
+      "label": "x — Profondità asse neutro",
+      "unit": "mm",
+      "note": "Input da analisi sezionale; misurata dal lembo compresso",
+      "row": 32,
+      "sheet": "Dati Input"
+    },
+    "s0_B33": {
+      "label": "d — Altezza utile",
+      "unit": "mm",
+      "note": "Distanza lembo compresso–baricentro armatura tesa",
+      "row": 33,
+      "sheet": "Dati Input"
+    },
+    "s0_B34": {
+      "label": "Dh — Diametro medio staffa / spirale",
+      "unit": "mm",
+      "note": "Diametro sulla linea media dell'armatura trasversale",
+      "row": 34,
+      "sheet": "Dati Input"
+    },
+    "s0_B35": {
+      "label": "bw — Larghezza efficace alla quota dell'asse neutro",
+      "unit": "mm",
+      "note": "EC2 8.2.3(9): larghezza della sezione inscritta, comunque non maggiore di Dh",
+      "row": 35,
+      "sheet": "Dati Input"
+    },
+    "s0_B36": {
+      "label": "metodo z — Metodo di determinazione di z",
+      "unit": "-",
+      "note": "EC2: 0,9d è approssimazione preliminare; per sezioni circolari definitivo richiede equilibrio sulla sezione inscritta §8.2.3(9). NTC impiega 0,9d nella propria formulazione.",
+      "row": 36,
+      "sheet": "Dati Input"
+    },
+    "s0_B37": {
+      "label": "zman — Braccio interno manuale",
+      "unit": "mm",
+      "note": "Input attivo solo con Metodo per z = Manuale",
+      "row": 37,
+      "sheet": "Dati Input"
+    },
+    "s0_B38": {
+      "label": "z — Braccio della coppia interna",
+      "unit": "mm",
+      "note": "EC2 8.2.3(9): 0,9d è preliminare; per il definitivo usare equilibrio della sezione inscritta",
+      "row": 38,
+      "sheet": "Dati Input"
+    },
+    "s0_B39": {
+      "label": "Ac — Area lorda della sezione",
+      "unit": "mm²",
+      "note": "Calcolata",
+      "row": 39,
+      "sheet": "Dati Input"
+    },
+    "s0_B40": {
+      "label": "Asl — Area armatura longitudinale",
+      "unit": "mm²",
+      "note": "Calcolata",
+      "row": 40,
+      "sheet": "Dati Input"
+    },
+    "s0_B41": {
+      "label": "Asl,EC2 — Area efficace armatura tesa",
+      "unit": "mm²",
+      "note": "EC2 (8.28) e 8.2.3(9): barre tese entro bw; si assume adeguato prolungamento/ancoraggio oltre la sezione",
+      "row": 41,
+      "sheet": "Dati Input"
+    },
+    "s0_B42": {
+      "label": "ρl,tot — Rapporto longitudinale totale",
+      "unit": "-",
+      "note": "Asl totale/Ac; usato nei modelli di letteratura",
+      "row": 42,
+      "sheet": "Dati Input"
+    },
+    "s0_B43": {
+      "label": "ρl,EC2 — Rapporto longitudinale efficace",
+      "unit": "-",
+      "note": "EC2 (8.28): Asl,EC2/(bw·d)",
+      "row": 43,
+      "sheet": "Dati Input"
+    },
+    "s0_B44": {
+      "label": "Asw — Area di una barra trasversale",
+      "unit": "mm²",
+      "note": "Area del tondino costituente staffa o spirale",
+      "row": 44,
+      "sheet": "Dati Input"
+    },
+    "s0_B45": {
+      "label": "ρw — Rapporto trasversale efficace",
+      "unit": "-",
+      "note": "EC2 8.2.3(9): equivale alla correzione Asw·bw/Dh nella definizione generale",
+      "row": 45,
+      "sheet": "Dati Input"
+    },
+    "s0_B46": {
+      "label": "αw — Inclinazione armatura trasversale",
+      "unit": "°",
+      "note": "EC2 8.2.3(13): 90° per staffe; per spirale si assume la media dei due rami",
+      "row": 46,
+      "sheet": "Dati Input"
+    },
+    "s0_B47": {
+      "label": "Δαw — Scostamento della spirale da 90°",
+      "unit": "°",
+      "note": "Scostamento elicoidale arctan[s/(πDh)]; limite 12° per ciascun ramo",
+      "row": 47,
+      "sheet": "Dati Input"
+    },
+    "s0_B48": {
+      "label": "ρw,min — Rapporto trasversale minimo",
+      "unit": "-",
+      "note": "EC2 12.2(4), con riduzione per classe B o C",
+      "row": 48,
+      "sheet": "Dati Input"
+    },
+    "s0_B49": {
+      "label": "Chk ρw,min — Controllo armatura minima e spirale",
+      "unit": "-",
+      "note": "Controllo armatura minima e inclinazione della spirale",
+      "row": 49,
+      "sheet": "Dati Input"
+    },
+    "s0_B50": {
+      "label": "σN — Tensione normale media",
+      "unit": "MPa",
+      "note": "Positiva a compressione",
+      "row": 50,
+      "sheet": "Dati Input"
+    },
+    "s0_B51": {
+      "label": "acs — Luce di taglio efficace",
+      "unit": "mm",
+      "note": "EC2 (8.30): MEd/VEd ≥ d; assunta pari a max(Ls,d)",
+      "row": 51,
+      "sheet": "Dati Input"
+    },
+    "s0_B52": {
+      "label": "av — Profondità equivalente per luce corta",
+      "unit": "mm",
+      "note": "EC2 (8.29): sostituisce d quando acs < 4d",
+      "row": 52,
+      "sheet": "Dati Input"
+    },
+    "s0_B53": {
+      "label": "kvp — Coefficiente per forza assiale",
+      "unit": "-",
+      "note": "EC2 (8.31); convenzione modello: NEd positivo a compressione",
+      "row": 53,
+      "sheet": "Dati Input"
+    },
+    "s0_B54": {
+      "label": "dEC2 — Parametro efficace per τRd,c",
+      "unit": "mm",
+      "note": "Prodotto av·kvp impiegato nella (8.27)",
+      "row": 54,
+      "sheet": "Dati Input"
+    },
+    "s0_B56": {
+      "label": "αc — Coefficiente per compressione assiale",
+      "unit": "-",
+      "note": "Input; assumere 1,0 salvo diversa valutazione normativa",
+      "row": 56,
+      "sheet": "Dati Input"
+    },
+    "s0_B57": {
+      "label": "cot θ — Inclinazione scelta",
+      "unit": "-",
+      "note": "Input; deve rispettare 1≤cotθ≤cotθ,max",
+      "row": 57,
+      "sheet": "Dati Input"
+    },
+    "s0_B58": {
+      "label": "cot θ,max — Limite applicabile",
+      "unit": "-",
+      "note": "EC2 8.2.3(4); per compressione significativa e x<0,25d può valere 3,0",
+      "row": 58,
+      "sheet": "Dati Input"
+    },
+    "s0_B59": {
+      "label": "θ — Angolo della biella",
+      "unit": "°",
+      "note": "Calcolato",
+      "row": 59,
+      "sheet": "Dati Input"
+    },
+    "s0_B60": {
+      "label": "ν base — Fattore di schiacciamento",
+      "unit": "-",
+      "note": "Valore conservativo ammesso da EC2 8.2.3(7)",
+      "row": 60,
+      "sheet": "Dati Input"
+    },
+    "s0_B61": {
+      "label": "νeff — Fattore efficace di schiacciamento",
+      "unit": "-",
+      "note": "Valore base; le riduzioni sismiche sono applicate nelle singole verifiche",
+      "row": 61,
+      "sheet": "Dati Input"
+    },
+    "s0_B62": {
+      "label": "Chk geom — Controllo geometrico",
+      "unit": "-",
+      "note": "Controllo geometrico di base dell’inclinazione trasversale. Equilibrio a fibre, geometria inscritta e corde hanno esiti distinti nel modulo N-M. Posizionamento reale, ancoraggi e dettagli esecutivi restano esterni.",
+      "row": 62,
+      "sheet": "Dati Input"
+    },
+    "s0_B64": {
+      "label": "ambito — Ambito della costruzione esistente",
+      "unit": "-",
+      "note": "Selezione: Edificio; Ponte",
+      "row": 64,
+      "sheet": "Dati Input"
+    },
+    "s0_B65": {
+      "label": "LC — Livello di conoscenza",
+      "unit": "-",
+      "note": "Livello di conoscenza per costruzioni esistenti",
+      "row": 65,
+      "sheet": "Dati Input"
+    },
+    "s0_B66": {
+      "label": "FC — Fattore di confidenza",
+      "unit": "-",
+      "note": "Automatico: LC1=1,35; LC2=1,20; LC3=1,00",
+      "row": 66,
+      "sheet": "Dati Input"
+    },
+    "s0_B67": {
+      "label": "stato — Stato delle estremità",
+      "unit": "-",
+      "note": "Elastiche: VEd da analisi; Plasticizzate: equilibrio dei momenti resistenti",
+      "row": 67,
+      "sheet": "Dati Input"
+    },
+    "s0_B68": {
+      "label": "MR,1 — Momento resistente estremità 1",
+      "unit": "kNm",
+      "note": "Momento di estremità [kNm]. Ponti: non superare momento di snervamento secondo C8.8.5.5; edifici: da analisi/gerarchia appropriata.",
+      "row": 68,
+      "sheet": "Dati Input"
+    },
+    "s0_B69": {
+      "label": "MR,2 — Momento resistente estremità 2",
+      "unit": "kNm",
+      "note": "Momento di estremità [kNm]. Ponti: non superare momento di snervamento secondo C8.8.5.5; edifici: da analisi/gerarchia appropriata.",
+      "row": 69,
+      "sheet": "Dati Input"
+    },
+    "s0_B70": {
+      "label": "L — Lunghezza elemento",
+      "unit": "mm",
+      "note": "Input: distanza reale fra le sezioni di estremità",
+      "row": 70,
+      "sheet": "Dati Input"
+    },
+    "s0_B71": {
+      "label": "fcm — Resistenza media calcestruzzo",
+      "unit": "MPa",
+      "note": "Input da prove per esistenti",
+      "row": 71,
+      "sheet": "Dati Input"
+    },
+    "s0_B72": {
+      "label": "fyl,m — Snervamento medio armatura longitudinale",
+      "unit": "MPa",
+      "note": "Dato medio da prove",
+      "row": 72,
+      "sheet": "Dati Input"
+    },
+    "s0_B73": {
+      "label": "fyw,m — Snervamento medio armatura trasversale",
+      "unit": "MPa",
+      "note": "Dato medio da prove",
+      "row": 73,
+      "sheet": "Dati Input"
+    },
+    "s0_B74": {
+      "label": "Es — Modulo elastico acciaio",
+      "unit": "MPa",
+      "note": "Input MCFT",
+      "row": 74,
+      "sheet": "Dati Input"
+    },
+    "s0_B75": {
+      "label": "εx — Deformazione longitudinale MCFT",
+      "unit": "-",
+      "note": "Valore iterativo",
+      "row": 75,
+      "sheet": "Dati Input"
+    },
+    "s0_B76": {
+      "label": "sx — Distanza tra registri longitudinali",
+      "unit": "mm",
+      "note": "Parametro MCFT",
+      "row": 76,
+      "sheet": "Dati Input"
+    },
+    "s0_B77": {
+      "label": "ag — Dimensione massima aggregato",
+      "unit": "mm",
+      "note": "Parametro MCFT",
+      "row": 77,
+      "sheet": "Dati Input"
+    },
+    "s1_B4": {
+      "label": "τEd,c — Tensione nel ramo senza armatura",
+      "unit": "MPa",
+      "note": "EC2 (8.18): VEd/(bw·z) Il ramo senza armatura conserva bw e z del modello comune; il modello con armatura della sezione inscritta è riportato separatamente.",
+      "row": 4,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B5": {
+      "label": "τRdc,min — Resistenza minima a taglio",
+      "unit": "MPa",
+      "note": "EC2 (8.20)",
+      "row": 5,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B6": {
+      "label": "ρl,EC2 — Rapporto longitudinale efficace",
+      "unit": "-",
+      "note": "Asl efficace/(bw·d)",
+      "row": 6,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B7": {
+      "label": "τRd,c — Resistenza senza armatura",
+      "unit": "MPa",
+      "note": "EC2 (8.27), con luce corta e forza assiale",
+      "row": 7,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B8": {
+      "label": "VRd,c — Taglio resistente senza armatura",
+      "unit": "kN",
+      "note": "Resistenza senza armatura trasversale",
+      "row": 8,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B9": {
+      "label": "URc — Utilizzo senza armatura",
+      "unit": "-",
+      "note": "VEd/VRd,c",
+      "row": 9,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B10": {
+      "label": "Esito c — Esito senza armatura",
+      "unit": "-",
+      "note": "",
+      "row": 10,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B11": {
+      "label": "τRd,sy — Resistenza per snervamento armatura",
+      "unit": "MPa",
+      "note": "EC2 (8.42)/(8.59) con (π/2)·Asw per staffe circolari, EN 1998-3 (A.14)",
+      "row": 11,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B12": {
+      "label": "VRd,s — Taglio-trazione",
+      "unit": "kN",
+      "note": "Taglio-trazione",
+      "row": 12,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B13": {
+      "label": "τRd,max — Tensione limite della biella",
+      "unit": "MPa",
+      "note": "EC2 (8.44)/(8.60)",
+      "row": 13,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B14": {
+      "label": "VRd,max — Taglio-compressione",
+      "unit": "kN",
+      "note": "Taglio-compressione",
+      "row": 14,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B15": {
+      "label": "VRd,EC2 — Resistenza governante EC2",
+      "unit": "kN",
+      "note": "Resistenza governante",
+      "row": 15,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B16": {
+      "label": "UR,EC2 — Utilizzo EC2",
+      "unit": "-",
+      "note": "VEd/VRd In modalità Equilibrio N-M: massimo utilizzo locale di corde, staffe e biella della sezione inscritta; non è semplicemente VEd/VRd.",
+      "row": 16,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B17": {
+      "label": "Esito EC2 — Esito complessivo EC2",
+      "unit": "-",
+      "note": "Controllo valore calcolato applicato solo a staffe/spirale; geometria sempre valida; capacità positiva.",
+      "row": 17,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B19": {
+      "label": "ρl,NTC — Rapporto longitudinale NTC",
+      "unit": "-",
+      "note": "min[Asl,eff/(bw·d); 0,02]",
+      "row": 19,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B20": {
+      "label": "σcp,NTC — Tensione media di compressione",
+      "unit": "MPa",
+      "note": "NTC [4.1.23]: min[max(NEd/Ac;0);0,2fcd], con fcd=0,85fck/γC",
+      "row": 20,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B21": {
+      "label": "k — Fattore dimensionale",
+      "unit": "-",
+      "note": "min[2;1+√(200/d)]",
+      "row": 21,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B22": {
+      "label": "vmin — Resistenza minima NTC",
+      "unit": "MPa",
+      "note": "0,035·k^(3/2)·√fck",
+      "row": 22,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B23": {
+      "label": "VRd,c,NTC — Resistenza NTC senza armatura",
+      "unit": "kN",
+      "note": "NTC [4.1.23]",
+      "row": 23,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B24": {
+      "label": "αc — Coefficiente per compressione assiale",
+      "unit": "-",
+      "note": "NTC [4.1.28], funzione di σcp/fcd con fcd=0,85fck/γC",
+      "row": 24,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B25": {
+      "label": "Asw,eff — Armatura trasversale efficace circolare",
+      "unit": "mm²",
+      "note": "Specializzazione geometrica Asw·bw/Dh",
+      "row": 25,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B26": {
+      "label": "VRsd — Taglio-trazione NTC",
+      "unit": "kN",
+      "note": "NTC [4.1.27] con (π/2)·Asw per staffe circolari, EN 1998-3 (A.14)",
+      "row": 26,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B27": {
+      "label": "VRcd — Taglio-compressione NTC",
+      "unit": "kN",
+      "note": "NTC [4.1.28], ν=0,5 e fcd=0,85fck/γC",
+      "row": 27,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B28": {
+      "label": "VRd,NTC — Resistenza governante NTC",
+      "unit": "kN",
+      "note": "min(VRsd;VRcd) oppure VRd,c se armatura assente",
+      "row": 28,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B29": {
+      "label": "UR,NTC — Utilizzo NTC",
+      "unit": "-",
+      "note": "VEd/VRd",
+      "row": 29,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B30": {
+      "label": "Esito NTC — Esito complessivo NTC",
+      "unit": "-",
+      "note": "Controllo geometria valore calcolato, capacità positiva e, per staffe/spirale, controllo minimo valore calcolato.",
+      "row": 30,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B32": {
+      "label": "Norma",
+      "unit": "Ponte nuovo",
+      "note": "Nota",
+      "row": 32,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B33": {
+      "label": "EC2 2023",
+      "unit": "=B33",
+      "note": "Stessa formulazione resistente; cambiano azioni e combinazioni",
+      "row": 33,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B34": {
+      "label": "NTC 2018",
+      "unit": "=B34",
+      "note": "Correzione: capacità NTC dal proprio valore calcolato.",
+      "row": 34,
+      "sheet": "Taglio Nuovo"
+    },
+    "s1_B35": {
+      "label": "Circolare 2019",
+      "unit": "Rinvio NTC",
+      "note": "Nessuna capacità autonoma per nuove costruzioni",
+      "row": 35,
+      "sheet": "Taglio Nuovo"
+    },
+    "s2_B4": {
+      "label": "ambito — Ambito selezionato",
+      "unit": "-",
+      "note": "Da Dati Input",
+      "row": 4,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B5": {
+      "label": "FC — Fattore di confidenza",
+      "unit": "-",
+      "note": "Da livello di conoscenza",
+      "row": 5,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B6": {
+      "label": "fcm — Resistenza media calcestruzzo",
+      "unit": "MPa",
+      "note": "Resistenza media da prove",
+      "row": 6,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B7": {
+      "label": "fyw,m — Snervamento medio armatura trasversale",
+      "unit": "MPa",
+      "note": "Snervamento medio trasversale",
+      "row": 7,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B8": {
+      "label": "fc,FC — Resistenza calcestruzzo corretta per FC",
+      "unit": "MPa",
+      "note": "Resistenza media corretta per FC",
+      "row": 8,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B9": {
+      "label": "fc,d — Resistenza calcestruzzo di progetto per edificio primario",
+      "unit": "MPa",
+      "note": "Ulteriore divisione per γC per elementi primari",
+      "row": 9,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B10": {
+      "label": "fyw,FC — Snervamento acciaio corretto per FC",
+      "unit": "MPa",
+      "note": "Resistenza media acciaio corretta",
+      "row": 10,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B11": {
+      "label": "Ac,conf — Area di calcestruzzo confinata",
+      "unit": "mm²",
+      "note": "Area interna alle staffe: πDh²/4",
+      "row": 11,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B12": {
+      "label": "VEd,fragile — Domanda di taglio fragile",
+      "unit": "kN",
+      "note": "Elastiche: domanda da analisi. Plasticizzate: equilibrio con M alle estremità e L>0; per ponti, inserire momenti limitati allo snervamento (C8.8.5.5). Per edifici, rispettare analisi e FC.",
+      "row": 12,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B13": {
+      "label": "γel,ed — Coefficiente elemento edificio",
+      "unit": "-",
+      "note": "1,15 primario; 1,00 secondario",
+      "row": 13,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B14": {
+      "label": "kponte — Fattore degradante ponte",
+      "unit": "-",
+      "note": "Interpolazione lineare adottata fra k=0,29 a μΔ=1 e k=0,10 a μΔ=4, secondo C8.8.5.5",
+      "row": 14,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B16": {
+      "label": "τRd,c,EC8 — non usato nel percorso EC8-3 (A.12)",
+      "unit": "MPa",
+      "note": "UNI EN 1998-3:2005, Appendice A. Risultati del percorso normativo nella sezione dedicata.",
+      "row": 16,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B17": {
+      "label": "VR,A12 — Resistenza ciclica EC8-3 (A.12)",
+      "unit": "kN",
+      "note": "UNI EN 1998-3:2005, Appendice A. Risultati del percorso normativo nella sezione dedicata.",
+      "row": 17,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B18": {
+      "label": "Vw — Contributo delle staffe EC8-3 (A.14)",
+      "unit": "kN",
+      "note": "UNI EN 1998-3:2005, Appendice A. Risultati del percorso normativo nella sezione dedicata.",
+      "row": 18,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B19": {
+      "label": "VR,max — Taglio-compressione EC8-3",
+      "unit": "kN",
+      "note": "UNI EN 1998-3:2005, Appendice A. Risultati del percorso normativo nella sezione dedicata.",
+      "row": 19,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B20": {
+      "label": "VR,EC8 — Resistenza governante EC8-3",
+      "unit": "kN",
+      "note": "UNI EN 1998-3:2005, Appendice A. Risultati del percorso normativo nella sezione dedicata.",
+      "row": 20,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B21": {
+      "label": "UR,EC8 — Utilizzo EC8",
+      "unit": "-",
+      "note": "UNI EN 1998-3:2005, Appendice A. Risultati del percorso normativo nella sezione dedicata.",
+      "row": 21,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B22": {
+      "label": "Esito EC8 — Esito complessivo EC8",
+      "unit": "-",
+      "note": "UNI EN 1998-3:2005, Appendice A. Risultati del percorso normativo nella sezione dedicata.",
+      "row": 22,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B24": {
+      "label": "μΔ,pl — Duttilità plastica",
+      "unit": "-",
+      "note": "μΔ−1",
+      "row": 24,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B25": {
+      "label": "kCirc — Fattore degradante della Circolare",
+      "unit": "-",
+      "note": "C8.7.2.8: 1 − 0,05 min(5; μΔ,pl); 5 al posto dello 0,5 stampato, come EN 1998-3 (A.12).",
+      "row": 25,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B26": {
+      "label": "VN — Contributo dello sforzo normale",
+      "unit": "kN",
+      "note": "Contributo sforzo normale",
+      "row": 26,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B27": {
+      "label": "VC — Contributo del calcestruzzo",
+      "unit": "kN",
+      "note": "Contributo calcestruzzo su Ac,conf",
+      "row": 27,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B28": {
+      "label": "VS — Contributo trasversale circolare",
+      "unit": "kN",
+      "note": "C8.7.2.10: contributo staffe circolari con proprietà medie/FC e coefficiente parziale per primari.",
+      "row": 28,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B29": {
+      "label": "αc — Coefficiente NTC per compressione",
+      "unit": "-",
+      "note": "Funzione di σcp/fcd",
+      "row": 29,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B30": {
+      "label": "VR,ciclica — Resistenza ciclica",
+      "unit": "kN",
+      "note": "C8.7.2.8 / γel",
+      "row": 30,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B31": {
+      "label": "Vtr,NTC — Resistenza del traliccio NTC",
+      "unit": "kN",
+      "note": "Traliccio non sismico con resistenze medie dell’esistente divise per FC e, per primari, coefficienti parziali. NTC [4.1.27–29], C8.7.2.2. Non è il percorso nuovi.",
+      "row": 31,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B32": {
+      "label": "Vibrido — Resistenza del modello ibrido",
+      "unit": "kN",
+      "note": "C8.7.2.3.5: duttilità plastica μpl=μΔ−1, confronto a 2 e 3 e interpolazione. FC su materiali esistenti; modello in presenza di staffe.",
+      "row": 32,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B33": {
+      "label": "VR,comp — Limite a taglio-compressione",
+      "unit": "kN",
+      "note": "Limite a taglio-compressione con theta=45°, fcd da valore calcolato e alpha_c da compressione effettiva; verificare geometria bw e d.",
+      "row": 33,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B34": {
+      "label": "VRd,ed — Resistenza governante edificio",
+      "unit": "kN",
+      "note": "Per caso Assente, verifica sismica C8.7.2.3.5 richiede controllo plastificazione flessionale e condizioni di applicabilità non implementati: risultato non disponibile.",
+      "row": 34,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B35": {
+      "label": "UR,ed — Utilizzo edificio",
+      "unit": "-",
+      "note": "",
+      "row": 35,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B36": {
+      "label": "Esito ed — Esito edificio",
+      "unit": "-",
+      "note": "",
+      "row": 36,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B38": {
+      "label": "VC,p — Contributo calcestruzzo ponte",
+      "unit": "kN",
+      "note": "C8.8.5.5: 0,8·Ac,conf·k(μΔ)·√fc; k interpolato linearmente nel modello",
+      "row": 38,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B39": {
+      "label": "VN,p — Contributo sforzo normale ponte",
+      "unit": "kN",
+      "note": "N·(h−x)/(2Ls)",
+      "row": 39,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B40": {
+      "label": "VS,p — Contributo trasversale ponte",
+      "unit": "kN",
+      "note": "C8.8.5.5: Asw·fy·z/s (area staffa). Esclude coefficiente empirico π/2, non previsto in C8.8.5.5.",
+      "row": 40,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B41": {
+      "label": "Vu,p — Resistenza a taglio ponte",
+      "unit": "kN",
+      "note": "C8.8.5.5: (Vc+Vn+Vs)/1,25. Valori di materiali/FC e domanda di snervamento verificati esternamente.",
+      "row": 41,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B42": {
+      "label": "UR,p — Utilizzo ponte",
+      "unit": "-",
+      "note": "",
+      "row": 42,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B43": {
+      "label": "Esito p — Esito ponte",
+      "unit": "-",
+      "note": "",
+      "row": 43,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B45": {
+      "label": "Percorso",
+      "unit": "Utilizzo",
+      "note": "Esito",
+      "row": 45,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B46": {
+      "label": "EC8-3",
+      "unit": "=B21",
+      "note": "UNI EN 1998-3:2005, Appendice A. Risultati del percorso normativo nella sezione dedicata.",
+      "row": 46,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B47": {
+      "label": "NTC/Circolare — edificio",
+      "unit": "=B35",
+      "note": "=valore calcolato",
+      "row": 47,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B48": {
+      "label": "Circolare C8.8 — ponte",
+      "unit": "=B42",
+      "note": "=valore calcolato",
+      "row": 48,
+      "sheet": "Taglio Esistente"
+    },
+    "s2_B49": {
+      "label": "Percorso selezionato",
+      "unit": "=IF(B4=\"Ponte\",B42,B35)",
+      "note": "=IF(valore calcolato=\"Ponte\",valore calcolato,valore calcolato)",
+      "row": 49,
+      "sheet": "Taglio Esistente"
+    },
+    "s3_B4": {
+      "label": "fcm — Resistenza media calcestruzzo",
+      "unit": "MPa",
+      "note": "Resistenza media del calcestruzzo",
+      "row": 4,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B5": {
+      "label": "fyl,m — Snervamento medio armatura longitudinale",
+      "unit": "MPa",
+      "note": "Snervamento medio longitudinale",
+      "row": 5,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B6": {
+      "label": "fyw,m — Snervamento medio armatura trasversale",
+      "unit": "MPa",
+      "note": "Snervamento medio trasversale",
+      "row": 6,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B7": {
+      "label": "εx,SMCFT — Deformazione iterata",
+      "unit": "-",
+      "note": "Calcolata dal procedimento iterativo §2.5, distinta dalla deformazione N-M. Il vecchio input εx è conservato solo per compatibilità dei progetti.",
+      "row": 7,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B8": {
+      "label": "sx — Distanza tra registri longitudinali",
+      "unit": "mm",
+      "note": "Spaziatura registri longitudinali",
+      "row": 8,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B9": {
+      "label": "ag — Dimensione massima aggregato",
+      "unit": "mm",
+      "note": "Aggregato massimo",
+      "row": 9,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B11": {
+      "label": "μΔ,pl — Duttilità plastica",
+      "unit": "-",
+      "note": "μΔ−1",
+      "row": 11,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B12": {
+      "label": "kB — Fattore degradante Biskinis",
+      "unit": "-",
+      "note": "1−0,05·min(5;μΔ,pl)",
+      "row": 12,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B13": {
+      "label": "VN — Contributo dello sforzo normale",
+      "unit": "kN",
+      "note": "Eq. (2.27), con area circolare interna alle staffe Ac=πDh²/4",
+      "row": 13,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B14": {
+      "label": "VC — Contributo del calcestruzzo",
+      "unit": "kN",
+      "note": "Eq. (2.28): radice di fc, esponente su ρtot e area interna alle staffe",
+      "row": 14,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B15": {
+      "label": "VS — Contributo trasversale circolare",
+      "unit": "kN",
+      "note": "Eq. (2.32), θ=45°",
+      "row": 15,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B16": {
+      "label": "VR,BF — Resistenza Biskinis–Fardis",
+      "unit": "kN",
+      "note": "VN+VC+VS",
+      "row": 16,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B17": {
+      "label": "UR,BF — Utilizzo Biskinis–Fardis",
+      "unit": "-",
+      "note": "VEd/VR",
+      "row": 17,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B18": {
+      "label": "Esito BF — Esito Biskinis–Fardis",
+      "unit": "-",
+      "note": "Modello Biskinis–Fardis: esito solo informativo e nel campo di calibrazione documentato in ReLUIS.",
+      "row": 18,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B19": {
+      "label": "Campo BF — Campo di calibrazione",
+      "unit": "-",
+      "note": "239 prove; ρl 0,55%–5,5%; μΔ circa 1–9,5",
+      "row": 19,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B21": {
+      "label": "ag,eff — Aggregato efficace MCFT",
+      "unit": "mm",
+      "note": "ag=0 per fc>70 MPa",
+      "row": 21,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B22": {
+      "label": "sxe — Spaziatura efficace delle fessure",
+      "unit": "mm",
+      "note": "300 mm con armatura trasversale; altrimenti 35sx/(ag+16)",
+      "row": 22,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B23": {
+      "label": "βMCFT — Coefficiente del calcestruzzo",
+      "unit": "-",
+      "note": "Eq. (2.44)",
+      "row": 23,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B24": {
+      "label": "θMCFT — Inclinazione del campo compresso",
+      "unit": "°",
+      "note": "Eq. (2.45), ≤75°",
+      "row": 24,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B25": {
+      "label": "cot θMCFT — Cotangente dell’angolo MCFT",
+      "unit": "-",
+      "note": "",
+      "row": 25,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B26": {
+      "label": "Asz,eff — Armatura trasversale equivalente",
+      "unit": "mm²",
+      "note": "π/2·Asw per staffa circolare",
+      "row": 26,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B27": {
+      "label": "ρz — Rapporto trasversale MCFT",
+      "unit": "-",
+      "note": "Asz,eff/(bw·s)",
+      "row": 27,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B28": {
+      "label": "vc,MCFT — Contributo del calcestruzzo",
+      "unit": "MPa",
+      "note": "β√fc",
+      "row": 28,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B29": {
+      "label": "vs,SMCFT — Contributo trasversale mobilitato",
+      "unit": "MPa",
+      "note": "Limitato dalla tensione totale massima v = 0,25 fc; al raggiungimento del limite le staffe possono non snervare.",
+      "row": 29,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B30": {
+      "label": "vSMCFT — Tensione resistente limitata",
+      "unit": "MPa",
+      "note": "min(vc + ρz fy cotθ; 0,25 fc).",
+      "row": 30,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B31": {
+      "label": "VR,MCFT — Resistenza MCFT",
+      "unit": "kN",
+      "note": "v·bw·z",
+      "row": 31,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B32": {
+      "label": "UR,MCFT — Utilizzo MCFT",
+      "unit": "-",
+      "note": "",
+      "row": 32,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B33": {
+      "label": "Esito SMCFT — Verifica del pannello",
+      "unit": "-",
+      "note": "Procedimento iterativo §2.5 con fx assegnata, fz=0 e proprietà medie; non è una verifica normativa dell’intero elemento. Non contiene degrado ciclico.",
+      "row": 33,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B34": {
+      "label": "Chk εx — Convergenza SMCFT",
+      "unit": "-",
+      "note": "Controllati residuo della radice e stabilità rispetto alla tolleranza numerica. Snervamento locale governato dalle tensioni alle fessure, secondo §2.5.",
+      "row": 34,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B36": {
+      "label": "ρw,MCP — Rapporto trasversale MCP",
+      "unit": "-",
+      "note": "Asw/(sD)",
+      "row": 36,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B37": {
+      "label": "VRd,wsr — Resistenza senza armatura",
+      "unit": "kN",
+      "note": "ReLUIS §2.6, formula 2.47. Modello sperimentale, non sostituisce verifiche normative.",
+      "row": 37,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B38": {
+      "label": "kρw — Amplificazione delle staffe",
+      "unit": "-",
+      "note": "1+238ρw",
+      "row": 38,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B39": {
+      "label": "VRd,sr — Resistenza con armatura",
+      "unit": "kN",
+      "note": "Eq. (2.48)",
+      "row": 39,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B40": {
+      "label": "VR,MCP — Resistenza applicabile MCP",
+      "unit": "kN",
+      "note": "Caso con/senza armatura",
+      "row": 40,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B41": {
+      "label": "UR,MCP — Utilizzo MCP",
+      "unit": "-",
+      "note": "",
+      "row": 41,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B42": {
+      "label": "Esito MCP — Esito Maddaloni–Cosenza–Pecce",
+      "unit": "-",
+      "note": "",
+      "row": 42,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B43": {
+      "label": "α; β — Coefficienti del modello",
+      "unit": "-",
+      "note": "Modello specifico per sezioni circolari",
+      "row": 43,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B45": {
+      "label": "Modello",
+      "unit": "Utilizzo",
+      "note": "Esito",
+      "row": 45,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B46": {
+      "label": "Biskinis–Fardis",
+      "unit": "=B17",
+      "note": "=valore calcolato",
+      "row": 46,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B47": {
+      "label": "MCFT semplificata",
+      "unit": "=B32",
+      "note": "=valore calcolato",
+      "row": 47,
+      "sheet": "Taglio Letteratura"
+    },
+    "s3_B48": {
+      "label": "Maddaloni–Cosenza–Pecce",
+      "unit": "=B41",
+      "note": "=valore calcolato",
+      "row": 48,
+      "sheet": "Taglio Letteratura"
+    },
+    "s0_B78": {
+      "label": "ktc — Fattore durata carico EC2",
+      "unit": "−",
+      "note": "§5.1.6(1): 1 nelle condizioni ammesse, 0,85 negli altri casi.",
+      "row": 78,
+      "sheet": "Dati Input"
+    },
+    "ec8_FC": {
+      "sheet": "Taglio Esistente",
+      "row": 20,
+      "label": "FC — Fattore di confidenza",
+      "unit": "—",
+      "note": "Da livello di conoscenza assegnato."
+    },
+    "ec8_fc": {
+      "sheet": "Taglio Esistente",
+      "row": 20,
+      "label": "fc — Resistenza del calcestruzzo adottata",
+      "unit": "MPa",
+      "note": "fcm/FC; per elementi primari ulteriore divisione per γC. A.3.3.1(5)-(6)."
+    },
+    "ec8_fy": {
+      "sheet": "Taglio Esistente",
+      "row": 20,
+      "label": "fyw — Snervamento trasversale adottato",
+      "unit": "MPa",
+      "note": "fywm/FC; per elementi primari ulteriore divisione per γS."
+    },
+    "ec8_Dc": {
+      "sheet": "Taglio Esistente",
+      "row": 20,
+      "label": "Dc — Diametro interno al nucleo delle staffe",
+      "unit": "mm",
+      "note": "Dc = D − 2c − 2ϕw, secondo A.3.3.1(1)."
+    },
+    "ec8_Ac": {
+      "sheet": "Taglio Esistente",
+      "row": 20,
+      "label": "Ac — Area del nucleo confinato",
+      "unit": "mm²",
+      "note": "π Dc²/4. Differisce dall’area definita sul diametro medio della staffa."
+    },
+    "ec8_plastic": {
+      "sheet": "Taglio Esistente",
+      "row": 20,
+      "label": "μΔ,pl — Domanda di duttilità plastica",
+      "unit": "—",
+      "note": "μΔ − 1. Input della domanda totale da analisi sismica."
+    },
+    "ec8_degradation": {
+      "sheet": "Taglio Esistente",
+      "row": 20,
+      "label": "kEC8 — Fattore di degrado ciclico",
+      "unit": "—",
+      "note": "1 − 0,05 min(5; μΔ,pl). Il limite 5 di A.12 è distinto dallo 0,5 adottato per la Circolare."
+    },
+    "ec8_VN": {
+      "sheet": "Taglio Esistente",
+      "row": 20,
+      "label": "VN — Contributo dello sforzo normale",
+      "unit": "kN",
+      "note": "A.12: (D−x)/(2Lv) · min(N; 0,55 Ac fc). N ≥ 0."
+    },
+    "ec8_VC": {
+      "sheet": "Taglio Esistente",
+      "row": 20,
+      "label": "VC,0 — Contributo del calcestruzzo prima del degrado",
+      "unit": "kN",
+      "note": "A.12: proprietà adottate e rapporto totale di armatura longitudinale."
+    },
+    "ec8_VW": {
+      "sheet": "Taglio Esistente",
+      "row": 20,
+      "label": "Vw,0 — Contributo delle staffe circolari prima del degrado",
+      "unit": "kN",
+      "note": "A.14: (π/2) (Asw/s) fyw (D−2c). Asw è l’area di una barra della staffa."
+    },
+    "ec8_VR_cyclic": {
+      "sheet": "Taglio Esistente",
+      "row": 20,
+      "label": "VR,A12 — Resistenza ciclica",
+      "unit": "kN",
+      "note": "A.12: [VN + kEC8(VC,0 + Vw,0)] / γel."
+    },
+    "ec8_VR_diagonal": {
+      "sheet": "Taglio Esistente",
+      "row": 20,
+      "label": "VR,max,A16 — Limite delle colonne corte",
+      "unit": "kN",
+      "note": "A.16 applicata solo alle colonne con Lv/D ≤ 2. Il trattino indica che tale limite non è richiesto. z da equilibrio sezionale."
+    },
+    "ec8_VR_EC2": {
+      "sheet": "Taglio Esistente",
+      "row": 20,
+      "label": "VRd,EC2:2004 — Resistenza assegnata dal confronto EC2",
+      "unit": "kN",
+      "note": "Input esterno richiesto da A.3.3.1(4), coerente con materiali, geometria e dettagli. Zero = dato da completare; non si usa EC2:2024."
+    },
+    "ec8_capacity": {
+      "sheet": "Taglio Esistente",
+      "row": 20,
+      "label": "VR,EC8-3 — Resistenza governante",
+      "unit": "kN",
+      "note": "Minimo fra A.12, A.16 se applicabile e resistenza EC2:2004 assegnata."
+    },
+    "ec8_utilization": {
+      "sheet": "Taglio Esistente",
+      "row": 20,
+      "label": "UR,EC8-3 — Indice di utilizzo",
+      "unit": "—",
+      "note": "Domanda fragile / resistenza governante."
+    },
+    "ec8_status": {
+      "sheet": "Taglio Esistente",
+      "row": 20,
+      "label": "Esito EC8-3 — Esito del percorso normativo",
+      "unit": "—",
+      "note": "UNI EN 1998-3:2005 A.3.3.1, campo edifici. Applicazione di A.14 alle spirali da verificare; senza staffe il modello non è applicabile."
+    },
+    "ec8_x_used": {
+      "label": "x,EC8 — Asse neutro usato nel percorso EC8",
+      "unit": "mm",
+      "note": "Con N-M attivo si usano i materiali propri EC8: medie/FC e coefficienti parziali per primari; solo FC per secondari. Zero strisce indica z manuale o 0,9d.",
+      "row": 20,
+      "sheet": "Taglio Esistente"
+    },
+    "ec8_bw_used": {
+      "label": "bw,EC8 — Larghezza usata nel percorso EC8",
+      "unit": "mm",
+      "note": "Con N-M attivo si usano i materiali propri EC8: medie/FC e coefficienti parziali per primari; solo FC per secondari. Zero strisce indica z manuale o 0,9d.",
+      "row": 20,
+      "sheet": "Taglio Esistente"
+    },
+    "ec8_z_used": {
+      "label": "z,EC8 — Braccio usato nel percorso EC8",
+      "unit": "mm",
+      "note": "Con N-M attivo si usano i materiali propri EC8: medie/FC e coefficienti parziali per primari; solo FC per secondari. Zero strisce indica z manuale o 0,9d.",
+      "row": 20,
+      "sheet": "Taglio Esistente"
+    },
+    "ec8_nm_slices": {
+      "label": "n,EC8 — Strisce N-M del percorso EC8",
+      "unit": "—",
+      "note": "Con N-M attivo si usano i materiali propri EC8: medie/FC e coefficienti parziali per primari; solo FC per secondari. Zero strisce indica z manuale o 0,9d.",
+      "row": 20,
+      "sheet": "Taglio Esistente"
+    }
+  },
+  "sections": {
+    "Dati Input": [
+      {
+        "title": "AMBITO E AZIONI DI PROGETTO",
+        "rows": [
+          "s0_B4",
+          "s0_B5",
+          "s0_B6",
+          "s0_B7",
+          "s0_B8",
+          "s0_B9"
+        ]
+      },
+      {
+        "title": "MATERIALI E COEFFICIENTI",
+        "rows": [
+          "s0_B11",
+          "s0_B12",
+          "s0_B13",
+          "s0_B14",
+          "s0_B15",
+          "s0_B16",
+          "s0_B17",
+          "s0_B18",
+          "s0_B19",
+          "s0_B20",
+          "s0_B78"
+        ]
+      },
+      {
+        "title": "AGGREGATO",
+        "rows": [
+          "s0_B22",
+          "s0_B23",
+          "s0_B24"
+        ]
+      },
+      {
+        "title": "GEOMETRIA E ARMATURE",
+        "rows": [
+          "s0_B26",
+          "s0_B27",
+          "s0_B28",
+          "s0_B29",
+          "s0_B30",
+          "s0_B31",
+          "s0_B32",
+          "s0_B33",
+          "s0_B34",
+          "s0_B35",
+          "s0_B36",
+          "s0_B37",
+          "s0_B38",
+          "s0_B39",
+          "s0_B40",
+          "s0_B41",
+          "s0_B42",
+          "s0_B43",
+          "s0_B44",
+          "s0_B45",
+          "s0_B46",
+          "s0_B47",
+          "s0_B48",
+          "s0_B49",
+          "s0_B50",
+          "s0_B51",
+          "s0_B52",
+          "s0_B53",
+          "s0_B54"
+        ]
+      },
+      {
+        "title": "INCLINAZIONE DELLE BIELLE E LIMITI",
+        "rows": [
+          "s0_B56",
+          "s0_B57",
+          "s0_B58",
+          "s0_B59",
+          "s0_B60",
+          "s0_B61",
+          "s0_B62"
+        ]
+      },
+      {
+        "title": "DATI SPECIFICI PER ESISTENTI E LETTERATURA",
+        "rows": [
+          "s0_B64",
+          "s0_B65",
+          "s0_B66",
+          "s0_B67",
+          "s0_B68",
+          "s0_B69",
+          "s0_B70",
+          "s0_B71",
+          "s0_B72",
+          "s0_B73",
+          "s0_B74",
+          "s0_B75",
+          "s0_B76",
+          "s0_B77"
+        ]
+      }
+    ],
+    "Taglio Nuovo": [
+      {
+        "title": "1. EUROCODICE 2 — EN 1992-1-1:2023",
+        "rows": [
+          "s1_B4",
+          "s1_B5",
+          "s1_B6",
+          "s1_B7",
+          "s1_B8",
+          "s1_B9",
+          "s1_B10",
+          "s1_B11",
+          "s1_B12",
+          "s1_B13",
+          "s1_B14",
+          "s1_B15",
+          "s1_B16",
+          "s1_B17"
+        ]
+      },
+      {
+        "title": "2. NTC 2018 — §4.1.2.3.5",
+        "rows": [
+          "s1_B19",
+          "s1_B20",
+          "s1_B21",
+          "s1_B22",
+          "s1_B23",
+          "s1_B24",
+          "s1_B25",
+          "s1_B26",
+          "s1_B27",
+          "s1_B28",
+          "s1_B29",
+          "s1_B30"
+        ]
+      },
+      {
+        "title": "3. CONFRONTO PER TIPOLOGIA",
+        "rows": [
+          "s1_B32",
+          "s1_B33",
+          "s1_B34",
+          "s1_B35"
+        ]
+      }
+    ],
+    "Taglio Esistente": [
+      {
+        "title": "DATI E PROPRIETÀ CORRETTE",
+        "rows": [
+          "s2_B4",
+          "s2_B5",
+          "s2_B6",
+          "s2_B7",
+          "s2_B8",
+          "s2_B9",
+          "s2_B10",
+          "s2_B11",
+          "s2_B12",
+          "s2_B13",
+          "s2_B14"
+        ]
+      },
+      {
+        "title": "EC8-3:2005 — Appendice A",
+        "rows": [
+          "ec8_FC",
+          "ec8_fc",
+          "ec8_fy",
+          "ec8_Dc",
+          "ec8_Ac",
+          "ec8_plastic",
+          "ec8_degradation",
+          "ec8_VN",
+          "ec8_VC",
+          "ec8_VW",
+          "ec8_VR_cyclic",
+          "ec8_VR_diagonal",
+          "ec8_VR_EC2",
+          "ec8_capacity",
+          "ec8_utilization",
+          "ec8_status",
+          "ec8_x_used",
+          "ec8_bw_used",
+          "ec8_z_used",
+          "ec8_nm_slices"
+        ]
+      },
+      {
+        "title": "2. CIRCOLARE 2019 — EDIFICI ESISTENTI",
+        "rows": [
+          "s2_B24",
+          "s2_B25",
+          "s2_B26",
+          "s2_B27",
+          "s2_B28",
+          "s2_B29",
+          "s2_B30",
+          "s2_B31",
+          "s2_B32",
+          "s2_B33",
+          "s2_B34",
+          "s2_B35",
+          "s2_B36"
+        ]
+      },
+      {
+        "title": "3. CIRCOLARE 2019 — PONTI ESISTENTI",
+        "rows": [
+          "s2_B38",
+          "s2_B39",
+          "s2_B40",
+          "s2_B41",
+          "s2_B42",
+          "s2_B43"
+        ]
+      },
+      {
+        "title": "4. RIEPILOGO PER AMBITO",
+        "rows": [
+          "s2_B45",
+          "s2_B46",
+          "s2_B47",
+          "s2_B48",
+          "s2_B49"
+        ]
+      }
+    ],
+    "Taglio Letteratura": [
+      {
+        "title": "DATI SPERIMENTALI E PARAMETRI",
+        "rows": [
+          "s3_B4",
+          "s3_B5",
+          "s3_B6",
+          "s3_B7",
+          "s3_B8",
+          "s3_B9"
+        ]
+      },
+      {
+        "title": "1. BISKINIS E FARDIS (2004)",
+        "rows": [
+          "s3_B11",
+          "s3_B12",
+          "s3_B13",
+          "s3_B14",
+          "s3_B15",
+          "s3_B16",
+          "s3_B17",
+          "s3_B18",
+          "s3_B19"
+        ]
+      },
+      {
+        "title": "SMCFT — Procedimento iterativo §2.5",
+        "rows": [
+          "s3_B21",
+          "s3_B22",
+          "s3_B23",
+          "s3_B24",
+          "s3_B25",
+          "s3_B26",
+          "s3_B27",
+          "s3_B28",
+          "s3_B29",
+          "s3_B30",
+          "s3_B31",
+          "s3_B32",
+          "s3_B33",
+          "s3_B34"
+        ]
+      },
+      {
+        "title": "3. MADDALONI–COSENZA–PECCE (2019)",
+        "rows": [
+          "s3_B36",
+          "s3_B37",
+          "s3_B38",
+          "s3_B39",
+          "s3_B40",
+          "s3_B41",
+          "s3_B42",
+          "s3_B43"
+        ]
+      },
+      {
+        "title": "4. CONFRONTO",
+        "rows": [
+          "s3_B45",
+          "s3_B46",
+          "s3_B47",
+          "s3_B48"
+        ]
+      }
+    ]
+  },
+  "constants": {
+    "s0_B4": "Staffe circolari",
+    "s0_B5": 100,
+    "s0_B6": 100,
+    "s0_B7": 3000,
+    "s0_B8": 1,
+    "s0_B9": 0.002,
+    "s0_B11": 30,
+    "s0_B12": 1.5,
+    "s0_B14": 450,
+    "s0_B15": 450,
+    "s0_B16": "B",
+    "s0_B17": 1.15,
+    "s0_B20": 1.4,
+    "s0_B22": 0,
+    "s0_B24": "Primario",
+    "s0_B26": 500,
+    "s0_B27": 40,
+    "s0_B28": 14,
+    "s0_B29": 20,
+    "s0_B30": 10,
+    "s0_B31": 200,
+    "s0_B32": 100,
+    "s0_B36": "Automatico 0,9d",
+    "s0_B37": 0,
+    "s0_B56": 1,
+    "s0_B57": 2.5,
+    "s0_B60": 0.5,
+    "s0_B64": "Edificio",
+    "s0_B65": "LC3",
+    "s0_B67": "Elastiche",
+    "s0_B68": 0,
+    "s0_B69": 0,
+    "s0_B70": 3000,
+    "s0_B71": 38,
+    "s0_B72": 450,
+    "s0_B73": 450,
+    "s0_B74": 200000,
+    "s0_B75": 0.002,
+    "s0_B76": 300,
+    "s0_B77": 16,
+    "s1_B32": "Edificio nuovo",
+    "s1_B35": "Rinvio NTC",
+    "s2_B45": "Capacità (kN)",
+    "s3_B19": "Ls/D 0,5–6; fc 13–113 MPa",
+    "s3_B34": "CONVERGENZA εx E BARRE LONGITUDINALI DA VERIFICARE",
+    "s3_B43": "α=0,232; β=238",
+    "s3_B45": "Capacità (kN)",
+    "s0_B78": 1
+  },
+  "sheets": [
+    "Dati Input",
+    "Taglio Nuovo",
+    "Taglio Esistente",
+    "Taglio Letteratura"
+  ]
+}

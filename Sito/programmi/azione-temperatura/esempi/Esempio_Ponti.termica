@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "parameters": {
+    "mode": "Ponti",
+    "bridge_province": "Pescara",
+    "bridge_altitude": 246,
+    "bridge_t0": 15,
+    "deck": "Acciaio",
+    "surface": "50 mm",
+    "member": "Elementi principali",
+    "province": "Milano",
+    "altitude": 100,
+    "t0": 15,
+    "orientation": "Sud-Ovest / orizzontale",
+    "colour": "Chiara",
+    "protected": "No",
+    "material": "Calcestruzzo strutturale",
+    "tint": 20,
+    "process_max": 80,
+    "process_min": 20,
+    "industrial_type": "Generico"
+  }
+}

@@ -1,0 +1,3 @@
+a=Analysis(['gui_app_interfaccia.py'],pathex=[],binaries=[],datas=[('assets','assets'),('regressione.json','.')],hiddenimports=['gui_app_interfaccia','verifica_standard','schemi','adattamento_monitor','monitor_dpi','relazione_interfaccia','docx_writer','verifica_programma'],hookspath=[],hooksconfig={},runtime_hooks=[],excludes=['numpy','pandas','matplotlib','scipy','PIL','openpyxl'],noarchive=False,optimize=0)
+pyz=PYZ(a.pure)
+exe=EXE(pyz,a.scripts,a.binaries,a.datas,[],name='VerificaInterfacceCA',debug=False,bootloader_ignore_signals=False,strip=False,upx=False,console=False,version='version_standard.txt',icon='assets/icona.ico')

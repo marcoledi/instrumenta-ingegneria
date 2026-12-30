@@ -1,0 +1,3 @@
+a=Analysis(['gui_app.py'],pathex=[],binaries=[],datas=[('assets','assets')],hiddenimports=['gui_app','calc_engine','campi','relazione','docx_writer','versione','verifica_standard','verifica_programma','adattamento_monitor','monitor_dpi','standard_comune'],hookspath=[],hooksconfig={},runtime_hooks=[],excludes=['numpy','pandas','matplotlib','scipy','PIL','openpyxl','docx'],noarchive=False,optimize=0)
+pyz=PYZ(a.pure)
+exe=EXE(pyz,a.scripts,a.binaries,a.datas,[],name='ClasseAttenzionePonti',debug=False,bootloader_ignore_signals=False,strip=False,upx=False,console=False,version='version_standard.txt',icon='assets/icona.ico')

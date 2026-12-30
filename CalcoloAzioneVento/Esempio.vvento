@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "active": "Vento",
+  "modules": {
+    "Vento": {
+      "zone": "2 - Emilia-Romagna",
+      "altitude": 0,
+      "period": 50,
+      "category": "IV",
+      "roughness": "A",
+      "z": 0,
+      "ct": 1,
+      "rho": 1.25,
+      "cp": 1.4,
+      "cd": 1,
+      "zmax": 100,
+      "dz": 1,
+      "dT": 5
+    }
+  }
+}

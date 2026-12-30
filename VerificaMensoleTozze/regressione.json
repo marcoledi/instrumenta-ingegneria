@@ -1,0 +1,29 @@
+{
+  "fonte": "Esempio svolto pubblicato su ametric-strutture.com/toolbox/mensole-tozze-ca/ (letto il 04/12/2026). Dal 07/12/2026 (MEN-D2) VRd,max usa ν della (6.6N) di EC2 invece di 0,5: 740,8 → 756,1 kN, valore ricalcolato a mano e non più quello pubblicato. Valori arrotondati come nella pagina: confronto con la tolleranza del numero di cifre pubblicate.",
+  "casi": [
+    {
+      "nome": "SLU_01 esempio di riferimento",
+      "inputs": {"forma": "Rastremata", "b": 400, "hc": 400, "hb": 200, "L": 250, "ac": 100, "lc": 150, "bc": 350,
+                 "s": 20, "d1": 50, "VEd": 700, "HEd": 70, "fck": 37.35, "alpha_cc": 0.85, "gamma_c": 1.5,
+                 "fyk": 450, "gamma_s": 1.15, "coeff": "NTC 2018",
+                 "n_t": 4, "phi_t": 20, "n_st": 4, "phi_st": 10, "bracci": 2, "tipo_staffe": "Automatico"},
+      "atteso": {"tan_theta": [1.786, 0.0005], "theta": [60.75, 0.005], "z": [280.0, 0.05], "a_p": [156.8, 0.05],
+                 "Fc4": [392.0, 0.05], "Ft": [462.0, 0.05], "Fc": [802.3, 0.05],
+                 "sc3": [12.91, 0.005], "sc4": [7.00, 0.005], "sigma_rd2": [17.57, 0.005],
+                 "FEd": [703.5, 0.05], "alpha": [5.71, 0.005], "beta": [29.83, 0.005], "a1": [149.3, 0.05], "a2": [171.2, 0.05],
+                 "sc1": [13.47, 0.005], "sc2": [13.39, 0.005], "sigma_rd1": [14.93, 0.005],
+                 "As_req": [1181, 0.5], "As": [1257, 0.5], "V1": [323.9, 0.05], "V2": [376.1, 0.05], "Fwd": [210.6, 0.05],
+                 "Asw_req": [538, 0.5], "Asw": [628, 0.5], "VRd_max": [756.1, 0.05], "eta_max": [0.94, 0.006]},
+      "flag": {"ok": true, "orizzontali": true, "tozza": true}
+    },
+    {
+      "nome": "SLV_01 esempio di riferimento",
+      "inputs": {"forma": "Rastremata", "b": 400, "hc": 400, "hb": 200, "L": 250, "ac": 100, "lc": 150, "bc": 350,
+                 "s": 20, "d1": 50, "VEd": 500, "HEd": 150, "fck": 37.35, "alpha_cc": 0.85, "gamma_c": 1.5,
+                 "fyk": 450, "gamma_s": 1.15, "coeff": "NTC 2018",
+                 "n_t": 4, "phi_t": 20, "n_st": 4, "phi_st": 10, "bracci": 2, "tipo_staffe": "Automatico"},
+      "atteso": {"e": [21.0, 0.05], "Ft": [429.6, 0.05], "As_req": [1098, 0.5], "eta_max": [0.87, 0.006]},
+      "flag": {"ok": true}
+    }
+  ]
+}

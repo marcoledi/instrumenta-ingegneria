@@ -1,0 +1,23 @@
+{
+  "mode": "beam",
+  "input": {
+    "v_direct": 0.0,
+    "VEd": 200.0,
+    "sigma_n": 0.0,
+    "fck": 20.0,
+    "alpha_cc": 0.85,
+    "gamma_c": 1.5,
+    "alpha_ct": 1.0,
+    "fyk": 450.0,
+    "gamma_s": 1.15,
+    "surface": "LISCIA",
+    "phi": 16.0,
+    "n": 6.0,
+    "alpha": 90.0,
+    "beta": 1.0,
+    "bi": 1610.0,
+    "h": 220.0,
+    "c_eff": 30.0,
+    "s": 1000.0
+  }
+}

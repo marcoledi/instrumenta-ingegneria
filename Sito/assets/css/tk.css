@@ -1,0 +1,66 @@
+/* Aspetto delle interfacce desktop eseguite nel browser (vedi assets/js/tk-dom.js). */
+body.app-tk { display: flex; flex-direction: column; height: 100vh; overflow: hidden; font-size: 13px; }
+#area { flex: 1; min-height: 0; position: relative; overflow: hidden; overscroll-behavior: none; background: var(--fondo); }
+.tk-menu { background: #f0f2f5; border-bottom: 1px solid var(--bordo); display: flex; padding: 2px 8px; }
+.tk-menu[hidden] { display: none; }
+.tk-menu button { font: 13px var(--font); background: none; border: 0; padding: 4px 11px; border-radius: 3px; color: var(--testo); cursor: pointer; }
+.tk-menu button:hover, .tk-menu button.aperto { background: #dbe5ef; }
+.tk-tendina { position: absolute; z-index: 60; background: var(--bianco); border: 1px solid var(--bordo); border-radius: 4px; box-shadow: 0 6px 18px rgba(16, 35, 58, .2); padding: 4px 0; min-width: 210px; max-height: 80vh; overflow: auto; }
+.tk-tendina button { display: flex; justify-content: space-between; gap: 24px; width: 100%; font: 13px var(--font); text-align: left; background: none; border: 0; padding: 6px 14px; color: var(--testo); cursor: pointer; }
+.tk-tendina button:hover:not(:disabled) { background: var(--accento-chiaro); }
+.tk-tendina button:disabled { color: var(--na); cursor: default; }
+.tk-tendina kbd { font: 12px var(--font); color: var(--testo-tenue); }
+.tk-tendina hr { border: 0; border-top: 1px solid #e1e5ea; margin: 4px 0; }
+
+.tk { position: absolute; box-sizing: border-box; margin: 0; outline: none; user-select: none; -webkit-user-select: none; overflow: hidden; overflow: clip; }
+.tk-dec { position: absolute; inset: 0; }
+.tk-c { position: absolute; inset: 0; display: flex; overflow: hidden; overflow: clip; }
+.tk-c > span { white-space: pre; flex: none; }
+.tk-c img { flex: none; max-width: none; }
+.tk-button { cursor: pointer; }
+.tk-button:hover { filter: brightness(1.06); }
+.tk-button:focus-visible { outline: 2px solid var(--accento); outline-offset: -2px; }
+.tk-riq { position: absolute; left: 0; right: 0; bottom: 0; border: 1px solid; border-radius: 2px; }
+.tk-tit { position: absolute; left: 9px; top: 0; padding: 0 3px; white-space: pre; }
+.tk-pag { position: absolute; left: 0; right: 0; bottom: 0; border: 1px solid; }
+.tk-sch { position: absolute; border: 1px solid; border-bottom: 0; border-radius: 3px 3px 0 0; text-align: center; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: block; padding: 0 3px; cursor: pointer; display: grid; align-content: center; }
+.tk-sch.ora { z-index: 1; cursor: default; }
+input.tk, select.tk { border-radius: 0; padding: 0 4px; user-select: text; -webkit-user-select: text; }
+select.tk { padding: 0 2px; cursor: pointer; }
+input.tk:focus, select.tk:focus { box-shadow: 0 0 0 1px var(--fuoco, var(--accento)); border-color: var(--fuoco, var(--accento)) !important; }
+input.tk:disabled, select.tk:disabled { cursor: not-allowed; opacity: 1; }
+textarea.tk { resize: none; overflow: auto; user-select: text; -webkit-user-select: text; }
+.tk-spunta { position: absolute; inset: 0; display: flex; align-items: center; gap: 5px; cursor: pointer; white-space: pre; }
+.tk-spunta input { margin: 0; accent-color: var(--accento); }
+.tk-canvas { scrollbar-width: none; overscroll-behavior: contain; }
+.tk-canvas::-webkit-scrollbar, .tk-righe::-webkit-scrollbar { display: none; }
+.tk-tela { position: relative; overflow: hidden; overflow: clip; }
+.tk-tela > svg { display: block; position: absolute; left: 0; top: 0; }
+.tk-tela text { white-space: pre; }
+.tk-tree { display: flex; flex-direction: column; padding: 1px; }
+.tk-testa { flex: none; overflow: hidden; }
+.tk-righe { flex: 1; overflow: auto; overscroll-behavior: contain; scrollbar-width: none; min-height: 0; }
+.tk-r { display: flex; }
+.tk-r > span { flex: none; display: flex; align-items: center; overflow: hidden; padding: 0 4px; box-sizing: border-box; }
+.tk-r > span > b { font-weight: inherit; white-space: pre; overflow: hidden; text-overflow: ellipsis; }
+.tk-testa .tk-r > span { border-right: 1px solid rgba(0, 0, 0, .14); border-bottom: 1px solid rgba(0, 0, 0, .14); }
+.tk-r i { font-style: normal; width: 14px; flex: none; text-align: center; }
+.tk-segno { cursor: pointer; }
+.tk-cursore { position: absolute; background: #b3bdc8; border-radius: 4px; }
+.tk-cursore:hover { background: #8f9cab; }
+.tk-scroll { touch-action: none; }
+.tk-scroll.piena .tk-cursore { visibility: hidden; }
+.tk-finestra { position: absolute; left: 50%; top: 4px; transform: translateX(-50%); background: var(--fondo); border: 1px solid #8f9cab; box-shadow: 0 10px 30px rgba(16, 35, 58, .3); z-index: 20; }
+.tk-finestra > .tk { position: relative; left: 0 !important; top: 0 !important; }
+.tk-titolo { background: var(--testata); color: var(--bianco); display: flex; align-items: center; justify-content: space-between; height: 28px; padding: 0 4px 0 10px; font-weight: 600; }
+.tk-titolo button { background: none; border: 0; color: inherit; font-size: 18px; line-height: 1; width: 30px; height: 24px; cursor: pointer; }
+.tk-titolo button:hover { background: #b30000; }
+
+.pannello-app { position: fixed; inset: 0; z-index: 40; background: rgba(244, 246, 249, .97); display: grid; place-items: center; text-align: center; padding: 20px; }
+.pannello-app[hidden] { display: none; }
+.pannello-app > div { max-width: 460px; }
+.pannello-app h2 { margin-bottom: 8px; }
+.pannello-app p { color: var(--testo-tenue); font-size: 14px; }
+.pannello-app .azioni { justify-content: center; }
+.app-tk .segnala { position: absolute; right: 12px; bottom: 12px; z-index: 50; max-width: 380px; background: #fff1f1; border: 1px solid #e0a5a5; color: #7a1010; padding: 10px 14px; border-radius: 4px; }
+.app-tk .segnala[hidden] { display: none; }

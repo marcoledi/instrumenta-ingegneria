@@ -1,0 +1,227 @@
+{
+  "Fessurazione": {
+    "fields": [
+      {
+        "group": "Geometria",
+        "key": "b",
+        "label": "b - Larghezza della sezione",
+        "unit": "mm",
+        "default": 1000,
+        "note": "Larghezza geometrica della sezione o della fascia di soletta."
+      },
+      {
+        "group": "Geometria",
+        "key": "h",
+        "label": "h - Altezza della sezione",
+        "unit": "mm",
+        "default": 300,
+        "note": "Altezza totale."
+      },
+      {
+        "group": "Geometria",
+        "key": "d",
+        "label": "d - Altezza utile dello strato teso",
+        "unit": "mm",
+        "default": 260,
+        "note": "Dal bordo opposto alla faccia verificata all’asse delle barre."
+      },
+      {
+        "group": "Geometria",
+        "key": "c",
+        "label": "c - Ricoprimento netto delle barre",
+        "unit": "mm",
+        "default": 32,
+        "note": "Ricoprimento netto; per barra d’angolo usare il massimo."
+      },
+      {
+        "group": "Geometria",
+        "key": "beff",
+        "label": "beff - Larghezza efficace totale",
+        "unit": "mm",
+        "default": 1000,
+        "note": "Somma delle larghezze efficaci, senza sovrapposizioni, secondo figura 9.3. Per barre isolate escludere gli intervalli non efficaci."
+      },
+      {
+        "group": "Geometria",
+        "key": "n1",
+        "label": "n1 - Numero barre ordinarie",
+        "unit": "—",
+        "default": 6.67,
+        "note": "Sono ammessi valori frazionari per fasce di soletta."
+      },
+      {
+        "group": "Geometria",
+        "key": "phi1",
+        "label": "φ1 - Diametro barre ordinarie",
+        "unit": "mm",
+        "default": 16,
+        "note": "Barre nervate, un unico strato."
+      },
+      {
+        "group": "Geometria",
+        "key": "n2",
+        "label": "n2 - Numero barre aggiuntive",
+        "unit": "—",
+        "default": 0,
+        "note": "Secondo gruppo nello stesso strato e nella stessa area efficace."
+      },
+      {
+        "group": "Geometria",
+        "key": "phi2",
+        "label": "φ2 - Diametro barre aggiuntive",
+        "unit": "mm",
+        "default": 0,
+        "note": "Non utilizzato se n2 = 0."
+      },
+      {
+        "group": "Geometria",
+        "key": "s",
+        "label": "s - Interasse delle barre",
+        "unit": "mm",
+        "default": 150,
+        "note": "Individua la condizione di barre isolate oltre 10φeq; non entra nella (9.15)."
+      },
+      {
+        "group": "Materiali",
+        "key": "fck",
+        "label": "fck - Resistenza cilindrica caratteristica",
+        "unit": "MPa",
+        "default": 35,
+        "note": "Calcestruzzo ordinario, 12–90 MPa."
+      },
+      {
+        "group": "Materiali",
+        "key": "kE",
+        "label": "kE - Coefficiente del modulo elastico",
+        "unit": "MPa",
+        "default": 9500,
+        "note": "9500 per aggregati quarzitici, formula (5.1). Il valore numerico assume fcm in MPa."
+      },
+      {
+        "group": "Materiali",
+        "key": "fyk",
+        "label": "fyk - Snervamento caratteristico acciaio",
+        "unit": "MPa",
+        "default": 450,
+        "note": "Barre di armatura passiva nervata."
+      },
+      {
+        "group": "Materiali",
+        "key": "Es",
+        "label": "Es - Modulo elastico acciaio",
+        "unit": "MPa",
+        "default": 200000,
+        "note": "Modulo elastico dell’acciaio."
+      },
+      {
+        "group": "Materiali",
+        "key": "tensile",
+        "label": "fct,eff - Origine resistenza efficace",
+        "unit": "—",
+        "default": "Da fctm",
+        "note": "Usare un valore assegnato per fessurazione a età diversa da 28 giorni.",
+        "options": [
+          "Da fctm",
+          "Assegnata"
+        ]
+      },
+      {
+        "group": "Materiali",
+        "key": "fct_eff",
+        "label": "fct,eff - Resistenza efficace assegnata",
+        "unit": "MPa",
+        "default": 3.21,
+        "note": "Resistenza media a trazione all’età prevista di fessurazione."
+      },
+      {
+        "group": "Verifica",
+        "key": "type",
+        "label": "Tipo di sollecitazione",
+        "unit": "—",
+        "default": "Flessione semplice",
+        "note": "Una faccia per volta; x e xg devono essere coerenti con il tipo di sollecitazione.",
+        "options": [
+          "Flessione semplice",
+          "Flessione con N",
+          "Trazione uniforme"
+        ]
+      },
+      {
+        "group": "Verifica",
+        "key": "sigma",
+        "label": "σs - Tensione armatura fessurata",
+        "unit": "MPa",
+        "default": 148,
+        "note": "Tensione della barra vicina alla faccia verificata nella combinazione SLE pertinente. Non calcolata dal software."
+      },
+      {
+        "group": "Verifica",
+        "key": "x",
+        "label": "x - Asse neutro sezione fessurata",
+        "unit": "mm",
+        "default": 60,
+        "note": "Dal bordo opposto alla faccia verificata; negativo se entrambe le facce sono tese. Il valore iniziale 60 mm è dimostrativo, non deriva da N–M."
+      },
+      {
+        "group": "Verifica",
+        "key": "xg",
+        "label": "xg - Asse neutro sezione integra",
+        "unit": "mm",
+        "default": 150,
+        "note": "Solo nel caso generale: asse neutro della sezione NON fessurata. Può essere negativo."
+      },
+      {
+        "group": "Verifica",
+        "key": "duration",
+        "label": "Durata del carico",
+        "unit": "—",
+        "default": "Lunga / ripetuto",
+        "note": "La durata e la fase di fessurazione determinano kt.",
+        "options": [
+          "Breve / istantaneo",
+          "Lunga / ripetuto"
+        ]
+      },
+      {
+        "group": "Verifica",
+        "key": "stage",
+        "label": "Fase di fessurazione",
+        "unit": "—",
+        "default": "Stabilizzata",
+        "note": "kt = 0,6 in formazione, anche per carichi di lunga durata.",
+        "options": [
+          "Stabilizzata",
+          "Formazione"
+        ]
+      },
+      {
+        "group": "Verifica",
+        "key": "bond",
+        "label": "Condizioni di aderenza",
+        "unit": "—",
+        "default": "Buona",
+        "note": "kb = 0,9 in buona aderenza, 1,2 in aderenza scadente.",
+        "options": [
+          "Buona",
+          "Scadente"
+        ]
+      },
+      {
+        "group": "Verifica",
+        "key": "kw",
+        "label": "kw - Conversione apertura media",
+        "unit": "—",
+        "default": 1.7,
+        "note": "Valore raccomandato 1,7, salvo diversa Appendice Nazionale."
+      },
+      {
+        "group": "Verifica",
+        "key": "wlim",
+        "label": "wlim,cal - Limite apertura assegnato",
+        "unit": "mm",
+        "default": 0.2,
+        "note": "Da stabilire per funzione, esposizione, combinazione e Appendice Nazionale; non scelto automaticamente."
+      }
+    ]
+  }
+}

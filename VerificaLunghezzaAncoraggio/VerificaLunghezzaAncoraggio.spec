@@ -1,0 +1,3 @@
+a = Analysis(['gui_app.py'], pathex=[], binaries=[], datas=[('assets','assets'),('regressione.json','.')], hiddenimports=['gui_app','verifica_standard','relazione','docx_writer','adattamento_monitor','monitor_dpi','verifica_programma','verifica_ui'], hookspath=[], hooksconfig={}, runtime_hooks=[], excludes=['numpy','pandas','matplotlib','scipy','PIL','openpyxl'], noarchive=False, optimize=0)
+pyz = PYZ(a.pure)
+exe = EXE(pyz, a.scripts, a.binaries, a.datas, [], name='VerificaLunghezzaAncoraggio', debug=False, bootloader_ignore_signals=False, strip=False, upx=True, console=False,version='version_standard.txt', icon='assets/icona.ico')

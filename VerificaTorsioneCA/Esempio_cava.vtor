@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "input": {
+    "TEd": 80,
+    "VEd": 20,
+    "fck": 35,
+    "alpha_cc": 0.85,
+    "gamma_c": 1.5,
+    "fyk": 450,
+    "gamma_s": 1.15,
+    "theta": 45,
+    "b": 1200,
+    "h": 1000,
+    "c": 40,
+    "phi_s": 16,
+    "n_s": 1,
+    "s": 500,
+    "phi_top": 16,
+    "n_top": 3,
+    "phi_bottom": 16,
+    "n_bottom": 2,
+    "phi_side": 16,
+    "n_side": 4,
+    "VRcd": 400,
+    "tipo_sezione": "Cava",
+    "t_top": 120,
+    "t_bottom": 160,
+    "t_left": 140,
+    "t_right": 180
+  }
+}

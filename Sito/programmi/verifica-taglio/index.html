@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verifica a taglio di sezioni in c.a. — Instrumenta Ingegneria</title>
+<meta name="description" content="Resistenza a taglio con e senza armatura trasversale e confronto fra NTC, Eurocodice 2, fib Model Code e altre norme internazionali. NTC 2018 §4.1.2.3.5 · confronto fra 13 formulazioni. Gratuito, online.">
+<link rel="icon" href="../../assets/img/favicon.ico">
+<link rel="stylesheet" href="../../assets/css/stile.css">
+</head>
+<body>
+<header class="testata">
+  <div class="contenitore">
+    <a class="marchio" href="../../" aria-label="Instrumenta Ingegneria, pagina iniziale"><img src="../../assets/img/instrumenta-logo-fondo-scuro.svg" alt="Instrumenta Ingegneria" width="274" height="56"></a>
+    <nav class="menu">
+      <a href="../../">Programmi</a>
+      <a href="../../chi-sono.html">Chi sono</a>
+      <a href="../../avvertenze.html">Avvertenze</a>
+    </nav>
+  </div>
+</header>
+
+<main class="contenitore">
+  <div class="briciole"><a href="../../">Programmi</a> › Taglio in c.a.</div>
+  <div class="scheda-testa" style="margin-bottom:12px">
+    <img src="../../assets/img/logo-verifica-taglio.png" alt="" style="width:56px;height:56px">
+    <div>
+      <h2 style="margin:0">Verifica a taglio di sezioni in c.a.</h2>
+      <span class="norma">NTC 2018 §4.1.2.3.5 · confronto fra 13 formulazioni · versione 2.7-standard.1</span>
+    </div>
+  </div>
+  <p class="testo">Verifica a taglio di sezioni in calcestruzzo armato con e senza armatura trasversale secondo NTC 2018, con il confronto della resistenza a taglio fra le principali formulazioni normative italiane e internazionali.</p>
+
+  <div class="azioni" style="margin:20px 0 28px">
+    <a class="pulsante" href="app.html">Usa online</a>
+    <a class="pulsante secondario" aria-disabled="true" title="Il download sarà disponibile alla pubblicazione">Scarica per Windows</a>
+  </div>
+
+  <div class="avvertenza" style="margin-bottom:32px">
+    <strong>Avvertenza.</strong> Strumento di supporto fornito senza garanzia. I risultati devono essere controllati dal progettista, che resta responsabile delle verifiche. <a href="../../avvertenze.html">Avvertenze complete</a>.
+  </div>
+
+  <div class="testo">
+    <section class="sezione">
+      <h2>Riferimenti normativi</h2>
+      <div class="riquadro">
+        <table class="dati">
+          <tr><th>Argomento</th><th>Riferimento</th></tr>
+          <tr><td>Elementi senza armatura trasversale</td><td>NTC 2018 §4.1.2.3.5.1 [4.1.23]</td></tr>
+          <tr><td>Resistenza dell'armatura trasversale</td><td>NTC 2018 §4.1.2.3.5.2 [4.1.27]</td></tr>
+          <tr><td>Resistenza delle bielle compresse</td><td>NTC 2018 §4.1.2.3.5.2 [4.1.28]</td></tr>
+          <tr><td>Resistenza a taglio dell'elemento</td><td>NTC 2018 §4.1.2.3.5.2 [4.1.29]</td></tr>
+          <tr><td>Carichi vicino all'appoggio (a<sub>v</sub> ≤ 2d)</td><td>NTC 2018 §4.1.2.3.5.2 [4.1.32], [4.1.33]</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section class="sezione">
+      <h2>Formulazioni a confronto</h2>
+      <div class="riquadro">
+        <table class="dati">
+          <tr><th>Formulazione</th><th>Riferimento</th></tr>
+          <tr><td>EC2 2005 / NTC 2018</td><td>EN 1992-1-1:2005 §6.2.2 — NTC 2018 [4.1.23]</td></tr>
+          <tr><td>EC2 2023</td><td>UNI EN 1992-1-1:2024 §8.2.2</td></tr>
+          <tr><td>Linee guida ponti esistenti</td><td>DM 204/2022 — ANSFISA</td></tr>
+          <tr><td>ACI 318-14 (V·d/M) e semplificata</td><td>ACI 318-14 §22.5.5.1</td></tr>
+          <tr><td>fib Model Code 2010 — LoA I e LoA II</td><td>fib MC2010 §7.3.3.2</td></tr>
+          <tr><td>fib Model Code 2020 — LoA I e LoA II</td><td>fib MC2020</td></tr>
+          <tr><td>FD P 18-717 — v<sub>min</sub> solette</td><td>Guida francese di applicazione dell'EC2</td></tr>
+          <tr><td>SIA 262</td><td>SIA 262:2013 §4.3.3.2</td></tr>
+          <tr><td>CSA A23.3-04</td><td>CSA A23.3-04 §11.3.6</td></tr>
+          <tr><td>JSCE 2007</td><td>JSCE Standard Specifications 2007</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section class="sezione">
+      <h2>Campo di applicazione e limiti</h2>
+      <div class="riquadro">
+        <ul>
+          <li>V<sub>Ed</sub> e M<sub>Ed</sub> sono positivi o nulli; N<sub>Ed</sub> è positivo se di compressione.</li>
+          <li>a<sub>v</sub> = 0 significa che il carico non è vicino all'appoggio.</li>
+          <li>Il confronto è di orientamento: ogni norma ha il proprio campo di applicazione e i propri coefficienti di sicurezza.</li>
+          <li>Model Code 2020, ACI 318-14, CSA, JSCE, SIA, FD P 18-717 e Linee guida ponti: formule e coefficienti non sono stati ricontrollati sul testo originale.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sezione">
+      <h2>Uso online</h2>
+      <div class="riquadro">
+        <p>La versione online è lo stesso programma della versione per Windows, eseguito nel browser. Salva e riapre gli stessi file, e crea la relazione di calcolo in Word. Serve uno schermo da computer: su telefono le finestre sono troppo grandi.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="piede">
+  <div class="contenitore">
+    <p>Instrumenta Ingegneria · Programmi distribuiti con licenza <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU GPL-3.0</a>, senza garanzia.</p>
+    <p>I risultati vanno sempre verificati dal progettista. <a href="../../avvertenze.html">Avvertenze</a></p>
+  </div>
+</footer>
+</body>
+</html>

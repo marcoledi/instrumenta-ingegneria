@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verifica a torsione di sezioni in c.a. — Instrumenta Ingegneria</title>
+<meta name="description" content="Verifica a torsione di sezioni rettangolari in c.a. piene o cave secondo NTC 2018 §4.1.2.3.6. Gratuito, online e per Windows.">
+<link rel="icon" href="../../assets/img/favicon.ico">
+<link rel="stylesheet" href="../../assets/css/stile.css">
+</head>
+<body>
+<header class="testata">
+  <div class="contenitore">
+    <a class="marchio" href="../../" aria-label="Instrumenta Ingegneria, pagina iniziale"><img src="../../assets/img/instrumenta-logo-fondo-scuro.svg" alt="Instrumenta Ingegneria" width="274" height="56"></a>
+    <nav class="menu">
+      <a href="../../">Programmi</a>
+      <a href="../../chi-sono.html">Chi sono</a>
+      <a href="../../avvertenze.html">Avvertenze</a>
+    </nav>
+  </div>
+</header>
+
+<main class="contenitore">
+  <div class="briciole"><a href="../../">Programmi</a> › Verifica a torsione</div>
+  <div class="scheda-testa" style="margin-bottom:12px">
+    <img src="../../assets/img/logo-torsione.png" alt="" style="width:56px;height:56px">
+    <div>
+      <h2 style="margin:0">Verifica a torsione di sezioni in c.a.</h2>
+      <span class="norma">NTC 2018 §4.1.2.3.6 · Circolare 21/01/2019 n. 7 §C4.1.2.3.6 · versione 1.6.1</span>
+    </div>
+  </div>
+  <p class="testo">Verifica dell'armatura a torsione di sezioni rettangolari in calcestruzzo armato, piene o cave monocellulari con quattro spessori di parete. Calcola la resistenza delle bielle compresse, delle staffe e delle barre longitudinali e controlla l'interazione con il taglio.</p>
+
+  <div class="azioni" style="margin:20px 0 28px">
+    <a class="pulsante" href="app.html">Usa online</a>
+    <a class="pulsante secondario" aria-disabled="true" title="Il download sarà disponibile alla pubblicazione">Scarica per Windows</a>
+  </div>
+
+  <div class="avvertenza" style="margin-bottom:32px">
+    <strong>Avvertenza.</strong> Strumento di supporto fornito senza garanzia. I risultati devono essere controllati dal progettista, che resta responsabile delle verifiche. <a href="../../avvertenze.html">Avvertenze complete</a>.
+  </div>
+
+  <div class="testo">
+    <section class="sezione">
+      <h2>Campo di applicazione</h2>
+      <div class="riquadro">
+        <ul>
+          <li>Sezioni rettangolari piene o cave monocellulari, con quattro spessori di parete indipendenti.</li>
+          <li>Unità di misura: mm, MPa, kN, kNm.</li>
+          <li>L'angolo θ delle bielle è assegnato dall'utente, non ottimizzato.</li>
+          <li>c è la distanza dal bordo al centro della barra longitudinale, non il copriferro netto.</li>
+          <li>n bracci efficaci = 1 indica un braccio della staffa chiusa.</li>
+          <li>VRcd proviene da una verifica a taglio separata della stessa sezione, con lo stesso angolo θ.</li>
+          <li>La verifica riguarda solo l'armatura riservata alla torsione. Non comprende flessione, sforzo normale, verifica completa a taglio, ancoraggi, sovrapposizioni e dettagli costruttivi.</li>
+          <li>Sezioni cave: la norma richiede pareti di spessore almeno 2c. Una parete più sottile è accettata con avviso e t è lo spessore minimo reale.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sezione">
+      <h2>Formule</h2>
+      <div class="riquadro">
+        <h3>Resistenze di calcolo dei materiali</h3>
+        <div class="formula">f<sub>cd</sub> = α<sub>cc</sub> · f<sub>ck</sub> / γ<sub>c</sub></div>
+        <p class="rif">NTC 2018 §4.1.2.1.1.1 [4.1.3]</p>
+        <div class="formula">f<sub>yd</sub> = f<sub>yk</sub> / γ<sub>s</sub></div>
+        <p class="rif">NTC 2018 §4.1.2.1.1.3 [4.1.5]</p>
+        <div class="formula">f′<sub>cd</sub> = 0,5 · f<sub>cd</sub></div>
+        <p class="rif">Circolare 21/01/2019 n. 7 §C4.1.2.3.6</p>
+      </div>
+
+      <div class="riquadro">
+        <h3>Geometria del profilo resistente</h3>
+        <div class="formula">Sezione piena: t = max(A<sub>c</sub> / u ; 2c)</div>
+        <div class="formula">Sezione cava: t = spessore minimo delle pareti</div>
+        <p class="rif">NTC 2018 §4.1.2.3.6, sotto [4.1.35]</p>
+        <div class="formula">A = b<sub>m</sub> · h<sub>m</sub> &nbsp;&nbsp;&nbsp; u<sub>m</sub> = 2 · (b<sub>m</sub> + h<sub>m</sub>)</div>
+        <p class="rif">NTC 2018 §4.1.2.3.6, sotto [4.1.37]. b<sub>m</sub> e h<sub>m</sub> sono i lati della linea media del profilo (regola geometrica del programma).</p>
+      </div>
+
+      <div class="riquadro">
+        <h3>Resistenze a torsione</h3>
+        <div class="formula">T<sub>Rcd</sub> = 2 · A · t · f′<sub>cd</sub> · ctg θ / (1 + ctg²θ)</div>
+        <p class="rif">NTC 2018 §4.1.2.3.6 [4.1.35] — bielle compresse</p>
+        <div class="formula">T<sub>Rsd</sub> = 2 · A · (A<sub>s</sub> / s) · f<sub>yd</sub> · ctg θ</div>
+        <p class="rif">NTC 2018 §4.1.2.3.6 [4.1.36] — staffe</p>
+        <div class="formula">T<sub>Rld</sub> = 2 · A · (ΣA<sub>l</sub> / u<sub>m</sub>) · f<sub>yd</sub> / ctg θ</div>
+        <p class="rif">NTC 2018 §4.1.2.3.6 [4.1.37] — barre longitudinali</p>
+        <div class="formula">T<sub>Rd</sub> = min(T<sub>Rcd</sub> ; T<sub>Rsd</sub> ; T<sub>Rld</sub>)</div>
+        <p class="rif">NTC 2018 §4.1.2.3.6 [4.1.39]</p>
+      </div>
+
+      <div class="riquadro">
+        <h3>Controlli</h3>
+        <table class="dati">
+          <tr><th>Controllo</th><th>Riferimento</th></tr>
+          <tr><td>T<sub>Ed</sub> / T<sub>Rd</sub> ≤ 1</td><td>NTC 2018 §4.1.2.3.6 [4.1.34]</td></tr>
+          <tr><td>1 ≤ ctg θ ≤ 2,5</td><td>NTC 2018 §4.1.2.3.6 [4.1.38]</td></tr>
+          <tr><td>T<sub>Ed</sub> / T<sub>Rcd</sub> + V<sub>Ed</sub> / V<sub>Rcd</sub> ≤ 1</td><td>NTC 2018 §4.1.2.3.6 [4.1.40]</td></tr>
+          <tr><td>Barre longitudinali nei quattro spigoli (n sup ≥ 2 e n inf ≥ 2)</td><td>NTC 2018 §4.1.2.3.6</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section class="sezione">
+      <h2>Controlli sul programma</h2>
+      <div class="riquadro">
+        <p>Il motore di calcolo è confrontato con un calcolo di riferimento separato su 8 scenari di sezione piena (384 confronti senza differenze) e con un caso analitico indipendente. Le sezioni cave sono controllate con casi dedicati. Questi confronti dimostrano che il programma esegue le formule dichiarate, non sostituiscono la verifica del progettista.</p>
+      </div>
+    </section>
+
+    <section class="sezione">
+      <h2>Versione per Windows</h2>
+      <div class="riquadro">
+        <p>La versione desktop ha in più l'esportazione della relazione di calcolo in Word. Non richiede installazione: si estrae lo ZIP e si avvia il file EXE. Windows 10/11 a 64 bit.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="piede">
+  <div class="contenitore">
+    <p>Instrumenta Ingegneria · Programmi distribuiti con licenza <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU GPL-3.0</a>, senza garanzia.</p>
+    <p>I risultati vanno sempre verificati dal progettista. <a href="../../avvertenze.html">Avvertenze</a></p>
+  </div>
+</footer>
+</body>
+</html>

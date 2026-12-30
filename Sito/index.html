@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instrumenta Ingegneria — Programmi di calcolo strutturale gratuiti</title>
+<meta name="description" content="Programmi gratuiti e open source per le verifiche delle strutture in c.a. secondo NTC 2018 ed Eurocodici, utilizzabili online o su Windows.">
+<link rel="icon" href="assets/img/favicon.ico">
+<link rel="stylesheet" href="assets/css/stile.css">
+</head>
+<body>
+<header class="testata">
+  <div class="contenitore">
+    <a class="marchio" href="./" aria-label="Instrumenta Ingegneria, pagina iniziale"><img src="assets/img/instrumenta-logo-fondo-scuro.svg" alt="Instrumenta Ingegneria" width="274" height="56"></a>
+    <nav class="menu">
+      <a href="./" aria-current="page">Programmi</a>
+      <a href="chi-sono.html">Chi sono</a>
+      <a href="avvertenze.html">Avvertenze</a>
+    </nav>
+  </div>
+</header>
+
+<section class="apertura">
+  <div class="contenitore">
+    <h1>Programmi di calcolo strutturale,<br>gratuiti e open source</h1>
+    <p>Verifiche di elementi in c.a., ancoraggi, azioni sulle costruzioni e strutture esistenti secondo NTC 2018 ed Eurocodici. Ogni programma si usa direttamente nel browser ed è scaricabile anche per Windows.</p>
+    <ul class="punti">
+      <li>Gratuiti, senza registrazione</li>
+      <li>Codice sorgente pubblico (GPL-3.0)</li>
+      <li>Formule con riferimento alla norma</li>
+      <li>I dati restano sul tuo computer</li>
+    </ul>
+  </div>
+</section>
+
+<main class="contenitore">
+  <section class="citazione" aria-label="Citazione di Giuseppe Ungaretti">
+    <figure class="citazione-testo">
+      <blockquote>
+        <p>“La macchina è il risultato di una catena millenaria di sforzi coordinati; quindi, certamente in essa si attuano prodigi di metrica. Molte cose, nelle macchine, hanno cessato d’essere slanci della fantasia e del sentimento, sogni, simboli della sconfinata libertà della poesia per diventare strumenti foggiati dall’uomo”, <span class="citazione-raccordo">tuttavia, avverte Ungaretti, in essa c’è un pericolo e così conclude domandando:</span> “Come farà l’uomo per non essere disumanizzato dalla macchina, per dominarla, per renderla moralmente arma di progresso?”</p>
+      </blockquote>
+      <figcaption>Giuseppe Ungaretti</figcaption>
+    </figure>
+    <figure class="citazione-copertina">
+      <a href="https://www.metmuseum.org/art/collection/search/360018" target="_blank" rel="noopener"><img src="assets/img/duerer-melencolia-i-1514.jpg" alt="Albrecht Dürer, Melencolia I, incisione del 1514" width="487" height="625"></a>
+      <figcaption>Albrecht Dürer, <em>Melencolia I</em>, 1514. The Metropolitan Museum of Art, New York</figcaption>
+    </figure>
+  </section>
+
+  <!-- CATALOGO -->
+  <section class="sezione">
+    <h2>Verifiche di sezioni ed elementi in c.a.</h2>
+    <div class="catalogo">
+      <article class="scheda">
+        <div class="scheda-testa">
+          <img src="assets/img/logo-verifica-taglio.png" alt="">
+          <div>
+            <h3><a href="programmi/verifica-taglio/">Verifica a taglio di sezioni in c.a.</a></h3>
+            <span class="norma">NTC 2018 §4.1.2.3.5 · confronto fra 13 formulazioni</span>
+          </div>
+        </div>
+        <p>Resistenza a taglio con e senza armatura trasversale e confronto fra NTC, Eurocodice 2, fib Model Code e altre norme internazionali.</p>
+        <div class="azioni">
+          <a class="pulsante" href="programmi/verifica-taglio/app.html">Usa online</a>
+          <a class="pulsante secondario" href="programmi/verifica-taglio/">Documentazione</a>
+        </div>
+      </article>
+
+      <article class="scheda">
+        <div class="scheda-testa">
+          <img src="assets/img/logo-verifica-torsione.png" alt="">
+          <div>
+            <h3><a href="programmi/verifica-torsione/">Verifica a torsione di sezioni in c.a.</a></h3>
+            <span class="norma">NTC 2018 §4.1.2.3.6</span>
+          </div>
+        </div>
+        <p>Sezioni rettangolari piene o cave monocellulari. Resistenza delle bielle, delle staffe e delle barre longitudinali, interazione taglio-torsione.</p>
+        <div class="azioni">
+          <a class="pulsante" href="programmi/verifica-torsione/app.html">Usa online</a>
+          <a class="pulsante secondario" href="programmi/verifica-torsione/">Documentazione</a>
+        </div>
+      </article>
+
+      <article class="scheda">
+        <div class="scheda-testa">
+          <img src="assets/img/logo-verifica-taglio-circolare.png" alt="">
+          <div>
+            <h3><a href="programmi/verifica-taglio-circolare/">Verifica a taglio di sezioni circolari in c.a.</a></h3>
+            <span class="norma">EN 1992-1-1:2024 §8.2.3 · NTC 2018 §4.1.2.3.5 · EN 1998-3:2005 App. A</span>
+          </div>
+        </div>
+        <p>Pile e pilastri circolari, nuovi ed esistenti: confronto fra percorsi normativi e modelli di letteratura.</p>
+        <div class="azioni">
+          <a class="pulsante" href="programmi/verifica-taglio-circolare/app.html">Usa online</a>
+          <a class="pulsante secondario" href="programmi/verifica-taglio-circolare/">Documentazione</a>
+        </div>
+      </article>
+
+      <article class="scheda">
+        <div class="scheda-testa">
+          <img src="assets/img/logo-verifica-punzonamento.png" alt="">
+          <div>
+            <h3><a href="programmi/verifica-punzonamento/">Verifica a punzonamento di solette e platee</a></h3>
+            <span class="norma">UNI EN 1992-1-1:2024 §8.4</span>
+          </div>
+        </div>
+        <p>Solette e platee con pilastri interni, di bordo e d'angolo, con e senza armatura a punzonamento.</p>
+        <div class="azioni">
+          <a class="pulsante" href="programmi/verifica-punzonamento/app.html">Usa online</a>
+          <a class="pulsante secondario" href="programmi/verifica-punzonamento/">Documentazione</a>
+        </div>
+      </article>
+
+      <article class="scheda">
+        <div class="scheda-testa">
+          <img src="assets/img/logo-verifica-interfacce.png" alt="">
+          <div>
+            <h3><a href="programmi/verifica-interfacce/">Verifica di interfacce fra getti in c.a.</a></h3>
+            <span class="norma">UNI EN 1992-1-1:2024 §8.2.6</span>
+          </div>
+        </div>
+        <p>Taglio all'interfaccia fra calcestruzzi gettati in tempi diversi: superfici con spinotti e travi con staffe a passo.</p>
+        <div class="azioni">
+          <a class="pulsante" href="programmi/verifica-interfacce/app.html">Usa online</a>
+          <a class="pulsante secondario" href="programmi/verifica-interfacce/">Documentazione</a>
+        </div>
+      </article>
+
+      <article class="scheda">
+        <div class="scheda-testa">
+          <img src="assets/img/logo-verifica-mensole-tozze.png" alt="">
+          <div>
+            <h3><a href="programmi/verifica-mensole-tozze/">Verifica di mensole tozze in c.a.</a></h3>
+            <span class="norma">NTC 2018 §4.1.2.3.7 · EN 1992-1-1:2005 App. J.3</span>
+          </div>
+        </div>
+        <p>Mensole rettangolari, rastremate o con smusso con modello tirante-puntone: tirante, nodi, puntone e staffe.</p>
+        <div class="azioni">
+          <a class="pulsante" href="programmi/verifica-mensole-tozze/app.html">Usa online</a>
+          <a class="pulsante secondario" href="programmi/verifica-mensole-tozze/">Documentazione</a>
+        </div>
+      </article>
+
+      <article class="scheda">
+        <div class="scheda-testa">
+          <img src="assets/img/logo-verifica-fessurazione.png" alt="">
+          <div>
+            <h3><a href="programmi/verifica-fessurazione/">Verifica della fessurazione</a></h3>
+            <span class="norma">EN 1992-1-1:2024 §9.2.3</span>
+          </div>
+        </div>
+        <p>Controllo raffinato dell'apertura delle fessure in una sezione rettangolare in c.a.</p>
+        <div class="azioni">
+          <a class="pulsante" href="programmi/verifica-fessurazione/app.html">Usa online</a>
+          <a class="pulsante secondario" href="programmi/verifica-fessurazione/">Documentazione</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sezione">
+    <h2>Armature e ancoraggi</h2>
+    <div class="catalogo">
+      <article class="scheda">
+        <div class="scheda-testa">
+          <img src="assets/img/logo-verifica-dettagli-costruttivi.png" alt="">
+          <div>
+            <h3><a href="programmi/verifica-dettagli-costruttivi/">Verifica dei dettagli costruttivi</a></h3>
+            <span class="norma">NTC 2018 §4.1.6, §7.4.6</span>
+          </div>
+        </div>
+        <p>Armature minime e massime, staffe e confinamento di travi, pilastri, pareti e travi di fondazione.</p>
+        <div class="azioni">
+          <a class="pulsante" href="programmi/verifica-dettagli-costruttivi/app.html">Usa online</a>
+          <a class="pulsante secondario" href="programmi/verifica-dettagli-costruttivi/">Documentazione</a>
+        </div>
+      </article>
+
+      <article class="scheda">
+        <div class="scheda-testa">
+          <img src="assets/img/logo-lunghezza-ancoraggio.png" alt="">
+          <div>
+            <h3><a href="programmi/lunghezza-ancoraggio/">Lunghezza di ancoraggio delle barre</a></h3>
+            <span class="norma">EN 1992-1-1:2024 §11.4</span>
+          </div>
+        </div>
+        <p>Barre diritte, fasci di barre, pieghe e uncini, barre con testa.</p>
+        <div class="azioni">
+          <a class="pulsante" href="programmi/lunghezza-ancoraggio/app.html">Usa online</a>
+          <a class="pulsante secondario" href="programmi/lunghezza-ancoraggio/">Documentazione</a>
+        </div>
+      </article>
+
+      <article class="scheda">
+        <div class="scheda-testa">
+          <img src="assets/img/logo-verifica-ancoraggi.png" alt="">
+          <div>
+            <h3><a href="programmi/verifica-ancoraggi/">Verifica di ancoraggi post-installati</a></h3>
+            <span class="norma">EN 1992-4:2018 §7.2</span>
+          </div>
+        </div>
+        <p>Ancoraggi ad aderenza: trazione, taglio, interazione e armatura supplementare.</p>
+        <div class="azioni">
+          <a class="pulsante" href="programmi/verifica-ancoraggi/app.html">Usa online</a>
+          <a class="pulsante secondario" href="programmi/verifica-ancoraggi/">Documentazione</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sezione">
+    <h2>Azioni sulle costruzioni</h2>
+    <div class="catalogo">
+      <article class="scheda">
+        <div class="scheda-testa">
+          <img src="assets/img/logo-azione-vento.png" alt="">
+          <div>
+            <h3><a href="programmi/azione-vento/">Azione del vento sui ponti</a></h3>
+            <span class="norma">NTC 2018 §3.3 · CNR-DT 207 R1/2018</span>
+          </div>
+        </div>
+        <p>Velocità, pressioni e azioni per unità di lunghezza su impalcato, pile e spalle.</p>
+        <div class="azioni">
+          <a class="pulsante" href="programmi/azione-vento/app.html">Usa online</a>
+          <a class="pulsante secondario" href="programmi/azione-vento/">Documentazione</a>
+        </div>
+      </article>
+
+      <article class="scheda">
+        <div class="scheda-testa">
+          <img src="assets/img/logo-azione-temperatura.png" alt="">
+          <div>
+            <h3><a href="programmi/azione-temperatura/">Azione della temperatura</a></h3>
+            <span class="norma">NTC 2018 §3.5 · EN 1991-1-5:2003</span>
+          </div>
+        </div>
+        <p>Temperature e componenti dell'azione termica per edifici, strutture industriali e ponti.</p>
+        <div class="azioni">
+          <a class="pulsante" href="programmi/azione-temperatura/app.html">Usa online</a>
+          <a class="pulsante secondario" href="programmi/azione-temperatura/">Documentazione</a>
+        </div>
+      </article>
+
+      <article class="scheda scheda-test">
+        <div class="scheda-testa">
+          <img src="assets/img/logo-carichi-traffico.png" alt="">
+          <div>
+            <h3>Carichi da traffico sui ponti stradali</h3>
+            <span class="norma">NTC 2018 §5.1.3 · Circolare 7/2019</span>
+          </div>
+        </div>
+        <p>Corsie convenzionali, Schema di Carico 1 e ripartizione fra le travi: momento, taglio e gruppi di azioni.</p>
+        <div class="azioni"><span class="in-test">In fase di test</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sezione">
+    <h2>Strutture esistenti</h2>
+    <div class="catalogo">
+      <article class="scheda">
+        <div class="scheda-testa">
+          <img src="assets/img/logo-classe-attenzione-ponti.png" alt="">
+          <div>
+            <h3><a href="programmi/classe-attenzione-ponti/">Classe di attenzione dei ponti</a></h3>
+            <span class="norma">Istruzioni Operative ANSFISA, rev. 04/08/2025, Cap. 4</span>
+          </div>
+        </div>
+        <p>Classe di attenzione strutturale e fondazionale, sismica, frane, idraulica e complessiva dei ponti esistenti.</p>
+        <div class="azioni">
+          <a class="pulsante" href="programmi/classe-attenzione-ponti/app.html">Usa online</a>
+          <a class="pulsante secondario" href="programmi/classe-attenzione-ponti/">Documentazione</a>
+        </div>
+      </article>
+
+      <article class="scheda">
+        <div class="scheda-testa">
+          <img src="assets/img/logo-valutazione-materiali.png" alt="">
+          <div>
+            <h3><a href="programmi/valutazione-materiali/">Valutazione dei materiali esistenti</a></h3>
+            <span class="norma">NTC 2018 §11.2 · Circolare 7/2019 §C8.5.4.2, §C11.2.6</span>
+          </div>
+        </div>
+        <p>Resistenze di calcestruzzo e acciaio esistenti da prove su carote, cubi e barre.</p>
+        <div class="azioni">
+          <a class="pulsante" href="programmi/valutazione-materiali/app.html">Usa online</a>
+          <a class="pulsante secondario" href="programmi/valutazione-materiali/">Documentazione</a>
+        </div>
+      </article>
+
+      <article class="scheda scheda-test">
+        <div class="scheda-testa">
+          <img src="assets/img/logo-rinforzi-frp.png" alt="">
+          <div>
+            <h3>Rinforzo di travi in c.a. con FRP</h3>
+            <span class="norma">CNR-DT 200 R2/2025 · NTC 2018 §8 · Circolare 7/2019</span>
+          </div>
+        </div>
+        <p>Travi esistenti con compositi incollati all'esterno: flessione, ancoraggio, taglio e tensioni di esercizio.</p>
+        <div class="azioni"><span class="in-test">In fase di test</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sezione">
+    <h2>Ponti</h2>
+    <div class="catalogo">
+      <article class="scheda scheda-test">
+        <div class="scheda-testa">
+          <img src="assets/img/logo-verifica-travi-miste.png" alt="">
+          <div>
+            <h3>Travi composte acciaio-calcestruzzo</h3>
+            <span class="norma">NTC 2018 §4.3 · Circolare 7/2019 · EN 1994-2</span>
+          </div>
+        </div>
+        <p>Travi in semplice appoggio: fase di getto, esercizio, stato limite ultimo, connessione a pioli e fatica.</p>
+        <div class="azioni"><span class="in-test">In fase di test</span></div>
+      </article>
+
+      <article class="scheda scheda-test">
+        <div class="scheda-testa">
+          <img src="assets/img/logo-urto-barriera.png" alt="">
+          <div>
+            <h3>Urto su barriera, cordolo e sbalzo</h3>
+            <span class="norma">NTC 2018 §5.1.3.10 · Circolare 7/2019</span>
+          </div>
+        </div>
+        <p>Azioni dell'urto trasmesse dai montanti al cordolo e alla soletta a sbalzo, con le verifiche delle sezioni.</p>
+        <div class="azioni"><span class="in-test">In fase di test</span></div>
+      </article>
+    </div>
+  </section>
+  <!-- /CATALOGO -->
+
+  <section class="sezione">
+    <div class="avvertenza">
+      <strong>Avvertenza.</strong> I programmi sono strumenti di supporto al calcolo, forniti gratuitamente e senza alcuna garanzia. I risultati devono essere controllati da un tecnico abilitato, che resta l'unico responsabile del progetto e delle verifiche. <a href="avvertenze.html">Leggi le avvertenze complete</a>.
+    </div>
+  </section>
+</main>
+
+<footer class="piede">
+  <div class="contenitore">
+    <p>Instrumenta Ingegneria · Programmi distribuiti con licenza <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU GPL-3.0</a>, senza garanzia.</p>
+    <p>I risultati vanno sempre verificati dal progettista. <a href="avvertenze.html">Avvertenze</a></p>
+  </div>
+</footer>
+</body>
+</html>

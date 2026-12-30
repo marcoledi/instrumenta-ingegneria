@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "active": "Fessurazione",
+  "modules": {
+    "Fessurazione": {
+      "b": 1000,
+      "h": 300,
+      "d": 260,
+      "c": 32,
+      "beff": 1000,
+      "n1": 6.67,
+      "phi1": 16,
+      "n2": 0,
+      "phi2": 0,
+      "s": 150,
+      "fck": 35,
+      "kE": 9500,
+      "fyk": 450,
+      "Es": 200000,
+      "tensile": "Da fctm",
+      "fct_eff": 3.21,
+      "type": "Flessione semplice",
+      "sigma": 148,
+      "x": 60,
+      "xg": 150,
+      "duration": "Lunga / ripetuto",
+      "stage": "Stabilizzata",
+      "bond": "Buona",
+      "kw": 1.7,
+      "wlim": 0.2
+    }
+  }
+}

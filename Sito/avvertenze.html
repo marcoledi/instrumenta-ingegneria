@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avvertenze — Instrumenta Ingegneria</title>
+<link rel="icon" href="assets/img/favicon.ico">
+<link rel="stylesheet" href="assets/css/stile.css">
+</head>
+<body>
+<header class="testata">
+  <div class="contenitore">
+    <a class="marchio" href="./" aria-label="Instrumenta Ingegneria, pagina iniziale"><img src="assets/img/instrumenta-logo-fondo-scuro.svg" alt="Instrumenta Ingegneria" width="274" height="56"></a>
+    <nav class="menu">
+      <a href="./">Programmi</a>
+      <a href="chi-sono.html">Chi sono</a>
+      <a href="avvertenze.html" aria-current="page">Avvertenze</a>
+    </nav>
+  </div>
+</header>
+
+<main class="contenitore">
+  <div class="testo">
+    <h2>Avvertenze e limitazioni di responsabilità</h2>
+
+    <div class="riquadro">
+      <h3>Strumenti di supporto, non sostituti del progettista</h3>
+      <p>I programmi pubblicati su questo sito sono strumenti di supporto al calcolo strutturale. Non sostituiscono il giudizio professionale. Ogni risultato deve essere controllato da un tecnico abilitato, che ne valuta la correttezza, l'applicabilità al caso specifico e la conformità alle norme vigenti. La responsabilità del progetto e delle verifiche resta interamente del progettista che usa i programmi.</p>
+    </div>
+
+    <div class="riquadro">
+      <h3>Campo di applicazione</h3>
+      <p>Ogni programma ha un campo di applicazione e delle ipotesi dichiarate nella propria pagina di documentazione. Usarlo fuori da quel campo può dare risultati privi di significato. Le norme citate sono quelle indicate nella documentazione: eventuali aggiornamenti normativi successivi possono non essere recepiti.</p>
+    </div>
+
+    <div class="riquadro">
+      <h3>Dati inseriti</h3>
+      <p>La versione online esegue il calcolo interamente nel tuo browser: i dati inseriti nei programmi non vengono inviati né memorizzati su alcun server.</p>
+    </div>
+
+    <div class="riquadro" id="segnalazioni">
+      <h3>Segnala un errore o scrivimi</h3>
+      <p>Se trovi un errore o un risultato dubbio, segnalalo. Per un errore di calcolo indica i dati inseriti, il risultato ottenuto e quello atteso.</p>
+      <form id="modulo-segnalazioni" class="modulo">
+        <label>Nome e cognome
+          <input name="nome" type="text" autocomplete="name" maxlength="100" required>
+        </label>
+        <label>Email per la risposta
+          <input name="email" type="email" autocomplete="email" maxlength="200" required>
+        </label>
+        <label>Motivo
+          <select name="tipo">
+            <option>Segnalazione di errore</option>
+            <option>Messaggio</option>
+          </select>
+        </label>
+        <label>Programma
+          <select name="programma">
+          <option>Sito in generale</option>
+          <option>Azione del vento sui ponti</option>
+          <option>Azione della temperatura</option>
+          <option>Classe di attenzione dei ponti</option>
+          <option>Lunghezza di ancoraggio delle barre</option>
+          <option>Valutazione dei materiali esistenti</option>
+          <option>Verifica a punzonamento di solette e platee</option>
+          <option>Verifica a taglio di sezioni circolari in c.a.</option>
+          <option>Verifica a taglio di sezioni in c.a.</option>
+          <option>Verifica a torsione di sezioni in c.a.</option>
+          <option>Verifica dei dettagli costruttivi</option>
+          <option>Verifica della fessurazione</option>
+          <option>Verifica di ancoraggi post-installati</option>
+          <option>Verifica di interfacce fra getti in c.a.</option>
+          <option>Verifica di mensole tozze in c.a.</option>
+          </select>
+        </label>
+        <label class="largo">Messaggio
+          <textarea name="messaggio" rows="7" maxlength="5000" required></textarea>
+        </label>
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+        <p class="rif largo">Nome, email e messaggio servono solo a risponderti. Arrivano alla mia casella tramite il servizio esterno Web3Forms e non vengono pubblicati.</p>
+        <div class="largo azioni"><button class="pulsante" type="submit">Invia</button></div>
+        <p id="modulo-esito" class="modulo-esito largo" role="status"></p>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer class="piede">
+  <div class="contenitore">
+    <p>Instrumenta Ingegneria · Programmi distribuiti con licenza <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU GPL-3.0</a>, senza garanzia.</p>
+    <p>I risultati vanno sempre verificati dal progettista. <a href="avvertenze.html">Avvertenze</a></p>
+  </div>
+</footer>
+<script src="assets/js/contatti.js"></script>
+</body>
+</html>

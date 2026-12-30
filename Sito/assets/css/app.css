@@ -1,0 +1,83 @@
+/* Layout delle applicazioni web: replica l'impostazione dei programmi desktop
+   (input a sinistra, schede dei risultati a destra, barra di stato in basso). */
+body.app { display: flex; flex-direction: column; min-height: 100vh; font-size: 14px; }
+/* Barra del sito, uguale in tutti i programmi: ritorno alla home e documentazione */
+.barra-sito { background: var(--testata); color: #c8d8ea; display: flex; align-items: center; gap: 14px; padding: 4px 12px; font-size: 13px; }
+.barra-sito strong { color: var(--bianco); font-weight: 600; }
+.barra-sito a { color: #c8d8ea; text-decoration: none; }
+.barra-sito a:hover { color: var(--bianco); text-decoration: underline; }
+.barra-sito .barra-marchio { display: inline-flex; align-items: center; gap: 7px; font-weight: 600; color: var(--bianco); }
+.barra-sito .fine { margin-left: auto; }
+.app .barra-sito { border-bottom: 1px solid #34506e; }
+
+.app-testata { background: var(--testata); color: var(--bianco); display: flex; align-items: center; gap: 12px; padding: 6px 14px; flex-wrap: wrap; }
+.app-testata img { width: 32px; height: 32px; }
+.app-titolo { font-weight: 600; font-size: 1.05rem; }
+
+.app-comandi { background: #e9edf2; border-bottom: 1px solid var(--bordo); display: flex; gap: 2px; padding: 3px 10px; flex-wrap: wrap; }
+.app-comandi button { font: inherit; background: none; border: 1px solid transparent; padding: 4px 10px; border-radius: 3px; cursor: pointer; color: var(--testo); }
+.app-comandi button:hover:not(:disabled) { background: var(--bianco); border-color: var(--bordo); }
+.app-comandi button:disabled { color: #9aa3ad; cursor: default; }
+.app-comandi .sep { width: 1px; background: var(--bordo); margin: 3px 6px; }
+
+.app-corpo { flex: 1; display: grid; grid-template-columns: 430px 1fr; gap: 10px; padding: 8px 10px; min-height: 0; }
+.app-sinistra, .app-destra { min-width: 0; display: flex; flex-direction: column; }
+.titolo-sezione { color: var(--accento); font-weight: 700; padding: 4px 6px 6px; }
+
+/* Schede (notebook) */
+.schede { display: flex; gap: 2px; border-bottom: 1px solid var(--bordo); flex-wrap: wrap; }
+.schede button { font: inherit; padding: 6px 14px; border: 1px solid var(--bordo); border-bottom: none; background: #e3e8ee; border-radius: 3px 3px 0 0; cursor: pointer; color: var(--testo); margin-bottom: -1px; }
+.schede button[aria-selected="true"] { background: var(--fondo); font-weight: 600; border-bottom: 1px solid var(--fondo); }
+.pannello { border: 1px solid var(--bordo); border-top: none; padding: 10px; flex: 1; overflow: auto; }
+.pannello[hidden] { display: none; }
+
+fieldset { border: 1px solid var(--bordo); border-radius: 3px; padding: 6px 10px 10px; margin: 0; }
+legend { color: var(--accento); font-weight: 700; padding: 0 4px; }
+.campo { display: grid; grid-template-columns: 1fr 110px 44px; align-items: center; gap: 8px; padding: 3px 0; }
+.campo input, .campo select { font: inherit; padding: 4px 8px; border: 1px solid #a6a6a6; border-radius: 0; background: var(--bianco); color: var(--testo); width: 100%; }
+.campo input:disabled { background: #edf0f4; color: #8b929b; }
+.campo input.errato { border-color: var(--no); background: #fff1f1; }
+.campo .unita { color: var(--testo-tenue); }
+.nota { color: var(--accento); font-size: .9rem; margin: 12px 2px 0; }
+
+/* Tabelle dei valori */
+table.valori { border-collapse: collapse; width: 100%; max-width: 640px; }
+table.valori td { padding: 4px 7px; }
+table.valori tr:nth-child(odd) td { background: var(--accento-chiaro); }
+table.valori tr:nth-child(even) td { background: var(--bianco); }
+table.valori td.v { text-align: right; color: var(--accento); font-variant-numeric: tabular-nums; width: 150px; }
+table.valori td.u { width: 60px; color: var(--testo-tenue); }
+
+/* Pannello esito con barre di sfruttamento */
+.esito { background: var(--bianco); border: 1px solid var(--bordo); padding: 10px 12px; margin-bottom: 12px; max-width: 860px; }
+.esito-titolo { font-size: 1.1rem; font-weight: 700; }
+.esito-titolo.ok { color: var(--ok); }
+.esito-titolo.no { color: var(--no); }
+.esito-sub { color: var(--testo-tenue); font-style: italic; margin-bottom: 8px; }
+.riga-esito { display: grid; grid-template-columns: minmax(200px, 1.6fr) 1fr 70px 110px; gap: 10px; align-items: center; padding: 4px 0; border-top: 1px solid #eef0f3; }
+.barra { height: 14px; background: #eef1f5; border: 1px solid #c7ccd4; position: relative; }
+.barra span { position: absolute; inset: 0 auto 0 0; }
+.riga-esito .pc { text-align: right; font-variant-numeric: tabular-nums; font-weight: 700; }
+.riga-esito .st { font-weight: 700; }
+.c-ok { color: var(--ok); } .c-no { color: var(--no); } .c-av { color: #b36b00; } .c-na { color: var(--na); }
+.avvisi { color: #8a5300; background: #fff8e6; border: 1px solid #e7cf8f; padding: 6px 10px; margin-bottom: 10px; max-width: 860px; }
+
+/* Schemi */
+.schemi { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; height: 100%; min-height: 420px; }
+.schemi fieldset { display: flex; flex-direction: column; }
+.schemi svg { background: var(--bianco); border: 1px solid #ccd2da; width: 100%; flex: 1; min-height: 380px; }
+
+.stato { border-top: 1px solid var(--bordo); background: #e9edf2; padding: 5px 12px; font-size: .88rem; }
+
+/* Caricamento del motore */
+.caricamento { position: fixed; inset: 0; background: rgba(244, 246, 249, .94); display: grid; place-items: center; z-index: 10; }
+.caricamento[hidden] { display: none; }
+.caricamento div { text-align: center; max-width: 420px; padding: 20px; }
+.ruota { width: 36px; height: 36px; border: 4px solid #c8d8ea; border-top-color: var(--accento); border-radius: 50%; animation: gira 1s linear infinite; margin: 0 auto 14px; }
+@keyframes gira { to { transform: rotate(360deg); } }
+
+@media (max-width: 1000px) {
+  .app-corpo { grid-template-columns: 1fr; }
+  .schemi { grid-template-columns: 1fr; }
+  .riga-esito { grid-template-columns: 1fr 1fr; }
+}

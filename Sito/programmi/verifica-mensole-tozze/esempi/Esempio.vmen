@@ -1,0 +1,31 @@
+{
+  "programma": "VerificaMensoleTozze",
+  "schema": 1,
+  "input": {
+    "forma": "Rastremata",
+    "b": "400,0",
+    "hc": "400,0",
+    "hb": "200,0",
+    "L": "250,0",
+    "L1": "100,0",
+    "ac": "100,0",
+    "lc": "150,0",
+    "bc": "350,0",
+    "s": "20,0",
+    "d1": "50,0",
+    "VEd": "700,0",
+    "HEd": "70,0",
+    "fck": "37,35",
+    "alpha_cc": "0,85",
+    "gamma_c": "1,5",
+    "fyk": "450,0",
+    "gamma_s": "1,15",
+    "coeff": "NTC 2018",
+    "n_t": "4,0",
+    "phi_t": "20,0",
+    "n_st": "4,0",
+    "phi_st": "10,0",
+    "bracci": "2,0",
+    "tipo_staffe": "Automatico"
+  }
+}
