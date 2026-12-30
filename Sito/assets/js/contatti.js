@@ -3,7 +3,7 @@
    Per attivarlo incolla qui sotto la "access key" ricevuta da Web3Forms.
    La chiave può stare nel codice pubblico: serve solo a scrivere alla casella collegata,
    che non compare nel sito. */
-const CHIAVE = '';
+const CHIAVE = '5d027007-b0fb-4c8d-856a-84567d50bfdd';
 
 (function () {
   'use strict';
