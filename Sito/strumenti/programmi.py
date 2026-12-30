@@ -12,7 +12,7 @@ ANNESSO = "I coefficienti nazionali iniziali sono i valori raccomandati: l'alleg
 
 # Indirizzo del repository pubblico, senza / finale (es. https://github.com/nome/repository).
 # Finché è vuoto i pulsanti "Scarica per Windows" restano disattivati.
-REPOSITORY = ''
+REPOSITORY = 'https://github.com/marcoledi/instrumenta-ingegneria'
 
 PROGRAMMI = [
   dict(slug="verifica-taglio", cartella="VerificaTaglioCA", modulo="gui_app.py", versione="2.7-standard.1", logo="assets/icona.png",
