@@ -176,11 +176,11 @@ PROGRAMMI = [
     verifiche=[("Urto sulla barriera", "NTC 2018 §5.1.3.10"), ("Schema di Carico 2", "NTC 2018 §5.1.3.3.3, §5.1.3.3.6"), ("Flessione con trazione", "NTC 2018 §4.1.2.3.4.2, §4.1.4"), ("Taglio", "NTC 2018 [4.1.23] · UNI EN 1992-1-1 §6.2.2")]),
   dict(slug="rinforzi-frp", cartella="VerificaRinforziFRP", modulo="gui_app.py", versione="", logo="assets/icona.ico", in_test=True,
     gruppo="Strutture esistenti",
-    titolo="Rinforzo di travi in c.a. con FRP", breve="Rinforzi FRP", norma="CNR-DT 200 R2/2025 · NTC 2018 §8 · Circolare 7/2019",
+    titolo="Rinforzo di travi in c.a. con FRP", breve="Rinforzi FRP", norma="CNR-DT 200 R2/2026 · NTC 2018 §8 · Circolare 7/2019",
     scheda="Travi esistenti con compositi incollati all'esterno: flessione, ancoraggio, taglio e tensioni di esercizio.",
     intro="Verifica una trave esistente in calcestruzzo armato rinforzata con compositi FRP incollati all'esterno: flessione, ancoraggio, taglio e tensioni di esercizio.",
-    verifiche=[("Materiali esistenti", "CNR-DT 200 R2/2025 §3.3.3(6) · NTC 2018 §8.5.4"), ("Distacco del composito", "CNR-DT 200 R2/2025 (4.7)–(4.13)"), ("Flessione", "CNR-DT 200 R2/2025 §4.3.2"),
-      ("Ancoraggio", "CNR-DT 200 R2/2025 §4.3.2.5"), ("Taglio", "CNR-DT 200 R2/2025 §4.4.3 · NTC 2018 [4.1.27], [4.1.28]"), ("Tensioni di esercizio", "CNR-DT 200 R2/2025 (4.58)–(4.63)")]),
+    verifiche=[("Materiali esistenti", "CNR-DT 200 R2/2026 §3.3.3(6) · NTC 2018 §8.5.4"), ("Distacco del composito", "CNR-DT 200 R2/2026 (4.7)–(4.13)"), ("Flessione", "CNR-DT 200 R2/2026 §4.3.2"),
+      ("Ancoraggio", "CNR-DT 200 R2/2026 §4.3.2.5"), ("Taglio", "CNR-DT 200 R2/2026 §4.4.3 · NTC 2018 [4.1.27], [4.1.28]"), ("Tensioni di esercizio", "CNR-DT 200 R2/2026 (4.58)–(4.63)")]),
 ]
 
 
